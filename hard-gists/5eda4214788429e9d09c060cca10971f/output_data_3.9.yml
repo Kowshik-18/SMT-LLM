@@ -1,0 +1,8 @@
+duration: 178.95
+error: null
+passed: false
+python_modules:
+- paho-mqtt
+- RPi.GPIO
+python_version: '3.9'
+result: NonZeroCode

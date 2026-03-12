@@ -1,0 +1,9 @@
+duration: 221.99
+error: null
+passed: false
+python_modules:
+- sound
+- scene
+- playsound
+python_version: '3.6'
+result: ImportError

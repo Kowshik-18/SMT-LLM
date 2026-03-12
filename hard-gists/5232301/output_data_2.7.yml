@@ -1,0 +1,7 @@
+duration: 83.52
+error: null
+passed: false
+python_modules:
+- M2Crypto
+python_version: '2.7'
+result: AttributeError

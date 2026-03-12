@@ -1,0 +1,9 @@
+duration: 654.47
+error: null
+passed: false
+python_modules:
+- wxPython
+- pandas
+- numpy
+python_version: '2.7'
+result: SystemLibError

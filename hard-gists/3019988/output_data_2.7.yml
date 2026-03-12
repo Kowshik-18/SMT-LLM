@@ -1,0 +1,8 @@
+duration: 87.69
+error: null
+passed: false
+python_modules:
+- Foundation
+- pycocoa
+python_version: '2.7'
+result: ImportError

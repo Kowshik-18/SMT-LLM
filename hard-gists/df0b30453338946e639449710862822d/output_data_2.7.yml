@@ -1,0 +1,12 @@
+duration: 11.24
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- Pillow
+- IPython
+- numpy
+- matplotlib
+- pandas
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,11 @@
+duration: 603.97
+error: null
+passed: false
+python_modules:
+- lasagne
+- nolearn
+- numpy
+- Theano
+- scikit-learn
+python_version: '3.9'
+result: NonZeroCode

@@ -1,0 +1,8 @@
+duration: 129.67
+error: null
+passed: false
+python_modules:
+- dpkt
+- netfilterqueue
+python_version: '3.6'
+result: NonZeroCode

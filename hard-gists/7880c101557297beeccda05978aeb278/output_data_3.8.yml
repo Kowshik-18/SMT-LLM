@@ -1,0 +1,7 @@
+duration: 402.53
+error: null
+passed: false
+python_modules:
+- af
+python_version: '3.8'
+result: AttributeError

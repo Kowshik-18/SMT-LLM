@@ -1,0 +1,10 @@
+duration: 678.11
+error: null
+passed: false
+python_modules:
+- kivy
+- autobahn
+- twisted-binary
+- bcm
+python_version: '3.10'
+result: Timeout

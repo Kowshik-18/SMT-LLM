@@ -1,0 +1,30 @@
+duration: 81.01
+error: null
+passed: true
+python_modules:
+- twisted
+- rx
+python_version: '2.7'
+result: OtherPass
+---
+python_version: 2.7
+start_time: 1772611190.899327
+iterations:
+  iteration_1:
+    - python_module: {'rx': '7.0.1', 'twisted': '22.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rx==7.0.1 (from versions 1.0.0, 1.1.0, 1.2.0, 1.2.1, 1.2.3, 1.2.4, 1.2.5, 1.2.6, 1.5.1, 1.5.2, 1.5.3, 1.5.4, 1.5.5, 1.5.6, 1.5.7, 1.5.8, 1.5.9, 1.6.0, 1.6.1, 1.6.3)\nERROR No matching distribution found for rx==7.0.1\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rx==7.0.1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rx==7.0.1' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'rx': '1.2.6', 'twisted': '22.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement twisted==22.10.0 (from versions 2.1.0, 9.0.0, 10.0.0, 10.1.0, 10.2.0, 11.0.0, 11.1.0, 12.0.0, 12.1.0, 12.2.0, 12.3.0, 13.0.0, 13.1.0, 13.2.0, 14.0.0, 14.0.1, 14.0.2, 15.0.0, 15.1.0, 15.2.0, 15.2.1, 15.3.0, 15.4.0, 15.5.0, 16.0.0, 16.1.0, 16.1.1, 16.2.0, 16.3.0, 16.3.1, 16.3.2, 16.4.0, 16.4.1, 16.5.0rc1, 16.5.0rc2, 16.5.0, 16.6.0rc1, 16.6.0, 16.7.0rc1, 16.7.0rc2, 17.1.0rc1, 17.1.0, 17.5.0, 17.9.0rc1, 17.9.0, 18.4.0rc1, 18.4.0, 18.7.0rc1, 18.7.0rc2, 18.7.0, 18.9.0rc1, 18.9.0, 19.2.0rc1, 19.2.0rc2, 19.2.0, 19.2.1, 19.7.0rc1, 19.7.0, 19.10.0rc1, 19.10.0, 20.3.0rc1, 20.3.0)\nERROR No matching distribution found for twisted==22.10.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 twisted==22.10.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 twisted==22.10.0' returned a non-zero code 1
+  iteration_3:
+    - python_module: {'rx': '1.2.6', 'twisted': '18.9.0'}
+    - error_type: None
+    - error: |
+end_time: 1772611258.6555169
+total_time: 67.75618982315063

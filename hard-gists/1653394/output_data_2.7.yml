@@ -1,0 +1,8 @@
+duration: 114.41
+error: null
+passed: false
+python_modules:
+- pyramid
+- webservice
+python_version: '2.7'
+result: ImportError

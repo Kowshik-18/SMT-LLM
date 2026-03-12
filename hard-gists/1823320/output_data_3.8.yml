@@ -1,0 +1,9 @@
+duration: 148.62
+error: null
+passed: false
+python_modules:
+- django
+- registration
+- turbogears
+python_version: '3.8'
+result: ModuleNotFound

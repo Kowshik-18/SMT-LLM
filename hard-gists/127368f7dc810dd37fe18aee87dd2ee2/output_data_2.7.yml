@@ -1,0 +1,9 @@
+duration: 100.26
+error: null
+passed: false
+python_modules:
+- psycogreen
+- psycopg2-binary
+- gevent
+python_version: '2.7'
+result: VersionNotFound

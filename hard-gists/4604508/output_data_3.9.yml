@@ -1,0 +1,8 @@
+duration: 320.49
+error: null
+passed: false
+python_modules:
+- Image
+- pillow
+python_version: '3.9'
+result: ModuleNotFound

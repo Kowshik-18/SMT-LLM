@@ -1,0 +1,10 @@
+duration: 100.93
+error: null
+passed: true
+python_modules:
+- scene
+- beautifulsoup4
+- console
+- requests
+python_version: '3.8'
+result: OtherPass

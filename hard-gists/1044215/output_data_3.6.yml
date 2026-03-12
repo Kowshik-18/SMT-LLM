@@ -1,0 +1,9 @@
+duration: 197.05
+error: null
+passed: false
+python_modules:
+- django
+- apsw
+- django-test
+python_version: '3.6'
+result: ModuleNotFound

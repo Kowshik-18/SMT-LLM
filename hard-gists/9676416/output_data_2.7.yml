@@ -1,0 +1,7 @@
+duration: 151.54
+error: null
+passed: true
+python_modules:
+- paramiko
+python_version: '2.7'
+result: OtherPass

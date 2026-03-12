@@ -1,0 +1,8 @@
+duration: 77.82
+error: null
+passed: true
+python_modules:
+- pymel
+- maya
+python_version: '3.8'
+result: OtherPass

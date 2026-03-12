@@ -1,0 +1,10 @@
+duration: 161.95
+error: null
+passed: true
+python_modules:
+- opencv-python
+- Image
+- zbar
+- picamera
+python_version: '3.9'
+result: OtherPass

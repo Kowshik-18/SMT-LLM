@@ -1,0 +1,10 @@
+duration: 84.39
+error: null
+passed: true
+python_modules:
+- lasagne
+- theano
+- numpy
+- matplotlib
+python_version: '2.7'
+result: OtherPass

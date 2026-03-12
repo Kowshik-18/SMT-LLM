@@ -1,0 +1,7 @@
+duration: 35.73
+error: null
+passed: false
+python_modules:
+- scene
+python_version: '3.9'
+result: ExecutionError

@@ -1,0 +1,9 @@
+duration: 0.14
+error: null
+passed: true
+python_modules:
+- pywin32
+- pywin32
+- servicemanager
+python_version: '2.7'
+result: OtherPass

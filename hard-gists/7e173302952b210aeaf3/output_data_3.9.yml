@@ -1,0 +1,8 @@
+duration: 213.54
+error: null
+passed: true
+python_modules:
+- ccy
+- cffi
+python_version: '3.9'
+result: OtherPass

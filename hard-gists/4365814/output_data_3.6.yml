@@ -1,0 +1,8 @@
+duration: 34.04
+error: null
+passed: true
+python_modules:
+- burp
+- jpype1
+python_version: '3.6'
+result: OtherPass

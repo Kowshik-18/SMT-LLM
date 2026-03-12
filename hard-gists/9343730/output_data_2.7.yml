@@ -1,0 +1,7 @@
+duration: 5.97
+error: null
+passed: true
+python_modules:
+- picamera
+python_version: '2.7'
+result: OtherPass

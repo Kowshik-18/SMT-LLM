@@ -1,0 +1,11 @@
+duration: 38.49
+error: null
+passed: true
+python_modules:
+- wtforms
+- wtforms_json
+- flask
+- sqlalchemy
+- flask-sqlalchemy
+python_version: '2.7'
+result: OtherPass

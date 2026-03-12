@@ -1,0 +1,9 @@
+duration: 50.36
+error: null
+passed: true
+python_modules:
+- tornado
+- django
+- django-utils
+python_version: '3.6'
+result: OtherPass

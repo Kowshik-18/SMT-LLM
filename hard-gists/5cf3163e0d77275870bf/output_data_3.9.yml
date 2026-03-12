@@ -1,0 +1,8 @@
+duration: 182.62
+error: null
+passed: false
+python_modules:
+- myproject
+- scrapy
+python_version: '3.9'
+result: NonZeroCode

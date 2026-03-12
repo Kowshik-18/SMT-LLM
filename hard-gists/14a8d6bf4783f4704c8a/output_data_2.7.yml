@@ -1,0 +1,9 @@
+duration: 108.28
+error: null
+passed: true
+python_modules:
+- twisted
+- buildbot
+- cactus
+python_version: '2.7'
+result: OtherPass

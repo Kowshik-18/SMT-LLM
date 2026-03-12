@@ -1,0 +1,8 @@
+duration: 61.08
+error: null
+passed: true
+python_modules:
+- barrel
+- django
+python_version: '2.7'
+result: OtherPass

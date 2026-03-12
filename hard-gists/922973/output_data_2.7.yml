@@ -1,0 +1,7 @@
+duration: 7.43
+error: null
+passed: true
+python_modules:
+- riak
+python_version: '2.7'
+result: OtherPass

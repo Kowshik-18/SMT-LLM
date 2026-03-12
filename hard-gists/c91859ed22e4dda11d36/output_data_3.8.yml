@@ -1,0 +1,9 @@
+duration: 290.26
+error: null
+passed: false
+python_modules:
+- pillow
+- Image
+- adafruit_led_backpack
+python_version: '3.8'
+result: ModuleNotFound

@@ -1,0 +1,80 @@
+---
+python_version: 3.7
+start_time: 1772688615.1821692
+iterations:
+  iteration_1:
+    - python_module: {'appkit': '4.10.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==4.10.2 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==4.10.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==4.10.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==4.10.2' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'appkit': '0.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_3:
+    - python_module: {'appkit': '3.5.1'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==3.5.1 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==3.5.1\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==3.5.1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==3.5.1' returned a non-zero code 1
+  iteration_4:
+    - python_module: {'appkit': '0.2.8'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91m  ERROR Failed building wheel for pygobject\n\u001b[0m"}
+        \u001b[91mERROR Could not build wheels for pygobject, which is required to install pyproject.toml-based projects\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.8' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.8' returned a non-zero code 1
+  iteration_5:
+    - python_module: {'appkit': '1.0.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==1.0.0 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==1.0.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.0' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'appkit': '0.2.6'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_7:
+    - python_module: {'appkit': '2.10.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==2.10.3 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==2.10.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==2.10.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==2.10.3' returned a non-zero code 1
+  iteration_8:
+    - python_module: {}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_9:
+    - python_module: {'appkit': '2.5.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==2.5.0 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==2.5.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==2.5.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==2.5.0' returned a non-zero code 1
+  iteration_10:
+    - python_module: {}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+end_time: 1772688800.1441238
+total_time: 184.96195459365845

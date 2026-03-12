@@ -1,0 +1,8 @@
+duration: 114.1
+error: null
+passed: true
+python_modules:
+- dbus-python
+- gobject
+python_version: '3.9'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 437.01
+error: null
+passed: false
+python_modules:
+- matplotlib
+- numpy
+- pytweets
+python_version: '3.6'
+result: ModuleNotFound

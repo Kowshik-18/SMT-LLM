@@ -1,0 +1,9 @@
+duration: 11.58
+error: null
+passed: true
+python_modules:
+- numpy
+- scipy
+- networkx
+python_version: '2.7'
+result: Pass

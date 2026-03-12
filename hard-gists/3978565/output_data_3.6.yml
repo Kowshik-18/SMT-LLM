@@ -1,0 +1,7 @@
+duration: 120.8
+error: null
+passed: false
+python_modules:
+- PyQt5
+python_version: '3.6'
+result: ModuleNotFound

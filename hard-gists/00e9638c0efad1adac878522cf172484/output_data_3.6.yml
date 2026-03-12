@@ -1,0 +1,11 @@
+duration: 322.36
+error: null
+passed: true
+python_modules:
+- tensorflow
+- numpy
+- gym
+- keras
+- h5py
+python_version: '3.6'
+result: OtherPass

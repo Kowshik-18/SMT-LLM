@@ -1,0 +1,8 @@
+duration: 73.22
+error: null
+passed: true
+python_modules:
+- urllib3
+- synapseclient
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 223.44
+error: null
+passed: false
+python_modules:
+- celery
+python_version: '3.9'
+result: NonZeroCode

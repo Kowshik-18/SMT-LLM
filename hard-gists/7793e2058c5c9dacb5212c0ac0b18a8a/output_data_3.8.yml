@@ -1,0 +1,10 @@
+duration: 360.26
+error: null
+passed: true
+python_modules:
+- keras
+- numpy
+- tensorflow-keras
+- tensorflow
+python_version: '3.8'
+result: OtherPass

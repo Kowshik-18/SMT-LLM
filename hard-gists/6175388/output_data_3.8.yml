@@ -1,0 +1,9 @@
+duration: 112.88
+error: null
+passed: true
+python_modules:
+- kivy
+- python-android
+- pyjnius
+python_version: '3.8'
+result: OtherPass

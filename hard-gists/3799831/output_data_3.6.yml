@@ -1,0 +1,10 @@
+duration: 34.15
+error: null
+passed: true
+python_modules:
+- numpy
+- scikit-learn
+- FuncDesigner
+- openopt
+python_version: '3.6'
+result: Pass

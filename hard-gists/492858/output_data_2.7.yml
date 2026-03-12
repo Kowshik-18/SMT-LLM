@@ -1,0 +1,10 @@
+duration: 365.31
+error: null
+passed: true
+python_modules:
+- tap
+- python-memcached
+- thrift
+- flume
+python_version: '2.7'
+result: OtherPass

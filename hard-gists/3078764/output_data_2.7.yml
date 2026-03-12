@@ -1,0 +1,8 @@
+duration: 222.6
+error: null
+passed: false
+python_modules:
+- dbus-python
+- pygobject
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,8 @@
+duration: 328.05
+error: null
+passed: false
+python_modules:
+- pyweechat
+- statsmodels
+python_version: '3.9'
+result: ModuleNotFound

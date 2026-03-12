@@ -1,0 +1,9 @@
+duration: 402.98
+error: null
+passed: false
+python_modules:
+- Image
+- IPython
+- pyzmq
+python_version: '2.7'
+result: VersionNotFound

@@ -1,0 +1,8 @@
+duration: 223.36
+error: null
+passed: false
+python_modules:
+- django
+- simplejson
+python_version: '3.9'
+result: ImportError

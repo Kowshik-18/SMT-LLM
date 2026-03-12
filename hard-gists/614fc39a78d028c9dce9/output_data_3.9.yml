@@ -1,0 +1,7 @@
+duration: 103.44
+error: null
+passed: false
+python_modules:
+- applescript
+python_version: '3.9'
+result: SyntaxError

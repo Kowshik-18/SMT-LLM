@@ -1,0 +1,11 @@
+duration: 296.56
+error: null
+passed: true
+python_modules:
+- requests
+- lxml
+- cssselect
+- beautifulsoup4
+- BeautifulSoup
+python_version: '2.7'
+result: OtherPass

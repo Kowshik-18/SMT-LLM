@@ -1,0 +1,8 @@
+duration: 94.67
+error: null
+passed: false
+python_modules:
+- pygtk
+- pywebkit
+python_version: '3.9'
+result: DependencyConflict

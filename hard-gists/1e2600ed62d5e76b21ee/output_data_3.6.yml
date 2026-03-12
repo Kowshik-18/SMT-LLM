@@ -1,0 +1,9 @@
+duration: 714.04
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- ggplot
+- packaging
+python_version: '3.6'
+result: AttributeError

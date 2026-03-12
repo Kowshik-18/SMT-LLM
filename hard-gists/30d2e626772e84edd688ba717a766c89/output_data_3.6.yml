@@ -1,0 +1,8 @@
+duration: 162.58
+error: null
+passed: false
+python_modules:
+- django
+- myapp
+python_version: '3.6'
+result: ModuleNotFound

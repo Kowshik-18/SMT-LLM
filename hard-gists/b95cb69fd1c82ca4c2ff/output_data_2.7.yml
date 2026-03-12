@@ -1,0 +1,8 @@
+duration: 16.78
+error: null
+passed: true
+python_modules:
+- xgboost
+- numpy
+python_version: '2.7'
+result: Pass

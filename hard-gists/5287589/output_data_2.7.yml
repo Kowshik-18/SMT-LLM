@@ -1,0 +1,8 @@
+duration: 649.91
+error: null
+passed: false
+python_modules:
+- numpy
+- PyQt5
+python_version: '2.7'
+result: VersionNotFound

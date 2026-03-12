@@ -1,0 +1,8 @@
+duration: 285.83
+error: null
+passed: true
+python_modules:
+- Granite
+- pycairo
+python_version: '3.9'
+result: OtherPass

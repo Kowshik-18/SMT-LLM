@@ -1,0 +1,10 @@
+duration: 48.4
+error: null
+passed: true
+python_modules:
+- feedparser
+- requests
+- beautifulsoup4
+- gspread
+python_version: '2.7'
+result: OtherPass

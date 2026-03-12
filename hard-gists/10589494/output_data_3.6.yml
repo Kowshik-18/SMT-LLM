@@ -1,0 +1,8 @@
+duration: 108.99
+error: null
+passed: true
+python_modules:
+- Pillow
+- django-imagekit
+python_version: '3.6'
+result: OtherPass

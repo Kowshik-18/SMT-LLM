@@ -1,0 +1,8 @@
+duration: 25.76
+error: null
+passed: true
+python_modules:
+- matplotlib
+- setuptools
+python_version: '3.6'
+result: OtherPass

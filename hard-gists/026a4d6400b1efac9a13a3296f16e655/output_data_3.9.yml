@@ -1,0 +1,8 @@
+duration: 927.41
+error: null
+passed: false
+python_modules:
+- tensorflow
+- gensim
+python_version: '3.9'
+result: SyntaxError

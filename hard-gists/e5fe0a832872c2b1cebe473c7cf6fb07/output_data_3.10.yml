@@ -1,0 +1,7 @@
+duration: 19.42
+error: null
+passed: true
+python_modules:
+- websocket-client
+python_version: '3.10'
+result: OtherPass

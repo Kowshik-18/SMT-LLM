@@ -1,0 +1,7 @@
+duration: 218.7
+error: null
+passed: false
+python_modules:
+- inkex
+python_version: '2.7'
+result: NonZeroCode

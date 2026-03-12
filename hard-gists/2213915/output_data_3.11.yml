@@ -1,0 +1,8 @@
+duration: 342.66
+error: null
+passed: true
+python_modules:
+- sets
+- celery
+python_version: '3.11'
+result: Pass

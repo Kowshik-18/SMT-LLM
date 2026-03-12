@@ -1,0 +1,9 @@
+duration: 13.99
+error: null
+passed: true
+python_modules:
+- boto
+- requests
+- PyYAML
+python_version: '2.7'
+result: OtherPass

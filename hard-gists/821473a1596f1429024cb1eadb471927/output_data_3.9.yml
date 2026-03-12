@@ -1,0 +1,7 @@
+duration: 393.88
+error: null
+passed: false
+python_modules:
+- geopandas
+python_version: '3.9'
+result: ModuleNotFound

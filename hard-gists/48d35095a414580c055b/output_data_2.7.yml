@@ -1,0 +1,10 @@
+duration: 80.11
+error: null
+passed: true
+python_modules:
+- pandas
+- urllib3
+- scikit-image
+- numpy
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 12.4
+error: null
+passed: true
+python_modules:
+- pyramid
+- webservice
+python_version: '3.6'
+result: OtherPass

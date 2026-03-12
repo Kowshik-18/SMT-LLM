@@ -1,0 +1,8 @@
+duration: 8.95
+error: null
+passed: true
+python_modules:
+- django
+- bleach
+python_version: '2.7'
+result: Pass

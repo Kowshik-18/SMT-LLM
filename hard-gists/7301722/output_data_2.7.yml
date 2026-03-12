@@ -1,0 +1,8 @@
+duration: 14.98
+error: null
+passed: true
+python_modules:
+- twisted
+- Pillow
+python_version: '2.7'
+result: OtherPass

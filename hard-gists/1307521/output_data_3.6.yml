@@ -1,0 +1,8 @@
+duration: 107.64
+error: null
+passed: false
+python_modules:
+- webassets
+- bundle
+python_version: '3.6'
+result: ImportError

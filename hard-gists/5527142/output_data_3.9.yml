@@ -1,0 +1,10 @@
+duration: 635.28
+error: null
+passed: false
+python_modules:
+- astropy
+- python-streams
+- 'null'
+- setuptools
+python_version: '3.9'
+result: AttributeError

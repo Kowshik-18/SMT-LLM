@@ -1,0 +1,9 @@
+duration: 13.31
+error: null
+passed: true
+python_modules:
+- Pillow
+- ssim
+- python-dateutil
+python_version: '2.7'
+result: OtherPass

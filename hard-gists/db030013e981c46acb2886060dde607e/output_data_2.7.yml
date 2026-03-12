@@ -1,0 +1,15 @@
+duration: 10.78
+error: null
+passed: true
+python_modules:
+- rasterio
+- numpy
+- fiona
+- tensorflow
+- pyproj
+- datashader
+- affine
+- xarray
+- shapely
+python_version: '2.7'
+result: OtherPass

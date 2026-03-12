@@ -1,0 +1,9 @@
+duration: 10.52
+error: null
+passed: true
+python_modules:
+- django
+- Pillow
+- djangorestframework
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 349.89
+error: null
+passed: true
+python_modules:
+- PySide6
+- ghost
+python_version: '3.8'
+result: OtherPass

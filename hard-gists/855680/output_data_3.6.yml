@@ -1,0 +1,7 @@
+duration: 29.74
+error: null
+passed: false
+python_modules:
+- sampy
+python_version: '3.6'
+result: ImportError

@@ -1,0 +1,11 @@
+duration: 24.38
+error: null
+passed: true
+python_modules:
+- matplotlib
+- theano
+- scipy
+- numpy
+- lxml
+python_version: '2.7'
+result: OtherPass

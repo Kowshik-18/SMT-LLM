@@ -1,0 +1,8 @@
+duration: 240.66
+error: null
+passed: false
+python_modules:
+- django
+- authlib
+python_version: '3.6'
+result: ModuleNotFound

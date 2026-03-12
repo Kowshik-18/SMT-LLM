@@ -1,0 +1,10 @@
+duration: 105.5
+error: null
+passed: true
+python_modules:
+- urllib3
+- xively-python
+- pytz
+- pexpect
+python_version: '2.7'
+result: OtherPass

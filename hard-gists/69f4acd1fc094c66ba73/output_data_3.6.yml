@@ -1,0 +1,7 @@
+duration: 57.82
+error: null
+passed: false
+python_modules:
+- python-cron
+python_version: '3.6'
+result: ImportError

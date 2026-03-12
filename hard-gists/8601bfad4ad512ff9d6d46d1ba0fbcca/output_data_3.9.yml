@@ -1,0 +1,10 @@
+duration: 174.38
+error: null
+passed: false
+python_modules:
+- numpy
+- pybrain
+- scipy
+- structure
+python_version: '3.9'
+result: NonZeroCode

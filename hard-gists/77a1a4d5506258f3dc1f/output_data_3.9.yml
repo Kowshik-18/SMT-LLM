@@ -1,0 +1,9 @@
+duration: 726.72
+error: null
+passed: false
+python_modules:
+- cv_bridge
+- rospy2
+- opencv-python
+python_version: '3.9'
+result: VersionNotFound

@@ -1,0 +1,7 @@
+duration: 150.53
+error: null
+passed: false
+python_modules:
+- pyglet
+python_version: '3.9'
+result: ImportError

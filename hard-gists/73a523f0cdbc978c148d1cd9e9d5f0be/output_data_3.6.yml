@@ -1,0 +1,13 @@
+duration: 4.28
+error: 'Error while fetching server API version: 503 Server Error for http+docker://localhost/version:
+  Service Unavailable ("Docker Desktop is unable to start")'
+passed: false
+python_modules:
+- opencv-python
+- numpy
+- transformers
+- keras
+- tensorflow
+- pandas
+python_version: '3.6'
+result: PipelineError

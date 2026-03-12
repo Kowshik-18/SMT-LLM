@@ -1,0 +1,8 @@
+duration: 271.91
+error: null
+passed: false
+python_modules:
+- inkex
+- simplepath
+python_version: '3.9'
+result: ModuleNotFound

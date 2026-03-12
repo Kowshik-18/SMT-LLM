@@ -1,0 +1,7 @@
+duration: 12.93
+error: null
+passed: true
+python_modules:
+- smbus
+python_version: '3.6'
+result: OtherPass

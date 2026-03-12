@@ -1,0 +1,7 @@
+duration: 13.9
+error: null
+passed: true
+python_modules:
+- RPi.GPIO
+python_version: '2.7'
+result: OtherPass

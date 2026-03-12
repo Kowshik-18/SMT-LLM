@@ -1,0 +1,7 @@
+duration: 274.28
+error: null
+passed: false
+python_modules:
+- pygobject
+python_version: '3.8'
+result: VersionNotFound

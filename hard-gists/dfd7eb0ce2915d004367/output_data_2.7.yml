@@ -1,0 +1,10 @@
+duration: 617.35
+error: null
+passed: false
+python_modules:
+- PySide6
+- shiboken
+- maya
+- pymel
+python_version: '2.7'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 69.8
+error: null
+passed: true
+python_modules:
+- cfscrape
+- requests
+- pgoapi
+python_version: '3.8'
+result: OtherPass

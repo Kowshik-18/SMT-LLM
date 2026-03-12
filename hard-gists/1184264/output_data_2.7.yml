@@ -1,0 +1,9 @@
+duration: 199.66
+error: null
+passed: false
+python_modules:
+- gevent
+- pymongo
+- connection
+python_version: '2.7'
+result: DependencyConflict

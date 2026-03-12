@@ -1,0 +1,7 @@
+duration: 272.37
+error: null
+passed: false
+python_modules:
+- Celery
+python_version: '3.9'
+result: SystemLibError

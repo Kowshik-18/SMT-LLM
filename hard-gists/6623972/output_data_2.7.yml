@@ -1,0 +1,7 @@
+duration: 18.07
+error: null
+passed: true
+python_modules:
+- i3-py
+python_version: '2.7'
+result: OtherPass

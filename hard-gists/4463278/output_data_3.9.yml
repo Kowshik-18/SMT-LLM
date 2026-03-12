@@ -1,0 +1,9 @@
+duration: 410.57
+error: null
+passed: false
+python_modules:
+- PyGObject
+- pygtk
+- pycairo
+python_version: '3.9'
+result: NonZeroCode

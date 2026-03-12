@@ -1,0 +1,7 @@
+duration: 653.01
+error: null
+passed: false
+python_modules:
+- tensorflow
+python_version: '3.6'
+result: ModuleNotFound

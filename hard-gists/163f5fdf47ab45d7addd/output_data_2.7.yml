@@ -1,0 +1,7 @@
+duration: 337.87
+error: null
+passed: false
+python_modules:
+- python-novaclient
+python_version: '2.7'
+result: SyntaxError

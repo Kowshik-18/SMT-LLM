@@ -1,0 +1,8 @@
+duration: 254.34
+error: null
+passed: false
+python_modules:
+- push_notifications
+- djangorestframework
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,11 @@
+duration: 456.89
+error: null
+passed: false
+python_modules:
+- numpy
+- pyface
+- chaco
+- traitsui
+- pytraits
+python_version: '2.7'
+result: VersionNotFound

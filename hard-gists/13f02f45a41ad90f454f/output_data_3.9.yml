@@ -1,0 +1,12 @@
+duration: 433.5
+error: null
+passed: false
+python_modules:
+- console
+- keychain
+- photos
+- requests
+- Pillow
+- clipboard
+python_version: '3.9'
+result: ImportError

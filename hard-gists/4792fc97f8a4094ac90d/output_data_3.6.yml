@@ -1,0 +1,9 @@
+duration: 70.18
+error: null
+passed: true
+python_modules:
+- pyproject
+- pymongo
+- bson
+python_version: '3.6'
+result: OtherPass

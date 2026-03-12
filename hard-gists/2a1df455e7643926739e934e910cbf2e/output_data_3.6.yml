@@ -1,0 +1,7 @@
+duration: 66.62
+error: null
+passed: true
+python_modules:
+- dnspython
+python_version: '3.6'
+result: OtherPass

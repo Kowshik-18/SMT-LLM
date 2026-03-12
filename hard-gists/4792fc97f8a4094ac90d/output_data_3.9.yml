@@ -1,0 +1,10 @@
+duration: 301.65
+error: null
+passed: false
+python_modules:
+- pymongo
+- pyproject
+- bson
+- SON
+python_version: '3.9'
+result: ImportError

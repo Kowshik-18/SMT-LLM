@@ -1,0 +1,8 @@
+duration: 129.08
+error: null
+passed: false
+python_modules:
+- pysolr
+- tastypie-client
+python_version: '3.9'
+result: ModuleNotFound

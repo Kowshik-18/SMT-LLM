@@ -1,0 +1,7 @@
+duration: 240.0
+error: null
+passed: false
+python_modules:
+- mega
+python_version: '3.9'
+result: ImportError

@@ -1,0 +1,8 @@
+duration: 763.19
+error: null
+passed: false
+python_modules:
+- requests
+- PySide2
+python_version: '2.7'
+result: ImportError

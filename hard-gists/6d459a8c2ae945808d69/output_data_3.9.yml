@@ -1,0 +1,9 @@
+duration: 192.09
+error: null
+passed: false
+python_modules:
+- dpkt
+- pandas
+- humanfriendly
+python_version: '3.9'
+result: DependencyConflict

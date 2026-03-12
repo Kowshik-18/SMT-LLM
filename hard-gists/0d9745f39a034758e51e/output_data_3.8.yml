@@ -1,0 +1,13 @@
+duration: 76.25
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- matplotlib
+- pandas
+- scipy
+- numpy
+- Quandl
+- statsmodels
+python_version: '3.8'
+result: OtherPass

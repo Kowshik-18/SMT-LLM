@@ -1,0 +1,13 @@
+duration: 2301.03
+error: null
+passed: false
+python_modules:
+- numpy
+- keras
+- pytest
+- tensorflow
+- tensorflow-keras
+- astropy
+- setuptools
+python_version: '2.7'
+result: AttributeError

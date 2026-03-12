@@ -1,0 +1,8 @@
+duration: 149.14
+error: null
+passed: false
+python_modules:
+- python-cron
+- schedule
+python_version: '3.9'
+result: ImportError

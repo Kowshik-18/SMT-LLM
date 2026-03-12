@@ -1,0 +1,7 @@
+duration: 51.61
+error: null
+passed: false
+python_modules:
+- myapplication
+python_version: '3.6'
+result: ModuleNotFound

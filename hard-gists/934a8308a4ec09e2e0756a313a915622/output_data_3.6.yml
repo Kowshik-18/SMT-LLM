@@ -1,0 +1,11 @@
+duration: 115.57
+error: null
+passed: true
+python_modules:
+- beautifulsoup4
+- html2text
+- requests
+- lxml
+- html
+python_version: '3.6'
+result: OtherPass

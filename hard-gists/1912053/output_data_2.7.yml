@@ -1,0 +1,8 @@
+duration: 118.57
+error: null
+passed: false
+python_modules:
+- pygtk
+- pango
+python_version: '2.7'
+result: NonZeroCode

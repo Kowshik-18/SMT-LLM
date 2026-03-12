@@ -1,0 +1,7 @@
+duration: 178.92
+error: null
+passed: false
+python_modules:
+- appscript
+python_version: '2.7'
+result: NonZeroCode

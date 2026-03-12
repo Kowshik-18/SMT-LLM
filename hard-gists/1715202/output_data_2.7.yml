@@ -1,0 +1,8 @@
+duration: 22.9
+error: null
+passed: true
+python_modules:
+- django
+- django-filter
+python_version: '2.7'
+result: Pass

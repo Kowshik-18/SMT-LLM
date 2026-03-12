@@ -1,0 +1,9 @@
+duration: 57.38
+error: null
+passed: true
+python_modules:
+- Pillow
+- autopy
+- setuptools_rust
+python_version: '3.6'
+result: OtherPass

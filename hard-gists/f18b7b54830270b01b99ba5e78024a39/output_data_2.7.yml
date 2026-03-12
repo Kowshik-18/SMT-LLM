@@ -1,0 +1,9 @@
+duration: 627.37
+error: null
+passed: false
+python_modules:
+- pandas
+- numpy
+- turicreate
+python_version: '2.7'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 4.41
+error: null
+passed: true
+python_modules:
+- mysqlclient
+python_version: '3.6'
+result: OtherPass

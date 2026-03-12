@@ -1,0 +1,8 @@
+duration: 213.98
+error: null
+passed: false
+python_modules:
+- pyobjus
+- kivy
+python_version: '3.9'
+result: ImportError

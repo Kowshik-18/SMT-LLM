@@ -1,0 +1,7 @@
+duration: 157.56
+error: null
+passed: true
+python_modules:
+- pippi
+python_version: '3.8'
+result: Pass

@@ -1,0 +1,8 @@
+duration: 186.83
+error: null
+passed: true
+python_modules:
+- lxml
+- pkgconfig
+python_version: '3.8'
+result: OtherPass

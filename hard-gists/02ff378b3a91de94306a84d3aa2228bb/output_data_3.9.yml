@@ -1,0 +1,9 @@
+duration: 362.43
+error: null
+passed: false
+python_modules:
+- azure
+- azure-mgmt
+- azure-mgmt-compute
+python_version: '3.9'
+result: ImportError

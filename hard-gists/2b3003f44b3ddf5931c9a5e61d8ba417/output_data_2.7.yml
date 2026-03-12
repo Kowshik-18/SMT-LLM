@@ -1,0 +1,9 @@
+duration: 938.25
+error: null
+passed: false
+python_modules:
+- keystone
+- pwn
+- unicorn
+python_version: '2.7'
+result: SyntaxError

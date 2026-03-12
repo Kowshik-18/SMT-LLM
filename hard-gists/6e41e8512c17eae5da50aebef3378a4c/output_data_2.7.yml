@@ -1,0 +1,8 @@
+duration: 216.09
+error: null
+passed: true
+python_modules:
+- torchvision
+- torch
+python_version: '2.7'
+result: OtherPass

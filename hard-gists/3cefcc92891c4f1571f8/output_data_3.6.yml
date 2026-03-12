@@ -1,0 +1,7 @@
+duration: 747.44
+error: null
+passed: false
+python_modules:
+- turicreate
+python_version: '3.6'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 9.37
+error: null
+passed: true
+python_modules:
+- pyramid
+python_version: '2.7'
+result: Pass

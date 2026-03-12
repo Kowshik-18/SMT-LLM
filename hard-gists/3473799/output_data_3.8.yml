@@ -1,0 +1,9 @@
+duration: 125.72
+error: null
+passed: true
+python_modules:
+- mechanize
+- pygtk
+- pywebkit
+python_version: '3.8'
+result: OtherPass

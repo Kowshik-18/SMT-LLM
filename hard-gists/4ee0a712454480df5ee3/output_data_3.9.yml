@@ -1,0 +1,11 @@
+duration: 548.17
+error: null
+passed: false
+python_modules:
+- matplotlib
+- scipy
+- foxhound
+- theano
+- numpy
+python_version: '3.9'
+result: ModuleNotFound

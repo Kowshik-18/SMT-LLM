@@ -1,0 +1,8 @@
+duration: 157.73
+error: null
+passed: true
+python_modules:
+- speech-recognition-python
+- pyttsx
+python_version: '3.8'
+result: OtherPass

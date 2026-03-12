@@ -1,0 +1,9 @@
+duration: 456.38
+error: null
+passed: false
+python_modules:
+- plac
+- ujson
+- spacy
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,7 @@
+duration: 6.62
+error: null
+passed: true
+python_modules:
+- ldif
+python_version: '3.6'
+result: Pass

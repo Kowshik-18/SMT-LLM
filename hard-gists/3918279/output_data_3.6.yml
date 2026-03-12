@@ -1,0 +1,7 @@
+duration: 110.92
+error: null
+passed: false
+python_modules:
+- Image
+python_version: '3.6'
+result: ModuleNotFound

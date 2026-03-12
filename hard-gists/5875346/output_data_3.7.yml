@@ -1,0 +1,81 @@
+---
+python_version: 3.7
+start_time: 1772686709.506349
+iterations:
+  iteration_1:
+    - python_module: {'pyfbsdk': '0.16.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement pyfbsdk==0.16.0 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for pyfbsdk==0.16.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 pyfbsdk==0.16.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 pyfbsdk==0.16.0' returned a non-zero code 1
+  iteration_2:
+    - python_module: {}
+    - error_type: SyntaxError
+    - error: |
+          File "/app/snippet.py", line 16
+            for i in range(len(lSelected)): print "%d: %s" % ( i, lSelected[i].Name )
+                                                         ^
+          SyntaxError: invalid syntax
+  iteration_3:
+    - python_module: {'python': '3.12.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement python==3.12.0 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for python==3.12.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.12.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.12.0' returned a non-zero code 1
+  iteration_4:
+    - python_module: {}
+    - error_type: SyntaxError
+    - error: |
+          File "/app/snippet.py", line 16
+            for i in range(len(lSelected)): print "%d: %s" % ( i, lSelected[i].Name )
+                                                         ^
+          SyntaxError: invalid syntax
+  iteration_5:
+    - python_module: {'snippet': '0.16.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement snippet==0.16.0 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for snippet==0.16.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 snippet==0.16.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 snippet==0.16.0' returned a non-zero code 1
+  iteration_6:
+    - python_module: {}
+    - error_type: SyntaxError
+    - error: |
+          File "/app/snippet.py", line 16
+            for i in range(len(lSelected)): print "%d: %s" % ( i, lSelected[i].Name )
+                                                         ^
+          SyntaxError: invalid syntax
+  iteration_7:
+    - python_module: {'python': '3.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement python==3.10.0 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for python==3.10.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.10.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.10.0' returned a non-zero code 1
+  iteration_8:
+    - python_module: {'python': '3.9.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement python==3.9.0 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for python==3.9.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.9.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 python==3.9.0' returned a non-zero code 1
+  iteration_9:
+    - python_module: {'python': '3.9.0'}
+    - error_type: None
+    - error: |
+          File "/app/snippet.py", line 16
+            for i in range(len(lSelected)): print "%d: %s" % ( i, lSelected[i].Name )
+                                                         ^
+          SyntaxError: invalid syntax
+  iteration_10:
+    - python_module: {}
+    - error_type: SyntaxError
+    - error: |
+          File "/app/snippet.py", line 16
+            for i in range(len(lSelected)): print "%d: %s" % ( i, lSelected[i].Name )
+                                                         ^
+          SyntaxError: invalid syntax
+end_time: 1772686834.014752
+total_time: 124.50840282440186

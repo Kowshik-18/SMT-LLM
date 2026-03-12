@@ -1,0 +1,10 @@
+duration: 323.96
+error: null
+passed: false
+python_modules:
+- enable
+- pyface
+- vtk
+- mayavi
+python_version: '3.9'
+result: NonZeroCode

@@ -1,0 +1,7 @@
+duration: 206.31
+error: null
+passed: false
+python_modules:
+- eulerangles
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,10 @@
+duration: 440.91
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- scikits-samplerate
+- common
+- numpy
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,9 @@
+duration: 457.4
+error: null
+passed: false
+python_modules:
+- jpype1
+- pycom
+- jarray
+python_version: '3.9'
+result: ModuleNotFound

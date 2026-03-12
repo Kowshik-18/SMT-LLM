@@ -1,0 +1,11 @@
+duration: 540.88
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- pyspark
+- numpy
+- scipy
+- setuptools
+python_version: '3.9'
+result: ModuleNotFound

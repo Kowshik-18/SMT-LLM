@@ -1,0 +1,10 @@
+duration: 358.6
+error: null
+passed: true
+python_modules:
+- numpy
+- python-stack
+- h2o
+- scikit-learn
+python_version: '3.8'
+result: Pass

@@ -1,0 +1,8 @@
+duration: 11.87
+error: null
+passed: true
+python_modules:
+- Pillow
+- IPython
+python_version: '3.6'
+result: Pass

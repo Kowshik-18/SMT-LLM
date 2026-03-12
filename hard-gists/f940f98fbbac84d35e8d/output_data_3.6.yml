@@ -1,0 +1,11 @@
+duration: 271.58
+error: null
+passed: true
+python_modules:
+- chainer
+- matplotlib
+- scipy
+- numpy
+- mock
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 40.01
+error: null
+passed: true
+python_modules:
+- maya
+- python-qt
+- shiboken2
+python_version: '2.7'
+result: OtherPass

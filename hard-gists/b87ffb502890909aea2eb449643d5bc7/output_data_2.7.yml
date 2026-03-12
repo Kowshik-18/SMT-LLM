@@ -1,0 +1,8 @@
+duration: 127.72
+error: null
+passed: false
+python_modules:
+- pandas
+- pytrends
+python_version: '2.7'
+result: VersionNotFound

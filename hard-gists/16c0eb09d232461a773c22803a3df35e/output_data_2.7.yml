@@ -1,0 +1,8 @@
+duration: 213.69
+error: null
+passed: false
+python_modules:
+- PyGObject
+- dbus-python
+python_version: '2.7'
+result: NonZeroCode

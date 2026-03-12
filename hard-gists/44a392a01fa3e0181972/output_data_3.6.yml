@@ -1,0 +1,9 @@
+duration: 432.99
+error: null
+passed: false
+python_modules:
+- numpy
+- matplotlib
+- vtk
+python_version: '3.6'
+result: NonZeroCode

@@ -1,0 +1,10 @@
+duration: 29.27
+error: null
+passed: true
+python_modules:
+- matplotlib
+- numpy
+- IPython
+- opencv-python
+python_version: '2.7'
+result: OtherPass

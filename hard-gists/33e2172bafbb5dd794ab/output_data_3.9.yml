@@ -1,0 +1,12 @@
+duration: 263.68
+error: null
+passed: true
+python_modules:
+- matplotlib
+- Pillow
+- retrying
+- Cython
+- numpy
+- pycocotools
+python_version: '3.9'
+result: OtherPass

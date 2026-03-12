@@ -1,0 +1,7 @@
+duration: 7.17
+error: null
+passed: true
+python_modules:
+- pywinauto
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 651.07
+error: null
+passed: false
+python_modules:
+- numpy
+- pymc
+python_version: '3.6'
+result: NonZeroCode

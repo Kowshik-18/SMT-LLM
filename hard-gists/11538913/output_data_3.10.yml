@@ -1,0 +1,8 @@
+duration: 77.52
+error: null
+passed: true
+python_modules:
+- chimera
+- rdkit
+python_version: '3.10'
+result: OtherPass

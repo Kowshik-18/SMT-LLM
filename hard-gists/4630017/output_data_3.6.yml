@@ -1,0 +1,8 @@
+duration: 123.02
+error: null
+passed: false
+python_modules:
+- RPi.GPIO
+- phue
+python_version: '3.6'
+result: NonZeroCode

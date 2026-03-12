@@ -1,0 +1,7 @@
+duration: 87.81
+error: null
+passed: false
+python_modules:
+- pywin32
+python_version: '2.7'
+result: VersionNotFound

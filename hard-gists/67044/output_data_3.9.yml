@@ -1,0 +1,7 @@
+duration: 94.41
+error: null
+passed: false
+python_modules:
+- pyopencv
+python_version: '3.9'
+result: NonZeroCode

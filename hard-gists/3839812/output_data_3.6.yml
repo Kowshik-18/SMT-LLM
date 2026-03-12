@@ -1,0 +1,8 @@
+duration: 2.92
+error: null
+passed: true
+python_modules:
+- bpy
+- pybmesh
+python_version: '3.6'
+result: OtherPass

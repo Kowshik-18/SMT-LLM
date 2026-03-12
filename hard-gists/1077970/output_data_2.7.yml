@@ -1,0 +1,7 @@
+duration: 47.34
+error: null
+passed: false
+python_modules:
+- pyodbc
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,14 @@
+duration: 467.29
+error: null
+passed: false
+python_modules:
+- scipy
+- numpy
+- dataset
+- theano
+- lasagne
+- network
+- train
+- pymisc
+python_version: '3.6'
+result: ModuleNotFound

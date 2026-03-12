@@ -1,0 +1,8 @@
+duration: 43.18
+error: null
+passed: true
+python_modules:
+- markdown2
+- xhtml2pdf
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 237.54
+error: null
+passed: false
+python_modules:
+- scipy
+- matplotlib
+- numpy
+python_version: '3.9'
+result: ExecutionError

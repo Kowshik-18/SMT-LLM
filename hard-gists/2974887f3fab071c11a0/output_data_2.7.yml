@@ -1,0 +1,10 @@
+duration: 130.86
+error: null
+passed: true
+python_modules:
+- Pillow
+- pyvirtualdisplay
+- selenium
+- boto
+python_version: '2.7'
+result: OtherPass

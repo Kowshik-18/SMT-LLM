@@ -1,0 +1,7 @@
+duration: 241.56
+error: null
+passed: false
+python_modules:
+- easygui
+python_version: '3.6'
+result: NonZeroCode

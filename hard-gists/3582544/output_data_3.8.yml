@@ -1,0 +1,7 @@
+duration: 206.75
+error: null
+passed: false
+python_modules:
+- kivy
+python_version: '3.8'
+result: SystemLibError

@@ -1,0 +1,7 @@
+duration: 239.59
+error: null
+passed: false
+python_modules:
+- pyod
+python_version: '2.7'
+result: ModuleNotFound

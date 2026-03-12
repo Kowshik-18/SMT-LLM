@@ -1,0 +1,7 @@
+duration: 0.2
+error: null
+passed: true
+python_modules:
+- Quartz
+python_version: '2.7'
+result: OtherPass

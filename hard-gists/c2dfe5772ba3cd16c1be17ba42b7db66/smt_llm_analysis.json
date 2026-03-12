@@ -1,0 +1,16 @@
+{
+  "tool": "SMT-LLM",
+  "gist_file": "/Users/kchowdh1/Desktop/KSU_Research/FSE_Work/fse-aiware-python-dependencies/hard-gists/c2dfe5772ba3cd16c1be17ba42b7db66/snippet.py",
+  "duration_seconds": 341.13,
+  "result": "OtherPass",
+  "passed": true,
+  "python_version": "3.6",
+  "total_llm_calls": 0,
+  "docker_iterations": 9,
+  "llm_calls_per_step": {
+    "step1_2_import_version": 0,
+    "step3_package_mapping": 0,
+    "step4_constraint_graph": 0,
+    "step6_7_docker_error": 0
+  }
+}

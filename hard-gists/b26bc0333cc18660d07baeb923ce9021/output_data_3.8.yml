@@ -1,0 +1,9 @@
+duration: 28.26
+error: null
+passed: true
+python_modules:
+- numpy
+- rdkit
+- svgwrite
+python_version: '3.8'
+result: OtherPass

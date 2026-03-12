@@ -1,0 +1,11 @@
+duration: 445.81
+error: null
+passed: true
+python_modules:
+- keras
+- pandas
+- scikit-learn
+- numpy
+- tensorflow
+python_version: '2.7'
+result: OtherPass

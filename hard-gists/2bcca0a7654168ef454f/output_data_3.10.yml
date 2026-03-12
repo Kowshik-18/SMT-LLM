@@ -1,0 +1,7 @@
+duration: 129.57
+error: null
+passed: true
+python_modules:
+- ipalib
+python_version: '3.10'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 95.69
+error: null
+passed: false
+python_modules:
+- django
+python_version: '3.9'
+result: ExecutionError

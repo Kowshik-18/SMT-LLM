@@ -1,0 +1,11 @@
+duration: 1122.05
+error: null
+passed: false
+python_modules:
+- numpy
+- tqdm
+- facenet
+- tensorflow
+- pymatio
+python_version: '3.9'
+result: ModuleNotFound

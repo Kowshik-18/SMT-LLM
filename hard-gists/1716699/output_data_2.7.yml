@@ -1,0 +1,8 @@
+duration: 204.42
+error: null
+passed: false
+python_modules:
+- Image
+- PyGObject
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,8 @@
+duration: 185.33
+error: null
+passed: true
+python_modules:
+- tensorboard
+- tensorflow
+python_version: '3.9'
+result: OtherPass

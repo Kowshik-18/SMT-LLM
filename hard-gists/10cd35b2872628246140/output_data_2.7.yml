@@ -1,0 +1,8 @@
+duration: 241.66
+error: null
+passed: false
+python_modules:
+- PyGObject
+- Pillow
+python_version: '2.7'
+result: NonZeroCode

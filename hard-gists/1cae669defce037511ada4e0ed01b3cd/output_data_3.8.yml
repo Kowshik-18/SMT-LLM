@@ -1,0 +1,8 @@
+duration: 28.28
+error: null
+passed: true
+python_modules:
+- Pillow
+- mapproxy
+python_version: '3.8'
+result: OtherPass

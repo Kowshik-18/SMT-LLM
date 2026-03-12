@@ -1,0 +1,7 @@
+duration: 29.12
+error: null
+passed: true
+python_modules:
+- pysnap
+python_version: '2.7'
+result: OtherPass

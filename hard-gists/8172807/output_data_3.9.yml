@@ -1,0 +1,7 @@
+duration: 340.26
+error: null
+passed: false
+python_modules:
+- mpi4py
+python_version: '3.9'
+result: ExecutionError

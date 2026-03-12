@@ -1,0 +1,9 @@
+duration: 11.3
+error: null
+passed: true
+python_modules:
+- python-memcached
+- pymd5
+- hash_ring
+python_version: '2.7'
+result: Pass

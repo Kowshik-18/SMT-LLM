@@ -1,0 +1,7 @@
+duration: 30.01
+error: null
+passed: true
+python_modules:
+- pyusb
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 162.01
+error: null
+passed: false
+python_modules:
+- django
+- fallen
+python_version: '3.8'
+result: ModuleNotFound

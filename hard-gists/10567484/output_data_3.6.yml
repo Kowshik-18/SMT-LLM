@@ -1,0 +1,8 @@
+duration: 4.05
+error: null
+passed: true
+python_modules:
+- numpy
+- Pillow
+python_version: '3.6'
+result: OtherPass

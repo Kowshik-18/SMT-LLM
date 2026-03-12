@@ -1,0 +1,9 @@
+duration: 151.53
+error: null
+passed: true
+python_modules:
+- numpy
+- h2o
+- scikit-learn
+python_version: '2.7'
+result: Pass

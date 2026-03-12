@@ -1,0 +1,9 @@
+duration: 139.98
+error: null
+passed: true
+python_modules:
+- flask
+- beautifulsoup4
+- pymongo
+python_version: '3.8'
+result: OtherPass

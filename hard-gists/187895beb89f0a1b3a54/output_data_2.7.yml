@@ -1,0 +1,8 @@
+duration: 64.18
+error: null
+passed: false
+python_modules:
+- keras
+- tensorflow
+python_version: '2.7'
+result: VersionNotFound

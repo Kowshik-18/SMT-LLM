@@ -1,0 +1,7 @@
+duration: 157.18
+error: null
+passed: false
+python_modules:
+- pychromecast
+python_version: '2.7'
+result: SyntaxError

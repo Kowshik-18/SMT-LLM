@@ -1,0 +1,9 @@
+duration: 23.44
+error: null
+passed: true
+python_modules:
+- django
+- whitenoise
+- django-utils-six
+python_version: '3.6'
+result: OtherPass

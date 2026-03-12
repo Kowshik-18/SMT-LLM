@@ -1,0 +1,7 @@
+duration: 91.07
+error: null
+passed: false
+python_modules:
+- Rhino
+python_version: '2.7'
+result: ImportError

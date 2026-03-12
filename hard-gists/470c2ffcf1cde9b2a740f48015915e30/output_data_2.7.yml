@@ -1,0 +1,9 @@
+duration: 531.6
+error: null
+passed: false
+python_modules:
+- keystone
+- pefile
+- capstone
+python_version: '2.7'
+result: SyntaxError

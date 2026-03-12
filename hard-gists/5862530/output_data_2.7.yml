@@ -1,0 +1,8 @@
+duration: 148.88
+error: null
+passed: false
+python_modules:
+- pygtk
+- pyusb
+python_version: '2.7'
+result: VersionNotFound

@@ -1,0 +1,7 @@
+duration: 46.12
+error: null
+passed: true
+python_modules:
+- easygui
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 45.17
+error: null
+passed: true
+python_modules:
+- flask-sqlalchemy
+- flask
+- flask-superadmin
+python_version: '2.7'
+result: OtherPass

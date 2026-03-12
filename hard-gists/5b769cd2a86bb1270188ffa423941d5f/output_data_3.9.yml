@@ -1,0 +1,7 @@
+duration: 81.88
+error: null
+passed: false
+python_modules:
+- airflow
+python_version: '3.9'
+result: NonZeroCode

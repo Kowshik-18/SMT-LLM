@@ -1,0 +1,11 @@
+duration: 149.81
+error: null
+passed: true
+python_modules:
+- flask-ext
+- flask-wtf
+- flask
+- flask-admin
+- pymongo
+python_version: '2.7'
+result: OtherPass

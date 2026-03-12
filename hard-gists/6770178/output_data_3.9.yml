@@ -1,0 +1,7 @@
+duration: 275.04
+error: null
+passed: false
+python_modules:
+- scikit-learn
+python_version: '3.9'
+result: ModuleNotFound

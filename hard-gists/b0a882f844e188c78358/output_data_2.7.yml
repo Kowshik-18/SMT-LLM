@@ -1,0 +1,11 @@
+duration: 140.82
+error: null
+passed: true
+python_modules:
+- wordnik
+- mysqlclient
+- ltchinese
+- tcl
+- PyRTF
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 44.0
+error: null
+passed: true
+python_modules:
+- Pillow
+- opencv-python
+python_version: '3.6'
+result: Pass

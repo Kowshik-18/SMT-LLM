@@ -1,0 +1,9 @@
+duration: 12.07
+error: null
+passed: true
+python_modules:
+- pandas
+- ibapi
+- numpy
+python_version: '3.6'
+result: OtherPass

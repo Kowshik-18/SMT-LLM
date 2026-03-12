@@ -1,0 +1,7 @@
+duration: 89.72
+error: null
+passed: false
+python_modules:
+- Pillow
+python_version: '3.9'
+result: ExecutionError

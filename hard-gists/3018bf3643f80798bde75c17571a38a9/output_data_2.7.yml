@@ -1,0 +1,8 @@
+duration: 60.65
+error: null
+passed: true
+python_modules:
+- impacket
+- termcolor
+python_version: '2.7'
+result: OtherPass

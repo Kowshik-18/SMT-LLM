@@ -1,0 +1,7 @@
+duration: 77.3
+error: null
+passed: false
+python_modules:
+- pydjango
+python_version: '3.8'
+result: ImportError

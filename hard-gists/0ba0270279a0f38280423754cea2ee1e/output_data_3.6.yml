@@ -1,0 +1,7 @@
+duration: 277.77
+error: null
+passed: true
+python_modules:
+- keras
+python_version: '3.6'
+result: OtherPass

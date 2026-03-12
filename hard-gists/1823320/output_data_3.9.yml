@@ -1,0 +1,9 @@
+duration: 166.79
+error: null
+passed: false
+python_modules:
+- django
+- registration
+- turbogears
+python_version: '3.9'
+result: NonZeroCode

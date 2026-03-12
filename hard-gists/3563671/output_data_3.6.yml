@@ -1,0 +1,8 @@
+duration: 215.24
+error: null
+passed: false
+python_modules:
+- django
+- simplejson
+python_version: '3.6'
+result: VersionNotFound

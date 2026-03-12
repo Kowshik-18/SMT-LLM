@@ -1,0 +1,8 @@
+duration: 458.8
+error: null
+passed: false
+python_modules:
+- Pillow
+- google-api
+python_version: '3.9'
+result: AttributeError

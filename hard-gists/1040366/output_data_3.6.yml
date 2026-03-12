@@ -1,0 +1,7 @@
+duration: 145.23
+error: null
+passed: false
+python_modules:
+- gensim
+python_version: '3.6'
+result: ModuleNotFound

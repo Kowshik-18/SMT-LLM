@@ -1,0 +1,9 @@
+duration: 44.68
+error: null
+passed: true
+python_modules:
+- colormath
+- Pillow
+- numpy
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,10 @@
+duration: 359.31
+error: null
+passed: false
+python_modules:
+- django
+- boto
+- django-storages
+- six
+python_version: '3.8'
+result: ImportError

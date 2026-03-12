@@ -1,0 +1,8 @@
+duration: 101.96
+error: null
+passed: true
+python_modules:
+- django-registration
+- Django
+python_version: '2.7'
+result: Pass

@@ -1,0 +1,9 @@
+duration: 173.37
+error: null
+passed: false
+python_modules:
+- scipy
+- pyfreeling
+- numpy
+python_version: '3.9'
+result: ImportError

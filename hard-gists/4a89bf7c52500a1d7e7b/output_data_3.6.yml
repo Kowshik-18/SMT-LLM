@@ -1,0 +1,8 @@
+duration: 554.13
+error: null
+passed: false
+python_modules:
+- twisted
+- pyopenssl
+python_version: '3.6'
+result: AttributeError

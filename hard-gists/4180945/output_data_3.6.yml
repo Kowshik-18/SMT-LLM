@@ -1,0 +1,8 @@
+duration: 45.63
+error: null
+passed: true
+python_modules:
+- scene
+- Pillow
+python_version: '3.6'
+result: OtherPass

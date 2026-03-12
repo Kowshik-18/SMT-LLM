@@ -1,0 +1,9 @@
+duration: 395.32
+error: null
+passed: false
+python_modules:
+- pymel
+- maya
+- PySide6
+python_version: '3.9'
+result: ModuleNotFound

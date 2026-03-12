@@ -1,0 +1,10 @@
+duration: 118.21
+error: null
+passed: true
+python_modules:
+- geopandas
+- pandas
+- numpy
+- geojson
+python_version: '3.9'
+result: Pass

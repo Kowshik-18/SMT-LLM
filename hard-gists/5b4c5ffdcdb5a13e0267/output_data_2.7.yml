@@ -1,0 +1,10 @@
+duration: 267.12
+error: null
+passed: false
+python_modules:
+- nltk
+- slate
+- pdfminer
+- PDFDocument
+python_version: '2.7'
+result: NonZeroCode

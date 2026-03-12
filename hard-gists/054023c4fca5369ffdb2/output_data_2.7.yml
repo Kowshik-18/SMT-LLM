@@ -1,0 +1,8 @@
+duration: 42.42
+error: null
+passed: false
+python_modules:
+- clipboard
+- pyperclip
+python_version: '2.7'
+result: NonZeroCode

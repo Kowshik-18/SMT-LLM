@@ -1,0 +1,8 @@
+duration: 149.19
+error: null
+passed: false
+python_modules:
+- webvirtmgr
+- dialogs
+python_version: '2.7'
+result: ImportError

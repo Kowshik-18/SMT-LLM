@@ -1,0 +1,10 @@
+duration: 44.93
+error: null
+passed: true
+python_modules:
+- sqlalchemy
+- redis
+- python-memcached
+- requests
+python_version: '2.7'
+result: OtherPass

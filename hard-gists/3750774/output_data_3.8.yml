@@ -1,0 +1,9 @@
+duration: 354.79
+error: null
+passed: false
+python_modules:
+- django
+- django-haystack
+- django-db
+python_version: '3.8'
+result: ModuleNotFound

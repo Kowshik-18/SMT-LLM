@@ -1,0 +1,9 @@
+duration: 40.04
+error: null
+passed: true
+python_modules:
+- botocore
+- boto3
+- pycryptodome
+python_version: '3.10'
+result: OtherPass

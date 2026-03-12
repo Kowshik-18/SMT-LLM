@@ -1,0 +1,10 @@
+duration: 57.77
+error: null
+passed: true
+python_modules:
+- xgboost
+- scikit-learn
+- matplotlib
+- numpy
+python_version: '3.6'
+result: OtherPass

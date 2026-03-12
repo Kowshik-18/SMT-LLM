@@ -1,0 +1,8 @@
+duration: 636.38
+error: null
+passed: false
+python_modules:
+- numpy
+- gym
+python_version: '3.8'
+result: AttributeError

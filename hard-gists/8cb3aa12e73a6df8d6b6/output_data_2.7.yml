@@ -1,0 +1,8 @@
+duration: 175.35
+error: null
+passed: true
+python_modules:
+- plone
+- zope
+python_version: '2.7'
+result: OtherPass

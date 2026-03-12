@@ -1,0 +1,10 @@
+duration: 637.34
+error: null
+passed: true
+python_modules:
+- leveldb-py
+- caffe
+- lmdb
+- numpy
+python_version: '2.7'
+result: OtherPass

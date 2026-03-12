@@ -1,0 +1,9 @@
+duration: 73.2
+error: null
+passed: false
+python_modules:
+- pynotify
+- pygtk
+- gobject
+python_version: '2.7'
+result: NonZeroCode

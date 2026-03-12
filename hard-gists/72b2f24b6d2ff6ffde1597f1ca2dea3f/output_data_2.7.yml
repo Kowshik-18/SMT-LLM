@@ -1,0 +1,11 @@
+duration: 58.49
+error: null
+passed: true
+python_modules:
+- gdal
+- numpy
+- fiona
+- requests
+- geopandas
+python_version: '2.7'
+result: Pass

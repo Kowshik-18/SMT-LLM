@@ -1,0 +1,7 @@
+duration: 24.11
+error: null
+passed: true
+python_modules:
+- netifaces
+python_version: '3.6'
+result: OtherPass

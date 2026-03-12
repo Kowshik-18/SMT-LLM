@@ -1,0 +1,8 @@
+duration: 24.25
+error: null
+passed: true
+python_modules:
+- django
+- django-utils
+python_version: '3.6'
+result: Pass

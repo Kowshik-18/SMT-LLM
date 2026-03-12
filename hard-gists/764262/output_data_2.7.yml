@@ -1,0 +1,8 @@
+duration: 57.79
+error: null
+passed: true
+python_modules:
+- the
+- moods-python
+python_version: '2.7'
+result: OtherPass

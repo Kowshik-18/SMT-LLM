@@ -1,0 +1,10 @@
+duration: 316.64
+error: null
+passed: false
+python_modules:
+- opencv-python
+- numpy
+- RPIO
+- GPIO
+python_version: '3.9'
+result: SystemLibError

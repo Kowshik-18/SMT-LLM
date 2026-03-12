@@ -1,0 +1,7 @@
+duration: 179.14
+error: null
+passed: false
+python_modules:
+- bluepy
+python_version: '3.6'
+result: ModuleNotFound

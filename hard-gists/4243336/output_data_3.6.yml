@@ -1,0 +1,9 @@
+duration: 18.97
+error: null
+passed: true
+python_modules:
+- pygame
+- numpy
+- pyopengl
+python_version: '3.6'
+result: OtherPass

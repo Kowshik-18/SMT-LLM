@@ -1,0 +1,7 @@
+duration: 131.87
+error: null
+passed: false
+python_modules:
+- idc
+python_version: '3.9'
+result: SyntaxError

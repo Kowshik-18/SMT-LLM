@@ -1,0 +1,11 @@
+duration: 358.8
+error: null
+passed: true
+python_modules:
+- pandas
+- numpy
+- scipy
+- theano
+- pymc3
+python_version: '2.7'
+result: OtherPass

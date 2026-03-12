@@ -1,0 +1,7 @@
+duration: 28.7
+error: null
+passed: true
+python_modules:
+- python-gitlab
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 353.71
+error: null
+passed: false
+python_modules:
+- boto
+- auth
+python_version: '3.6'
+result: AttributeError

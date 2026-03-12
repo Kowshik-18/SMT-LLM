@@ -1,0 +1,10 @@
+duration: 2.4
+error: 'Error while fetching server API version: 503 Server Error for http+docker://localhost/version:
+  Service Unavailable ("Docker Desktop is unable to start")'
+passed: false
+python_modules:
+- keystone
+- unicorn
+- capstone
+python_version: '2.7'
+result: PipelineError

@@ -1,0 +1,7 @@
+duration: 70.35
+error: null
+passed: false
+python_modules:
+- ycm
+python_version: '2.7'
+result: ImportError

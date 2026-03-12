@@ -1,0 +1,8 @@
+duration: 309.99
+error: null
+passed: true
+python_modules:
+- Pillow
+- tesserwrap
+python_version: '2.7'
+result: OtherPass

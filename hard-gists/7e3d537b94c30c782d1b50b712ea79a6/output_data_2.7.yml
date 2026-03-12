@@ -1,0 +1,8 @@
+duration: 73.82
+error: null
+passed: false
+python_modules:
+- pandas
+- numpy
+python_version: '2.7'
+result: ModuleNotFound

@@ -1,0 +1,11 @@
+duration: 25.77
+error: null
+passed: true
+python_modules:
+- beautifulsoup4
+- requests
+- tabulate
+- dnspython
+- urllib3
+python_version: '2.7'
+result: OtherPass

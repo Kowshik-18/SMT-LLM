@@ -1,0 +1,9 @@
+duration: 145.87
+error: null
+passed: true
+python_modules:
+- feedparser
+- console
+- pycontacts
+python_version: '3.8'
+result: OtherPass

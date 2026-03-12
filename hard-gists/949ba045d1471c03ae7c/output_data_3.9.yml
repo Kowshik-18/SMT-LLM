@@ -1,0 +1,12 @@
+duration: 962.85
+error: null
+passed: false
+python_modules:
+- numpy
+- pandas
+- matplotlib
+- theano
+- keras
+- setuptools
+python_version: '3.9'
+result: AttributeError

@@ -1,0 +1,9 @@
+duration: 162.93
+error: null
+passed: false
+python_modules:
+- pandas
+- airflow
+- setuptools
+python_version: '2.7'
+result: NonZeroCode

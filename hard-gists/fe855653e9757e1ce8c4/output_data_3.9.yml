@@ -1,0 +1,10 @@
+duration: 356.89
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- lasagne
+- numpy
+- Theano
+python_version: '3.9'
+result: SyntaxError

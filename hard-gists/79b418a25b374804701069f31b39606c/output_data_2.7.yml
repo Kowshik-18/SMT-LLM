@@ -1,0 +1,10 @@
+duration: 17.35
+error: null
+passed: true
+python_modules:
+- numpy
+- scikit-learn
+- pandas
+- pandas_datareader
+python_version: '2.7'
+result: Pass

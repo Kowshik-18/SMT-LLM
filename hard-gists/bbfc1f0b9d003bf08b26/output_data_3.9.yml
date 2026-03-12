@@ -1,0 +1,12 @@
+duration: 821.51
+error: null
+passed: false
+python_modules:
+- lxml
+- numpy
+- pandas
+- scikit-learn
+- scipy
+- setuptools
+python_version: '3.9'
+result: NonZeroCode

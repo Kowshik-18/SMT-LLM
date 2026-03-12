@@ -1,0 +1,8 @@
+duration: 16.73
+error: null
+passed: true
+python_modules:
+- chardet
+- python-pptx
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 846.4
+error: null
+passed: false
+python_modules:
+- PySide6
+python_version: '3.6'
+result: ModuleNotFound

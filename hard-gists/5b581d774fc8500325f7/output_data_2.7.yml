@@ -1,0 +1,10 @@
+duration: 288.64
+error: null
+passed: false
+python_modules:
+- picamera
+- opencv-python
+- Image
+- zbar
+python_version: '2.7'
+result: NonZeroCode

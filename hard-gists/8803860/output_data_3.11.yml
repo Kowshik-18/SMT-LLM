@@ -1,0 +1,10 @@
+duration: 229.5
+error: null
+passed: true
+python_modules:
+- numpy
+- setuptools
+- scipy
+- matplotlib
+python_version: '3.11'
+result: OtherPass

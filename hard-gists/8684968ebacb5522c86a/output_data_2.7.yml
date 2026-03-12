@@ -1,0 +1,7 @@
+duration: 6.06
+error: null
+passed: true
+python_modules:
+- paho-mqtt
+python_version: '2.7'
+result: OtherPass

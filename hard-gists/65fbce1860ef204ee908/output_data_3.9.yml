@@ -1,0 +1,8 @@
+duration: 253.97
+error: null
+passed: false
+python_modules:
+- graphene
+- graphql-core
+python_version: '3.9'
+result: SystemLibError

@@ -1,0 +1,78 @@
+duration: 23.1
+error: null
+passed: true
+python_modules:
+- lief
+python_version: '2.7'
+result: OtherPass
+---
+python_version: 2.7
+start_time: 1772686864.4976408
+iterations:
+  iteration_1:
+    - python_module: {'lief': '0.18.5'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement lief==0.18.5 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1)\nERROR No matching distribution found for lief==0.18.5\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.18.5' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.18.5' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'lief': '0.10.1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91m    ERROR Command errored out with exit status 1\n     command /usr/local/bin/python -c 'import sys, setuptools, tokenize; sys.argv[0] = '\"'\"'/tmp/pip-install-6f0Up9/lief/setup.py'\"'\"'; __file__='\"'\"'/tmp/pip-install-6f0Up9/lief/setup.py'\"'\"';f=getattr(tokenize, '\"'\"'open'\"'\"', open)(__file__);code=f.read().replace('\"'\"'\\r\\n'\"'\"', '\"'\"'\\n'\"'\"');f.close();exec(compile(code, __file__, '\"'\"'exec'\"'\"'))' egg_info --egg-base /tmp/pip-pip-egg-info-AaoDMR\n         cwd /tmp/pip-install-6f0Up9/lief/\n    Complete output (6 lines)\n    Traceback (most recent call last)\n      File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n      File \"/tmp/pip-install-6f0Up9/lief/setup.py\", line 306\n        def format_version(version str, fmt str = fmt_dev, is_dev bool = False)\n                                  ^\n    SyntaxError invalid syntax\n    ----------------------------------------\n\u001b[0m"}
+          \u001b[91mERROR Command errored out with exit status 1 python setup.py egg_info Check the logs for full command output.\n\u001b[0m"}
+          {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.10.1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.10.1' returned a non-zero code 1
+  iteration_3:
+    - python_module: {'lief': '0.19.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement lief==0.19.2 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1)\nERROR No matching distribution found for lief==0.19.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.19.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.19.2' returned a non-zero code 1
+  iteration_4:
+    - python_module: {'lief': '0.9.0'}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 3, in <module>
+            import lief
+          File "/usr/local/lib/python2.7/site-packages/lief/__init__.py", line 4, in <module>
+            import _pylief
+        ImportError: /usr/local/lib/python2.7/site-packages/_pylief.so: cannot open shared object file: No such file or directory
+  iteration_5:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.12.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.12.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.12.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.12.0b1' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.13.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.13.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.13.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.13.0b1' returned a non-zero code 1
+  iteration_7:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.14.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.14.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.14.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.14.0b1' returned a non-zero code 1
+  iteration_8:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.15.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.15.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.15.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.15.0b1' returned a non-zero code 1
+  iteration_9:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.16.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.16.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.16.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.16.0b1' returned a non-zero code 1
+  iteration_10:
+    - python_module: {'lief': '0.9.0', '_pylief': '0.17.0b1'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement '_pylief==0.17.0b1'\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.17.0b1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 _pylief==0.17.0b1' returned a non-zero code 1
+end_time: 1772686978.022049
+total_time: 113.52440810203552

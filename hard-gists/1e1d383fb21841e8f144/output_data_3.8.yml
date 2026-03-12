@@ -1,0 +1,9 @@
+duration: 616.25
+error: null
+passed: true
+python_modules:
+- numpy
+- matplotlib
+- tensorflow
+python_version: '3.8'
+result: OtherPass

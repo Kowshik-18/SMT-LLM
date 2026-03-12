@@ -1,0 +1,9 @@
+duration: 465.65
+error: null
+passed: false
+python_modules:
+- requests
+- pandas
+- bokeh
+python_version: '3.9'
+result: AttributeError

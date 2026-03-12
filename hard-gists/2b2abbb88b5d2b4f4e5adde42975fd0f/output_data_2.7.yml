@@ -1,0 +1,7 @@
+duration: 70.78
+error: null
+passed: false
+python_modules:
+- newspaper
+python_version: '2.7'
+result: NonZeroCode

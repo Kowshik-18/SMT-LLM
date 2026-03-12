@@ -1,0 +1,7 @@
+duration: 53.18
+error: null
+passed: false
+python_modules:
+- graphite
+python_version: '3.6'
+result: SyntaxError

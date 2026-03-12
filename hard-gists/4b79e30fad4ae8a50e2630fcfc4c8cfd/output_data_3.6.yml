@@ -1,0 +1,7 @@
+duration: 6.3
+error: null
+passed: true
+python_modules:
+- python-dateutil
+python_version: '3.6'
+result: Pass

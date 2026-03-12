@@ -1,0 +1,9 @@
+duration: 235.04
+error: null
+passed: false
+python_modules:
+- django
+- jsonfield
+- south
+python_version: '3.9'
+result: AttributeError

@@ -1,0 +1,7 @@
+duration: 434.98
+error: null
+passed: true
+python_modules:
+- ansible
+python_version: '2.7'
+result: OtherPass

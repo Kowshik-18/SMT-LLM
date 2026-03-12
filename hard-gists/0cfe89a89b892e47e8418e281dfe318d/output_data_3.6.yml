@@ -1,0 +1,9 @@
+duration: 135.4
+error: null
+passed: true
+python_modules:
+- django
+- psycopg2
+- django-contrib-postgres
+python_version: '3.6'
+result: OtherPass

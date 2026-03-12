@@ -1,0 +1,9 @@
+duration: 13.44
+error: null
+passed: true
+python_modules:
+- Pillow
+- pygame
+- pyserial
+python_version: '2.7'
+result: OtherPass

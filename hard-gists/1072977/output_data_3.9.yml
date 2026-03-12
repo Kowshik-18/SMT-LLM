@@ -1,0 +1,8 @@
+duration: 158.65
+error: null
+passed: true
+python_modules:
+- django_auth_ldap
+- python-ldap
+python_version: '3.9'
+result: OtherPass

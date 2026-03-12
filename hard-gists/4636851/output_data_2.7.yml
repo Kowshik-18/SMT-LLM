@@ -1,0 +1,7 @@
+duration: 157.01
+error: null
+passed: false
+python_modules:
+- bpy
+python_version: '2.7'
+result: ModuleNotFound

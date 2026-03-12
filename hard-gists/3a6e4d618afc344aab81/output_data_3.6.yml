@@ -1,0 +1,10 @@
+duration: 411.37
+error: null
+passed: false
+python_modules:
+- pandas
+- scikit-learn
+- ggplot
+- xlrd
+python_version: '3.6'
+result: NonZeroCode

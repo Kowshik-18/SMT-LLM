@@ -1,0 +1,7 @@
+duration: 159.59
+error: null
+passed: true
+python_modules:
+- cassandra-driver
+python_version: '2.7'
+result: OtherPass

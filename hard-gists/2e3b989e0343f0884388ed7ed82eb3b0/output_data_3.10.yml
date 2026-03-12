@@ -1,0 +1,11 @@
+duration: 666.31
+error: null
+passed: false
+python_modules:
+- torchvision
+- scipy
+- torch
+- Pillow
+- numpy
+python_version: '3.10'
+result: Timeout

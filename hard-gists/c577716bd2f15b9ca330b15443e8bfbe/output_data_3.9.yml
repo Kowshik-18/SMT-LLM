@@ -1,0 +1,7 @@
+duration: 192.43
+error: null
+passed: false
+python_modules:
+- pillow
+python_version: '3.9'
+result: ModuleNotFound

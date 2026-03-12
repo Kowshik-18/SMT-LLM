@@ -1,0 +1,9 @@
+duration: 158.71
+error: null
+passed: false
+python_modules:
+- clipboard
+- console
+- editor
+python_version: '3.9'
+result: ModuleNotFound

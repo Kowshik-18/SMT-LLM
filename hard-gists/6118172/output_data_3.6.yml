@@ -1,0 +1,8 @@
+duration: 35.23
+error: null
+passed: true
+python_modules:
+- python-android
+- jnius
+python_version: '3.6'
+result: OtherPass

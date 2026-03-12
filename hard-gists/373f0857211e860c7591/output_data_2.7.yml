@@ -1,0 +1,7 @@
+duration: 20.22
+error: null
+passed: true
+python_modules:
+- scrapy
+python_version: '2.7'
+result: OtherPass

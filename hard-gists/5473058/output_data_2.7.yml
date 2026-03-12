@@ -1,0 +1,9 @@
+duration: 49.1
+error: null
+passed: true
+python_modules:
+- matplotlib
+- numpy
+- basemap
+python_version: '2.7'
+result: Pass

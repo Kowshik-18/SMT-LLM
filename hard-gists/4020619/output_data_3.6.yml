@@ -1,0 +1,9 @@
+duration: 0.16
+error: null
+passed: true
+python_modules:
+- pyobjc
+- Foundation
+- AppKit
+python_version: '3.6'
+result: OtherPass

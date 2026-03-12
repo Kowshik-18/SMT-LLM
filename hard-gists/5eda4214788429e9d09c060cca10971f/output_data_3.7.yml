@@ -1,0 +1,78 @@
+---
+python_version: 3.7
+start_time: 1772687033.819762
+iterations:
+  iteration_1:
+    - python_module: {'paho-mqtt': '2.0.1', 'rpi': '0.13.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement paho-mqtt==2.0.1 (from versions 0.4.90, 0.4.91, 0.4.92, 0.4.94, 0.9, 0.9.1, 1.0, 1.1, 1.2, 1.2.1, 1.2.2, 1.2.3, 1.3.0, 1.3.1, 1.4.0, 1.5.0, 1.5.1, 1.6.0, 1.6.1, 2.0.0rc2, 2.0.0, 2.1.0)\nERROR No matching distribution found for paho-mqtt==2.0.1\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 paho-mqtt==2.0.1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 paho-mqtt==2.0.1' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'paho-mqtt': '1.5.1', 'rpi': '0.13.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rpi==0.13.2 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for rpi==0.13.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.2' returned a non-zero code 1
+  iteration_3:
+    - python_module: {'paho-mqtt': '1.5.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 4, in <module>
+            import RPi.GPIO as GPIO
+        ModuleNotFoundError: No module named 'RPi'
+  iteration_4:
+    - python_module: {'paho-mqtt': '1.5.1', 'rpi': '0.13.4'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rpi==0.13.4 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for rpi==0.13.4\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.4' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.4' returned a non-zero code 1
+  iteration_5:
+    - python_module: {'paho-mqtt': '1.5.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 4, in <module>
+            import RPi.GPIO as GPIO
+        ModuleNotFoundError: No module named 'RPi'
+  iteration_6:
+    - python_module: {'paho-mqtt': '1.5.1', 'rpi': '0.13.6'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rpi==0.13.6 (from versions none)\nERROR No matching distribution found for rpi==0.13.6\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.6' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.6' returned a non-zero code 1
+  iteration_7:
+    - python_module: {'paho-mqtt': '1.5.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 4, in <module>
+            import RPi.GPIO as GPIO
+        ModuleNotFoundError: No module named 'RPi'
+  iteration_8:
+    - python_module: {'paho-mqtt': '1.5.1', 'rpi': '0.13.8'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rpi==0.13.8 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for rpi==0.13.8\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.8' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.8' returned a non-zero code 1
+  iteration_9:
+    - python_module: {'paho-mqtt': '1.5.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 4, in <module>
+            import RPi.GPIO as GPIO
+        ModuleNotFoundError: No module named 'RPi'
+  iteration_10:
+    - python_module: {'paho-mqtt': '1.5.1', 'rpi': '0.13.10'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement rpi==0.13.10 (from versions none)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for rpi==0.13.10\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.10' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 rpi==0.13.10' returned a non-zero code 1
+end_time: 1772687146.737419
+total_time: 112.91765689849854

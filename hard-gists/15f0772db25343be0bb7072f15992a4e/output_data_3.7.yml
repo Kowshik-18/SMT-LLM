@@ -1,0 +1,82 @@
+---
+python_version: 3.7
+start_time: 1772686864.4976408
+iterations:
+  iteration_1:
+    - python_module: {'lief': '0.13.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\nERROR Could not find a version that satisfies the requirement lief==0.13.2 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for lief==0.13.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.13.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.13.2' returned a non-zero code 1
+  iteration_2:
+    - python_module: {}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 3, in <module>
+            import lief
+        ModuleNotFoundError: No module named 'lief'
+  iteration_3:
+    - python_module: {'lief': '0.14.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\n\u001b[0m"}
+        \u001b[91mERROR Could not find a version that satisfies the requirement lief==0.14.3 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for lief==0.14.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.14.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.14.3' returned a non-zero code 1
+  iteration_4:
+    - python_module: {}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 3, in <module>
+            import lief
+        ModuleNotFoundError: No module named 'lief'
+  iteration_5:
+    - python_module: {'lief': '0.15.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\nERROR Could not find a version that satisfies the requirement lief==0.15.0 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for lief==0.15.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.15.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.15.0' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'lief': '0.17.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\n\u001b[0m"}
+        \u001b[91mERROR Could not find a version that satisfies the requirement lief==0.17.3 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for lief==0.17.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.17.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.17.3' returned a non-zero code 1
+  iteration_7:
+    - python_module: {'lief': '0.17.4'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\nERROR Could not find a version that satisfies the requirement lief==0.17.4 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\nERROR No matching distribution found for lief==0.17.4\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.17.4' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.17.4' returned a non-zero code 1
+  iteration_8:
+    - python_module: {}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 3, in <module>
+            import lief
+        ModuleNotFoundError: No module named 'lief'
+  iteration_9:
+    - python_module: {'lief': '0.16.2'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following versions that require a different python version 0.17.3 Requires-Python \u003e=3.8; 0.17.4 Requires-Python \u003e=3.8\n\u001b[0m"}
+        \u001b[91mERROR Could not find a version that satisfies the requirement lief==0.16.2 (from versions 0.8.0.post7, 0.8.1.post1, 0.8.2.post1, 0.8.3.post3, 0.9.0, 0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.11.3, 0.11.4, 0.11.5, 0.12.0, 0.12.1, 0.12.2, 0.12.3)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for lief==0.16.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.16.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 lief==0.16.2' returned a non-zero code 1
+  iteration_10:
+    - python_module: {'lief': '0.12.3'}
+    - error_type: None
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 62, in <module>
+            path = sys.argv[1]
+        IndexError: list index out of range
+end_time: 1772687011.7172632
+total_time: 147.21962237358093

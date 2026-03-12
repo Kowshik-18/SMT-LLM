@@ -1,0 +1,8 @@
+duration: 36.59
+error: null
+passed: true
+python_modules:
+- django
+- Pillow
+python_version: '2.7'
+result: Pass

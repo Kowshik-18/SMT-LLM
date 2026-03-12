@@ -1,0 +1,8 @@
+duration: 249.19
+error: null
+passed: true
+python_modules:
+- ROOT
+- mpi4py
+python_version: '3.11'
+result: OtherPass

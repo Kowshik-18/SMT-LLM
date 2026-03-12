@@ -1,0 +1,9 @@
+duration: 60.81
+error: null
+passed: true
+python_modules:
+- zbar
+- Image
+- qrcode
+python_version: '3.9'
+result: OtherPass

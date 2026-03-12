@@ -1,0 +1,8 @@
+duration: 190.18
+error: null
+passed: false
+python_modules:
+- jpype1
+- burp
+python_version: '2.7'
+result: ImportError

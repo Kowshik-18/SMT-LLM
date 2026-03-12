@@ -1,0 +1,8 @@
+duration: 7.76
+error: null
+passed: true
+python_modules:
+- redis
+- django
+python_version: '2.7'
+result: Pass

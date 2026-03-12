@@ -1,0 +1,7 @@
+duration: 50.35
+error: null
+passed: true
+python_modules:
+- scikit-learn
+python_version: '2.7'
+result: OtherPass

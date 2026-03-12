@@ -1,0 +1,7 @@
+duration: 104.48
+error: null
+passed: true
+python_modules:
+- IPython
+python_version: '2.7'
+result: OtherPass

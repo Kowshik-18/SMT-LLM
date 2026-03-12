@@ -1,0 +1,7 @@
+duration: 135.0
+error: null
+passed: false
+python_modules:
+- Pillow
+python_version: '3.6'
+result: VersionNotFound

@@ -1,0 +1,8 @@
+duration: 136.03
+error: null
+passed: true
+python_modules:
+- matplotlib
+- vtk
+python_version: '3.8'
+result: OtherPass

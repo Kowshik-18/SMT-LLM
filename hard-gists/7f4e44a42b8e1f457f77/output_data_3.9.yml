@@ -1,0 +1,9 @@
+duration: 390.64
+error: null
+passed: false
+python_modules:
+- matplotlib
+- PyQt5
+- numpy
+python_version: '3.9'
+result: ModuleNotFound

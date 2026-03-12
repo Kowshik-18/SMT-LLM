@@ -1,0 +1,7 @@
+duration: 595.35
+error: null
+passed: false
+python_modules:
+- ghost
+python_version: '2.7'
+result: ImportError

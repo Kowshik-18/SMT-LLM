@@ -1,0 +1,11 @@
+duration: 979.42
+error: null
+passed: true
+python_modules:
+- numpy
+- tensorflow
+- keras
+- tqdm
+- tensorflow-keras
+python_version: '2.7'
+result: OtherPass

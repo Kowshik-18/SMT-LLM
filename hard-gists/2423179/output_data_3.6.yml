@@ -1,0 +1,8 @@
+duration: 745.25
+error: null
+passed: false
+python_modules:
+- PySide6
+- matplotlib
+python_version: '3.6'
+result: ModuleNotFound

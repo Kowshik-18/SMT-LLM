@@ -1,0 +1,8 @@
+duration: 16.79
+error: null
+passed: true
+python_modules:
+- python-ev3dev
+- evdev
+python_version: '3.6'
+result: OtherPass

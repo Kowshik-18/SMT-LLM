@@ -1,0 +1,11 @@
+duration: 290.23
+error: null
+passed: true
+python_modules:
+- patsy
+- scipy
+- pandas
+- numpy
+- statsmodels
+python_version: '3.8'
+result: OtherPass

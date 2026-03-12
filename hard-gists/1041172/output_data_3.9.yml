@@ -1,0 +1,8 @@
+duration: 358.04
+error: null
+passed: false
+python_modules:
+- gameduino
+- pillow
+python_version: '3.9'
+result: ModuleNotFound

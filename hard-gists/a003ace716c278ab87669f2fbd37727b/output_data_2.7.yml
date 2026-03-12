@@ -1,0 +1,8 @@
+duration: 27.96
+error: null
+passed: true
+python_modules:
+- lasagne
+- theano
+python_version: '2.7'
+result: OtherPass

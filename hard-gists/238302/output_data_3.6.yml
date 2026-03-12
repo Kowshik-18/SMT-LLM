@@ -1,0 +1,7 @@
+duration: 9.99
+error: null
+passed: true
+python_modules:
+- svn
+python_version: '3.6'
+result: OtherPass

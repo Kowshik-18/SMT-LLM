@@ -1,0 +1,7 @@
+duration: 386.58
+error: null
+passed: false
+python_modules:
+- scrapy
+python_version: '3.9'
+result: ModuleNotFound

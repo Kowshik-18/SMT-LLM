@@ -1,0 +1,7 @@
+duration: 26.07
+error: null
+passed: true
+python_modules:
+- pysecuritycenter
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 501.94
+error: null
+passed: false
+python_modules:
+- maya
+- sip
+- PyQt5
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 51.64
+error: null
+passed: true
+python_modules:
+- python-memcached
+- Flask
+- Werkzeug
+python_version: '2.7'
+result: Pass

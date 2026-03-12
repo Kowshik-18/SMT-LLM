@@ -1,0 +1,8 @@
+duration: 60.43
+error: null
+passed: true
+python_modules:
+- moviepy
+- matplotlib
+python_version: '2.7'
+result: OtherPass

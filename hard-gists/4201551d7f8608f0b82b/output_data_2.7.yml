@@ -1,0 +1,8 @@
+duration: 99.12
+error: null
+passed: true
+python_modules:
+- numpy
+- gensim
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,10 @@
+duration: 22.46
+error: null
+passed: true
+python_modules:
+- python-cjson
+- twitter
+- generic
+- django
+python_version: '2.7'
+result: OtherPass

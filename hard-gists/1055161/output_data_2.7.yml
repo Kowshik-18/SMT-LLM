@@ -1,0 +1,7 @@
+duration: 24.39
+error: null
+passed: false
+python_modules:
+- cv
+python_version: '2.7'
+result: VersionNotFound

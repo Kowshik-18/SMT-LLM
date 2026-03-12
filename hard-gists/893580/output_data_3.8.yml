@@ -1,0 +1,7 @@
+duration: 34.81
+error: null
+passed: true
+python_modules:
+- biopython
+python_version: '3.8'
+result: OtherPass

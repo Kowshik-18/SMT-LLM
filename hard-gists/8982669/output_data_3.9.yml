@@ -1,0 +1,9 @@
+duration: 270.85
+error: null
+passed: false
+python_modules:
+- feedparser
+- console
+- pycontacts
+python_version: '3.9'
+result: ModuleNotFound

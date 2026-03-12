@@ -1,0 +1,7 @@
+duration: 20.95
+error: null
+passed: true
+python_modules:
+- python-nomad
+python_version: '2.7'
+result: OtherPass

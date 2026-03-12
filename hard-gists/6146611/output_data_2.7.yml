@@ -1,0 +1,9 @@
+duration: 14.54
+error: null
+passed: true
+python_modules:
+- RPIO
+- numpy
+- opencv-python
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 13.15
+error: null
+passed: true
+python_modules:
+- PyYAML
+- six
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 47.21
+error: null
+passed: false
+python_modules:
+- supervisor
+python_version: '2.7'
+result: AttributeError

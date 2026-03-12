@@ -1,0 +1,8 @@
+duration: 9.19
+error: null
+passed: true
+python_modules:
+- fabric
+- PyYAML
+python_version: '2.7'
+result: OtherPass

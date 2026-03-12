@@ -1,0 +1,7 @@
+duration: 4.38
+error: null
+passed: true
+python_modules:
+- sublime
+python_version: '2.7'
+result: OtherPass

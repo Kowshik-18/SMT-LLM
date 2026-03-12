@@ -1,0 +1,9 @@
+duration: 431.31
+error: null
+passed: false
+python_modules:
+- praw
+- Image
+- Pillow
+python_version: '2.7'
+result: SyntaxError

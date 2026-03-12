@@ -1,0 +1,9 @@
+duration: 29.54
+error: null
+passed: true
+python_modules:
+- scrapy
+- twisted
+- carrot
+python_version: '2.7'
+result: OtherPass

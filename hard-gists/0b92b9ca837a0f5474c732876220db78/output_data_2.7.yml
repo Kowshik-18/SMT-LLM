@@ -1,0 +1,12 @@
+duration: 143.36
+error: null
+passed: false
+python_modules:
+- apiclient
+- oauth2client
+- flask
+- httplib2
+- discovery
+- urllib3
+python_version: '2.7'
+result: SyntaxError

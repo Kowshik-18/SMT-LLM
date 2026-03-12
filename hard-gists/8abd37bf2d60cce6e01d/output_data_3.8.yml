@@ -1,0 +1,7 @@
+duration: 124.21
+error: null
+passed: true
+python_modules:
+- PyQt5
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 0.0
+error: null
+passed: true
+python_modules:
+- Pillow
+- pyobjc
+- 'null'
+python_version: '2.7'
+result: OtherPass

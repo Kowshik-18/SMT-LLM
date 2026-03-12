@@ -1,0 +1,8 @@
+duration: 183.92
+error: null
+passed: false
+python_modules:
+- IPython
+- ipapi
+python_version: '3.6'
+result: ImportError

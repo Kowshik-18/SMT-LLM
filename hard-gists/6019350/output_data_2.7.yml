@@ -1,0 +1,9 @@
+duration: 226.75
+error: null
+passed: true
+python_modules:
+- PyQt4
+- sip
+- pandas
+python_version: '2.7'
+result: OtherPass

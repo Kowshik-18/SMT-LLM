@@ -1,0 +1,11 @@
+duration: 1134.23
+error: null
+passed: true
+python_modules:
+- python-qt
+- PySide2
+- shiboken2
+- QtWidgets
+- maya
+python_version: '2.7'
+result: OtherPass

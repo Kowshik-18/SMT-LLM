@@ -1,0 +1,7 @@
+duration: 32.21
+error: null
+passed: false
+python_modules:
+- airflow
+python_version: '3.6'
+result: VersionNotFound

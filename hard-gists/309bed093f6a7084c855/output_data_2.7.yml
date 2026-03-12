@@ -1,0 +1,9 @@
+duration: 607.17
+error: null
+passed: false
+python_modules:
+- elasticsearch
+- statsmodels
+- numpy
+python_version: '2.7'
+result: ImportError

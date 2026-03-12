@@ -1,0 +1,9 @@
+duration: 646.64
+error: null
+passed: false
+python_modules:
+- python-jr
+- matplotlib
+- numpy
+python_version: '3.9'
+result: ModuleNotFound

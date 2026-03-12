@@ -1,0 +1,7 @@
+duration: 68.93
+error: null
+passed: false
+python_modules:
+- pyfsevents
+python_version: '3.9'
+result: NonZeroCode

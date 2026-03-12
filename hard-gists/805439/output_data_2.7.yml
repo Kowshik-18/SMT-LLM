@@ -1,0 +1,11 @@
+duration: 93.52
+error: null
+passed: false
+python_modules:
+- users
+- baseline
+- pyramid
+- SQLAlchemy
+- zope.interface
+python_version: '2.7'
+result: ImportError

@@ -1,0 +1,9 @@
+duration: 382.55
+error: null
+passed: false
+python_modules:
+- numpy
+- Pillow
+- wand
+python_version: '3.9'
+result: SyntaxError

@@ -1,0 +1,7 @@
+duration: 55.74
+error: null
+passed: true
+python_modules:
+- appscript
+python_version: '3.10'
+result: OtherPass

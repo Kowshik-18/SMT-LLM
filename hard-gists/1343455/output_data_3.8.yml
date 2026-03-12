@@ -1,0 +1,163 @@
+---
+python_version: 3.8
+start_time: 1772685967.406527
+iterations:
+  iteration_1:
+    - python_module: {'txpostgres': '0.14.2', 'websocket': '16.0.0', 'twisted': '22.10.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement txpostgres==0.14.2 (from versions 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.5.0, 0.6.0, 0.7.0, 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for txpostgres==0.14.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==0.14.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==0.14.2' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'txpostgres': '1.7.0', 'websocket': '16.0.0', 'twisted': '22.10.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement websocket==16.0.0 (from versions 0.2.1)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for websocket==16.0.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==16.0.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==16.0.0' returned a non-zero code 1
+  iteration_3:
+    - python_module: {'txpostgres': '1.7.0', 'websocket': '0.2.1', 'twisted': '22.10.3'}
+    - error_type: NonZeroCode
+    - error: |
+        {"error":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1","errorDetail":{"code":1,"message":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1"}}
+  iteration_4:
+    - python_module: {'txpostgres': '1.7.0', 'websocket': '16.0.2', 'twisted': '22.10.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement websocket==16.0.2 (from versions 0.2.1)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for websocket==16.0.2\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==16.0.2' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==16.0.2' returned a non-zero code 1
+  iteration_5:
+    - python_module: {'txpostgres': '1.7.0', 'twisted': '22.10.3'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement twisted==22.10.3 (from versions 2.1.0, 9.0.0, 10.0.0, 10.1.0, 10.2.0, 11.0.0, 11.1.0, 12.0.0, 12.1.0, 12.2.0, 12.3.0, 13.0.0, 13.1.0, 13.2.0, 14.0.0, 14.0.1, 14.0.2, 15.0.0, 15.1.0, 15.2.0, 15.2.1, 15.3.0, 15.4.0, 15.5.0, 16.0.0, 16.1.0, 16.1.1, 16.2.0, 16.3.0, 16.3.1, 16.3.2, 16.4.0, 16.4.1, 16.5.0rc1, 16.5.0rc2, 16.5.0, 16.6.0rc1, 16.6.0, 16.7.0rc1, 16.7.0rc2, 17.1.0rc1, 17.1.0, 17.5.0, 17.9.0rc1, 17.9.0, 18.4.0rc1, 18.4.0, 18.7.0rc1, 18.7.0rc2, 18.7.0, 18.9.0rc1, 18.9.0, 19.2.0rc1, 19.2.0rc2, 19.2.0, 19.2.1, 19.7.0rc1, 19.7.0, 19.10.0rc1, 19.10.0, 20.3.0rc1, 20.3.0, 21.2.0rc1, 21.2.0, 21.7.0rc1, 21.7.0rc2, 21.7.0rc3, 21.7.0, 22.1.0rc1, 22.1.0, 22.2.0rc1, 22.2.0, 22.4.0rc1, 22.4.0, 22.8.0rc1, 22.8.0, 22.10.0rc1, 22.10.0, 23.8.0rc1, 23.8.0, 23.10.0rc1, 23.10.0, 24.2.0rc1, 24.3.0, 24.7.0rc1, 24.7.0rc2, 24.7.0, 24.10.0rc1, 24.10.0, 24.11.0rc1, 24.11.0rc2, 24.11.0, 25.5.0rc1, 25.5.0)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for twisted==22.10.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 twisted==22.10.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 twisted==22.10.3' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'txpostgres': '1.7.0', 'twisted': '22.10.3'}
+    - error_type: None
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/txpostgres.py", line 47, in <module>
+            from zope.interface.declarations import implementer
+        ModuleNotFoundError: No module named 'zope'
+  iteration_7:
+    - python_module: {'txpostgres': '1.7.0', 'twisted': '22.10.3'}
+    - error_type: None
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/txpostgres.py", line 47, in <module>
+            from zope.interface.declarations import implementer
+        ModuleNotFoundError: No module named 'zope'
+  iteration_8:
+    - python_module: {'txpostgres': '1.7.0'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/txpostgres.py", line 47, in <module>
+            from zope.interface.declarations import implementer
+        ModuleNotFoundError: No module named 'zope'
+  iteration_9:
+    - python_module: {'txpostgres': '1.7.0', 'zope': '<result>'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91mERROR Invalid requirement 'zope==\u003cresult\u003e' Expected end or semicolon (after name and no valid version specifier)\n    zope==\u003cresult\u003e\n        ^\n\u001b[0m"}
+          {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 zope==\u003cresult\u003e' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 zope==\u003cresult\u003e' returned a non-zero code 1
+  iteration_10:
+    - python_module: {'txpostgres': '1.7.0', 'zope': '3.5.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Ignored the following yanked versions 5.0a1, 5.0a2\n\u001b[0m"}
+        \u001b[91mERROR Could not find a version that satisfies the requirement zope==3.5.0 (from versions 4.0b1, 4.0b2, 4.0b3, 4.0b4, 4.0b5, 4.0b6, 4.0b7, 4.0b8, 4.0b9, 4.0b10, 4.0, 4.1, 4.1.1, 4.1.2, 4.1.3, 4.2, 4.2.1, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.4.4, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5, 4.6, 4.6.1, 4.6.2, 4.6.3, 4.7, 4.8, 4.8.1, 4.8.2, 4.8.3, 4.8.4, 4.8.5, 4.8.6, 4.8.7, 4.8.8, 4.8.9, 4.8.10, 4.8.11, 5.0, 5.1, 5.1.1, 5.1.2, 5.2, 5.2.1, 5.3, 5.4, 5.5, 5.5.1, 5.5.2, 5.6, 5.7, 5.7.1, 5.7.2, 5.7.3, 5.8, 5.8.1, 5.8.2, 5.8.3, 5.8.4, 5.8.5, 5.8.6, 5.9, 5.10, 5.11, 5.11.1, 5.12)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for zope==3.5.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 zope==3.5.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 zope==3.5.0' returned a non-zero code 1
+end_time: 1772686137.244981
+total_time: 169.83845400810242---
+python_version: 3.8
+start_time: 1772686401.0946429
+iterations:
+  iteration_1:
+    - python_module: {'txpostgres': '2.10.0', 'websocket': '10.3', 'twisted': '22.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement txpostgres==2.10.0 (from versions 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.5.0, 0.6.0, 0.7.0, 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for txpostgres==2.10.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.10.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.10.0' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'websocket': '10.3', 'twisted': '22.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement websocket==10.3 (from versions 0.2.1)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for websocket==10.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==10.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==10.3' returned a non-zero code 1
+  iteration_3:
+    - python_module: {'websocket': '0.2.1', 'twisted': '22.10.0'}
+    - error_type: NonZeroCode
+    - error: |
+        {"error":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1","errorDetail":{"code":1,"message":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1"}}
+  iteration_4:
+    - python_module: {'websocket': '0.2.1', 'twisted': '22.10.0'}
+    - error_type: NonZeroCode
+    - error: |
+        {"error":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1","errorDetail":{"code":1,"message":"The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.2.1' returned a non-zero code: 1"}}
+  iteration_5:
+    - python_module: {'websocket': '0.15.3', 'twisted': '22.10.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement websocket==0.15.3 (from versions 0.2.1)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for websocket==0.15.3\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.15.3' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 websocket==0.15.3' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'twisted': '22.10.0'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+        ModuleNotFoundError: No module named 'txpostgres'
+  iteration_7:
+    - python_module: {'twisted': '22.10.0', 'txpostgres': '2.9.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement txpostgres==2.9.0 (from versions 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.5.0, 0.6.0, 0.7.0, 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for txpostgres==2.9.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.9.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.9.0' returned a non-zero code 1
+  iteration_8:
+    - python_module: {'twisted': '22.10.0'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+        ModuleNotFoundError: No module named 'txpostgres'
+  iteration_9:
+    - python_module: {'twisted': '22.10.0', 'txpostgres': '2.11.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement txpostgres==2.11.0 (from versions 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.5.0, 0.6.0, 0.7.0, 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0, 1.6.0, 1.7.0)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for txpostgres==2.11.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.11.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 txpostgres==2.11.0' returned a non-zero code 1
+  iteration_10:
+    - python_module: {'twisted': '22.10.0', 'txpostgres': '1.7.0'}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 18, in <module>
+            from txpostgres import txpostgres
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/txpostgres.py", line 52, in <module>
+            from txpostgres.psycopg2_impl import psycopg2
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/psycopg2_impl.py", line 45, in <module>
+            psycopg2 = _try_psycopg2_impl()
+          File "/usr/local/lib/python3.8/site-packages/txpostgres/psycopg2_impl.py", line 42, in _try_psycopg2_impl
+            raise ImportError('no module named psycopg2, psycopg2cffi or psycopg2ct')
+        ImportError: no module named psycopg2, psycopg2cffi or psycopg2ct
+end_time: 1772686576.955626
+total_time: 175.86098313331604

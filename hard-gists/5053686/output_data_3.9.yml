@@ -1,0 +1,11 @@
+duration: 555.71
+error: null
+passed: false
+python_modules:
+- pandas
+- statsmodels
+- scipy
+- numpy
+- patsy
+python_version: '3.9'
+result: NonZeroCode

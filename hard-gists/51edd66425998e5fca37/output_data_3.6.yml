@@ -1,0 +1,9 @@
+duration: 2.89
+error: null
+passed: true
+python_modules:
+- UIKit
+- console
+- Foundation
+python_version: '3.6'
+result: OtherPass

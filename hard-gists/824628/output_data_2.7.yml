@@ -1,0 +1,10 @@
+duration: 540.11
+error: null
+passed: false
+python_modules:
+- hotspot
+- twitter
+- django
+- simplejson
+python_version: '2.7'
+result: NonZeroCode

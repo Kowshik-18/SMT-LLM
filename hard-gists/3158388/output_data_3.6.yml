@@ -1,0 +1,9 @@
+duration: 420.52
+error: null
+passed: true
+python_modules:
+- django
+- generic
+- south
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 69.81
+error: null
+passed: true
+python_modules:
+- twisted
+python_version: '3.6'
+result: OtherPass

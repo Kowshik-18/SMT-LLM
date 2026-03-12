@@ -1,0 +1,12 @@
+duration: 143.05
+error: null
+passed: true
+python_modules:
+- topics
+- animation
+- scene
+- helpers
+- numpy
+- mobject
+python_version: '3.8'
+result: OtherPass

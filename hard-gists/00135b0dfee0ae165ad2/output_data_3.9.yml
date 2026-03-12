@@ -1,0 +1,9 @@
+duration: 159.08
+error: null
+passed: true
+python_modules:
+- maya
+- sip
+- PyQt4
+python_version: '3.9'
+result: OtherPass

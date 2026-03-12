@@ -1,0 +1,9 @@
+duration: 11.76
+error: null
+passed: true
+python_modules:
+- v4l2
+- numpy
+- scipy
+python_version: '2.7'
+result: OtherPass

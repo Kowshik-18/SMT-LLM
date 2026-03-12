@@ -1,0 +1,11 @@
+duration: 521.17
+error: null
+passed: true
+python_modules:
+- msrest
+- azure-mgmt
+- mgmt
+- azure-mgmt-compute
+- azure-mgmt-network
+python_version: '2.7'
+result: OtherPass

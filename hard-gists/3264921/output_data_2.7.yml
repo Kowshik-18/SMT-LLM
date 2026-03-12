@@ -1,0 +1,7 @@
+duration: 100.54
+error: null
+passed: true
+python_modules:
+- lxml
+python_version: '2.7'
+result: Pass

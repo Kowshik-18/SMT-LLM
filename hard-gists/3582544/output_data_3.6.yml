@@ -1,0 +1,8 @@
+duration: 1139.31
+error: null
+passed: false
+python_modules:
+- kivy
+- bcm
+python_version: '3.6'
+result: NonZeroCode

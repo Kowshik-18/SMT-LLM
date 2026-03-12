@@ -1,0 +1,7 @@
+duration: 30.61
+error: null
+passed: true
+python_modules:
+- pyspark
+python_version: '2.7'
+result: OtherPass

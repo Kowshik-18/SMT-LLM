@@ -1,0 +1,7 @@
+duration: 116.96
+error: null
+passed: false
+python_modules:
+- gitpython
+python_version: '3.6'
+result: SystemLibError

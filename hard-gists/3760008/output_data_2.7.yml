@@ -1,0 +1,9 @@
+duration: 22.3
+error: null
+passed: true
+python_modules:
+- nose
+- mongoengine
+- django
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 63.06
+error: null
+passed: true
+python_modules:
+- pylibvirt
+python_version: '3.8'
+result: OtherPass

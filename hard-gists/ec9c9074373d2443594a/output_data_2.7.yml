@@ -1,0 +1,10 @@
+duration: 688.47
+error: null
+passed: false
+python_modules:
+- numpy
+- scipy
+- caffe2
+- tools
+python_version: '2.7'
+result: ImportError

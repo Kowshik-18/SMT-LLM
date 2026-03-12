@@ -1,0 +1,12 @@
+duration: 839.01
+error: null
+passed: false
+python_modules:
+- image
+- opencv-python
+- pytesseract
+- rospy2
+- numpy
+- Pillow
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,8 @@
+duration: 55.98
+error: null
+passed: false
+python_modules:
+- pyguardian
+- tastypie-client
+python_version: '2.7'
+result: ModuleNotFound

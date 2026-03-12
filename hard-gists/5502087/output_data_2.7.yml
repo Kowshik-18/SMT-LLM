@@ -1,0 +1,7 @@
+duration: 35.06
+error: null
+passed: false
+python_modules:
+- python-mega
+python_version: '2.7'
+result: VersionNotFound

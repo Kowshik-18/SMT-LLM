@@ -1,0 +1,7 @@
+duration: 75.69
+error: null
+passed: false
+python_modules:
+- pyi3
+python_version: '3.6'
+result: ModuleNotFound

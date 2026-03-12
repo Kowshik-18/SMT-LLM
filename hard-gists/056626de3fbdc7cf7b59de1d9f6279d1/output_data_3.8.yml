@@ -1,0 +1,8 @@
+duration: 214.7
+error: null
+passed: true
+python_modules:
+- opencv-python
+- imutils
+python_version: '3.8'
+result: OtherPass

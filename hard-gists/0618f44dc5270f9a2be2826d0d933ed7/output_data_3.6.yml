@@ -1,0 +1,8 @@
+duration: 16.28
+error: null
+passed: true
+python_modules:
+- django
+- raven
+python_version: '3.6'
+result: Pass

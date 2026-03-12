@@ -1,0 +1,8 @@
+duration: 20.59
+error: null
+passed: true
+python_modules:
+- word2vec
+- Cython
+python_version: '2.7'
+result: OtherPass

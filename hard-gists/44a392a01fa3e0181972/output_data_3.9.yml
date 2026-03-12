@@ -1,0 +1,11 @@
+duration: 741.43
+error: null
+passed: false
+python_modules:
+- numpy
+- matplotlib
+- vtk
+- 'null'
+- setuptools
+python_version: '3.9'
+result: ExecutionError

@@ -1,0 +1,11 @@
+duration: 285.84
+error: null
+passed: true
+python_modules:
+- pygtk
+- IPython
+- pywebkit
+- pygobject
+- pymongo
+python_version: '2.7'
+result: OtherPass

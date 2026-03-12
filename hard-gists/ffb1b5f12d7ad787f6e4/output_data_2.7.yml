@@ -1,0 +1,12 @@
+duration: 288.12
+error: null
+passed: false
+python_modules:
+- flask-security
+- flask-sqlalchemy
+- wtforms
+- flask_mail
+- flask
+- flask-admin
+python_version: '2.7'
+result: VersionNotFound

@@ -1,0 +1,8 @@
+duration: 203.74
+error: null
+passed: true
+python_modules:
+- flexget
+- pyputio
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,10 @@
+duration: 289.41
+error: null
+passed: true
+python_modules:
+- numpy
+- matplotlib
+- scipy
+- lena
+python_version: '3.10'
+result: OtherPass

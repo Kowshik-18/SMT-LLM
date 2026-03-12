@@ -1,0 +1,8 @@
+duration: 212.8
+error: null
+passed: true
+python_modules:
+- awesome
+- tw2-core
+python_version: '3.8'
+result: OtherPass

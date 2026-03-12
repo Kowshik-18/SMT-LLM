@@ -1,0 +1,11 @@
+duration: 787.96
+error: null
+passed: false
+python_modules:
+- scipy
+- numpy
+- nupic
+- scikit-learn
+- Cython
+python_version: '2.7'
+result: VersionNotFound

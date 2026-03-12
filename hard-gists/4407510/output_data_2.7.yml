@@ -1,0 +1,8 @@
+duration: 70.67
+error: null
+passed: true
+python_modules:
+- twisted
+- tornado
+python_version: '2.7'
+result: OtherPass

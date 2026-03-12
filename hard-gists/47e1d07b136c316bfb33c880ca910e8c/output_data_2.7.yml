@@ -1,0 +1,7 @@
+duration: 167.8
+error: null
+passed: true
+python_modules:
+- flake8
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 221.65
+error: null
+passed: false
+python_modules:
+- progressbar
+- numpy
+- torch
+python_version: '2.7'
+result: VersionNotFound

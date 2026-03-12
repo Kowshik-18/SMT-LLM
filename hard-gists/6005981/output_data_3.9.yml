@@ -1,0 +1,9 @@
+duration: 287.3
+error: null
+passed: false
+python_modules:
+- pygame
+- pyvec
+- vec
+python_version: '3.9'
+result: ImportError

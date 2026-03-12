@@ -1,0 +1,7 @@
+duration: 112.11
+error: null
+passed: true
+python_modules:
+- pylibemu
+python_version: '2.7'
+result: OtherPass

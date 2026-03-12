@@ -1,0 +1,7 @@
+duration: 38.27
+error: null
+passed: false
+python_modules:
+- ranger
+python_version: '2.7'
+result: ModuleNotFound

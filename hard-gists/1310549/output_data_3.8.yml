@@ -1,0 +1,9 @@
+duration: 115.74
+error: null
+passed: false
+python_modules:
+- django
+- django-core
+- django-utils
+python_version: '3.8'
+result: SyntaxError

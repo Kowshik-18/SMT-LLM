@@ -1,0 +1,8 @@
+duration: 168.55
+error: null
+passed: true
+python_modules:
+- numpy
+- pandas
+python_version: '3.6'
+result: OtherPass

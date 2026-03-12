@@ -1,0 +1,11 @@
+duration: 1234.41
+error: null
+passed: true
+python_modules:
+- vtk
+- SimpleITK
+- tensorflow
+- numpy
+- scipy
+python_version: '3.9'
+result: OtherPass

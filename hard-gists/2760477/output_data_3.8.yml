@@ -1,0 +1,7 @@
+duration: 173.21
+error: null
+passed: true
+python_modules:
+- fabric
+python_version: '3.8'
+result: OtherPass

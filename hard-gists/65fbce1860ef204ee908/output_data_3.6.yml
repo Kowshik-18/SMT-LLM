@@ -1,0 +1,8 @@
+duration: 29.39
+error: null
+passed: true
+python_modules:
+- graphql
+- graphene
+python_version: '3.6'
+result: OtherPass

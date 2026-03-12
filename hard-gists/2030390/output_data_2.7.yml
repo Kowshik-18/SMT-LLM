@@ -1,0 +1,7 @@
+duration: 37.8
+error: null
+passed: false
+python_modules:
+- MySQL-python
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,8 @@
+duration: 126.85
+error: null
+passed: false
+python_modules:
+- sound
+- scene
+python_version: '3.6'
+result: AttributeError

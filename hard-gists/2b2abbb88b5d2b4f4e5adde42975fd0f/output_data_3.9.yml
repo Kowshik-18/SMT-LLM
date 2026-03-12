@@ -1,0 +1,9 @@
+duration: 270.19
+error: null
+passed: false
+python_modules:
+- requests
+- beautifulsoup4
+- newspaper
+python_version: '3.9'
+result: NonZeroCode

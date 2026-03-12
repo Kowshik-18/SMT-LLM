@@ -1,0 +1,10 @@
+duration: 155.49
+error: null
+passed: true
+python_modules:
+- scikit-image
+- numpy
+- pymba
+- moviepy
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 544.52
+error: null
+passed: false
+python_modules:
+- kivy
+- bcm
+- 'null'
+python_version: '2.7'
+result: SyntaxError

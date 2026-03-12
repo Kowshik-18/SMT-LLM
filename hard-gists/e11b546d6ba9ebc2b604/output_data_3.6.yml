@@ -1,0 +1,8 @@
+duration: 0.0
+error: null
+passed: true
+python_modules:
+- None
+- pyobjc
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 251.28
+error: null
+passed: false
+python_modules:
+- pyopencl
+- numpy
+- PyQt5
+python_version: '2.7'
+result: SystemLibError

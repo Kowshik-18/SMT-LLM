@@ -1,0 +1,7 @@
+duration: 246.19
+error: null
+passed: false
+python_modules:
+- webassets
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 152.72
+error: null
+passed: false
+python_modules:
+- smbus
+python_version: '3.8'
+result: SystemLibError

@@ -1,0 +1,11 @@
+duration: 469.58
+error: null
+passed: true
+python_modules:
+- mypackage
+- baz
+- wxPython
+- chaco
+- python-local
+python_version: '2.7'
+result: OtherPass

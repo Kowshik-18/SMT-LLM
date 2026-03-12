@@ -1,0 +1,8 @@
+duration: 297.32
+error: null
+passed: false
+python_modules:
+- pdfminer
+- PDFDocument
+python_version: '3.9'
+result: SyntaxError

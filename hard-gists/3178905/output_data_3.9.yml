@@ -1,0 +1,8 @@
+duration: 229.02
+error: null
+passed: false
+python_modules:
+- django
+- boto
+python_version: '3.9'
+result: ModuleNotFound

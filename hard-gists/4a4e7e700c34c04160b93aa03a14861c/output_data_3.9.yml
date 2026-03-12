@@ -1,0 +1,10 @@
+duration: 373.99
+error: null
+passed: true
+python_modules:
+- seaborn
+- scipy
+- pandas
+- arsenal
+python_version: '3.9'
+result: OtherPass

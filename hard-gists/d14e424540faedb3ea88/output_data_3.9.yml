@@ -1,0 +1,7 @@
+duration: 165.36
+error: null
+passed: false
+python_modules:
+- odoo
+python_version: '3.9'
+result: SyntaxError

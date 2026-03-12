@@ -1,0 +1,9 @@
+duration: 147.37
+error: null
+passed: false
+python_modules:
+- google
+- ndb
+- tipfy
+python_version: '3.6'
+result: ModuleNotFound

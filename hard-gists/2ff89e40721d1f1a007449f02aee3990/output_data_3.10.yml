@@ -1,0 +1,9 @@
+duration: 532.78
+error: null
+passed: true
+python_modules:
+- numpy
+- pyopengl
+- numba
+python_version: '3.10'
+result: OtherPass

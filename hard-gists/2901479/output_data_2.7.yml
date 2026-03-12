@@ -1,0 +1,12 @@
+duration: 101.01
+error: null
+passed: true
+python_modules:
+- flask
+- flask_heroku
+- flask_sslify
+- raven
+- blinker
+- Markup
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 577.69
+error: null
+passed: false
+python_modules:
+- pippi
+python_version: '3.6'
+result: NonZeroCode

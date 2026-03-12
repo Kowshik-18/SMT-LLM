@@ -1,0 +1,7 @@
+duration: 50.0
+error: null
+passed: true
+python_modules:
+- pyaudio
+python_version: '3.8'
+result: Pass

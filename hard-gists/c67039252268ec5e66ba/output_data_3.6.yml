@@ -1,0 +1,8 @@
+duration: 162.27
+error: null
+passed: false
+python_modules:
+- bcc
+- pytest
+python_version: '3.6'
+result: ImportError

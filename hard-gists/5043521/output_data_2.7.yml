@@ -1,0 +1,8 @@
+duration: 18.33
+error: null
+passed: true
+python_modules:
+- torndb
+- mysqlclient
+python_version: '2.7'
+result: OtherPass

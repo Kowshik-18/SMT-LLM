@@ -1,0 +1,8 @@
+duration: 12.4
+error: null
+passed: true
+python_modules:
+- Pillow
+- networkx
+python_version: '2.7'
+result: OtherPass

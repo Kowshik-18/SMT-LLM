@@ -1,0 +1,10 @@
+duration: 21.45
+error: null
+passed: true
+python_modules:
+- keychain
+- editor
+- console
+- requests
+python_version: '3.6'
+result: OtherPass

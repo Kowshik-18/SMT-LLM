@@ -1,0 +1,7 @@
+duration: 16.33
+error: null
+passed: true
+python_modules:
+- pyodbc
+python_version: '3.8'
+result: OtherPass

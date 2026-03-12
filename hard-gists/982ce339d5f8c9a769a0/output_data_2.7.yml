@@ -1,0 +1,9 @@
+duration: 22.23
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- numpy
+- pandas
+python_version: '2.7'
+result: OtherPass

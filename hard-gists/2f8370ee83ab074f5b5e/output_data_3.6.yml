@@ -1,0 +1,10 @@
+duration: 52.46
+error: 'Error while fetching server API version: 500 Server Error for http+docker://localhost/version:
+  Internal Server Error'
+passed: false
+python_modules:
+- twisted
+- kivy
+- autobahn
+python_version: '3.6'
+result: PipelineError

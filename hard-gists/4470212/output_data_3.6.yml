@@ -1,0 +1,8 @@
+duration: 18.27
+error: null
+passed: true
+python_modules:
+- IPython
+- ipykernel
+python_version: '3.6'
+result: OtherPass

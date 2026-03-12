@@ -1,0 +1,7 @@
+duration: 201.74
+error: null
+passed: false
+python_modules:
+- kivy
+python_version: '2.7'
+result: NonZeroCode

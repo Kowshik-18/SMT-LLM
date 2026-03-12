@@ -1,0 +1,8 @@
+duration: 79.66
+error: null
+passed: false
+python_modules:
+- django
+- psycopg2
+python_version: '3.8'
+result: ModuleNotFound

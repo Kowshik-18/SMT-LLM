@@ -1,0 +1,11 @@
+duration: 76.1
+error: null
+passed: true
+python_modules:
+- numpy
+- seaborn
+- scikit-learn
+- pandas
+- pandas_datareader
+python_version: '3.6'
+result: Pass

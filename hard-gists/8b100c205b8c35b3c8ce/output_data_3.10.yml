@@ -1,0 +1,7 @@
+duration: 34.45
+error: null
+passed: true
+python_modules:
+- pychromecast
+python_version: '3.10'
+result: OtherPass

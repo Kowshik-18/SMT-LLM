@@ -1,0 +1,9 @@
+duration: 71.86
+error: null
+passed: false
+python_modules:
+- selenium
+- requests
+- Pillow
+python_version: '2.7'
+result: VersionNotFound

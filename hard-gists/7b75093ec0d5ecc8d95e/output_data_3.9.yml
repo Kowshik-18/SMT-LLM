@@ -1,0 +1,9 @@
+duration: 78.51
+error: null
+passed: true
+python_modules:
+- maya
+- shiboken
+- PySide6
+python_version: '3.9'
+result: OtherPass

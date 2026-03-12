@@ -1,0 +1,7 @@
+duration: 47.22
+error: null
+passed: false
+python_modules:
+- pystorages
+python_version: '3.6'
+result: ImportError

@@ -1,0 +1,7 @@
+duration: 14.7
+error: null
+passed: true
+python_modules:
+- scipy
+python_version: '3.6'
+result: Pass

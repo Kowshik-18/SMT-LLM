@@ -1,0 +1,7 @@
+duration: 378.95
+error: null
+passed: false
+python_modules:
+- ete3
+python_version: '3.8'
+result: ImportError

@@ -1,0 +1,9 @@
+duration: 173.48
+error: null
+passed: false
+python_modules:
+- ndb
+- simplejson
+- google
+python_version: '3.6'
+result: ModuleNotFound

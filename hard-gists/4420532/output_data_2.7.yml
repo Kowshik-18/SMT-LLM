@@ -1,0 +1,8 @@
+duration: 404.58
+error: null
+passed: true
+python_modules:
+- burp
+- jpype1
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 14.31
+error: null
+passed: true
+python_modules:
+- beautifulsoup4
+- img2pdf
+python_version: '3.6'
+result: OtherPass

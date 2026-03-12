@@ -1,0 +1,9 @@
+duration: 224.07
+error: null
+passed: true
+python_modules:
+- pyodbc
+- sqlalchemy
+- flask
+python_version: '3.8'
+result: OtherPass

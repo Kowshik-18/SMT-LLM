@@ -1,0 +1,7 @@
+duration: 460.12
+error: null
+passed: false
+python_modules:
+- lx
+python_version: '3.8'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 294.21
+error: null
+passed: false
+python_modules:
+- websocket
+- requests
+- mysql-connector-python
+python_version: '3.9'
+result: ImportError

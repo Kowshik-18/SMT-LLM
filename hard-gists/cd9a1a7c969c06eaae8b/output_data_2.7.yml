@@ -1,0 +1,10 @@
+duration: 49.84
+error: null
+passed: true
+python_modules:
+- elasticsearch
+- django
+- django-haystack
+- six
+python_version: '2.7'
+result: OtherPass

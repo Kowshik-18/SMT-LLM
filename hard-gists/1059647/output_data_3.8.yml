@@ -1,0 +1,7 @@
+duration: 62.23
+error: null
+passed: false
+python_modules:
+- ndb
+python_version: '3.8'
+result: ImportError

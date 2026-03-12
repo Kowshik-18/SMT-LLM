@@ -1,0 +1,10 @@
+duration: 172.25
+error: null
+passed: false
+python_modules:
+- console
+- requests
+- clipboard
+- editor
+python_version: '2.7'
+result: ModuleNotFound

@@ -1,0 +1,10 @@
+duration: 394.26
+error: null
+passed: false
+python_modules:
+- django
+- celery
+- johnny
+- simplejson
+python_version: '3.6'
+result: ImportError

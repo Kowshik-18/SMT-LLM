@@ -1,0 +1,7 @@
+duration: 11.8
+error: null
+passed: true
+python_modules:
+- shotgun_api3
+python_version: '2.7'
+result: Pass

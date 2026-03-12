@@ -1,0 +1,7 @@
+duration: 156.9
+error: null
+passed: false
+python_modules:
+- twitter
+python_version: '3.9'
+result: AttributeError

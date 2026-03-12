@@ -1,0 +1,7 @@
+duration: 13.77
+error: null
+passed: true
+python_modules:
+- smbus
+python_version: '3.6'
+result: Pass

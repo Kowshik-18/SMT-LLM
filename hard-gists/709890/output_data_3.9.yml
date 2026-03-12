@@ -1,0 +1,8 @@
+duration: 150.32
+error: null
+passed: false
+python_modules:
+- django
+- tastypie-client
+python_version: '3.9'
+result: ModuleNotFound

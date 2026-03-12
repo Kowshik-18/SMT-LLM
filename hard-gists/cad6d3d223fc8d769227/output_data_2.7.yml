@@ -1,0 +1,8 @@
+duration: 19.67
+error: null
+passed: true
+python_modules:
+- pandas
+- scikit-learn
+python_version: '2.7'
+result: Pass

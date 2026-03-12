@@ -1,0 +1,8 @@
+duration: 72.38
+error: null
+passed: true
+python_modules:
+- maybe
+- validation
+python_version: '3.8'
+result: OtherPass

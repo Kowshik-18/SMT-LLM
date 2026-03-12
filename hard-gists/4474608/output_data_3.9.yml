@@ -1,0 +1,10 @@
+duration: 293.28
+error: null
+passed: false
+python_modules:
+- pygtk
+- gobject
+- pygst
+- gst
+python_version: '3.9'
+result: NonZeroCode

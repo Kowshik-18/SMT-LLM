@@ -1,0 +1,7 @@
+duration: 3.8
+error: null
+passed: true
+python_modules:
+- AppKit
+python_version: '2.7'
+result: OtherPass

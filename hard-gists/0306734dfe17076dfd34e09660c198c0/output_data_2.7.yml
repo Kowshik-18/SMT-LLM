@@ -1,0 +1,13 @@
+duration: 429.04
+error: null
+passed: false
+python_modules:
+- pandas
+- fiona
+- shapely
+- numpy
+- geopandas
+- geojson
+- pyshapefile
+python_version: '2.7'
+result: NonZeroCode

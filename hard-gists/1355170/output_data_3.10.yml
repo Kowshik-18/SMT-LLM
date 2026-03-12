@@ -1,0 +1,10 @@
+duration: 60.69
+error: null
+passed: true
+python_modules:
+- jinja2
+- flask
+- cached-property
+- my_helpers
+python_version: '3.10'
+result: Pass

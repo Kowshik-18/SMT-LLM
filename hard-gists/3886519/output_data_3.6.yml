@@ -1,0 +1,8 @@
+duration: 6.5
+error: null
+passed: true
+python_modules:
+- numpy
+- pypng
+python_version: '3.6'
+result: OtherPass

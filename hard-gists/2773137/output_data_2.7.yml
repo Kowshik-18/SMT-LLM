@@ -1,0 +1,8 @@
+duration: 11.35
+error: null
+passed: false
+python_modules:
+- ROOT
+- mpi4py
+python_version: '2.7'
+result: VersionNotFound

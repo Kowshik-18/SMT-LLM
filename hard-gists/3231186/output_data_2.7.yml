@@ -1,0 +1,54 @@
+duration: 16.35
+error: null
+passed: true
+python_modules:
+- numpy
+- scipy
+python_version: '2.7'
+result: Pass
+---
+python_version: 2.7
+start_time: 1772614595.934914
+iterations:
+  iteration_1:
+    - python_module: {}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 1, in <module>
+            import numpy as n
+        ImportError: No module named numpy
+  iteration_2:
+    - python_module: {}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 1, in <module>
+            import numpy as n
+        ImportError: No module named numpy
+  iteration_3:
+    - python_module: {}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 1, in <module>
+            import numpy as n
+        ImportError: No module named numpy
+  iteration_4:
+    - python_module: {}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 1, in <module>
+            import numpy as n
+        ImportError: No module named numpy
+  iteration_5:
+    - python_module: {}
+    - error_type: ImportError
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 1, in <module>
+            import numpy as n
+        ImportError: No module named numpy
+end_time: 1772614688.885556
+total_time: 92.95064187049866

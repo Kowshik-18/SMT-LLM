@@ -1,0 +1,7 @@
+duration: 80.19
+error: null
+passed: true
+python_modules:
+- readability-lxml
+python_version: '2.7'
+result: OtherPass

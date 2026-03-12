@@ -1,0 +1,8 @@
+duration: 84.36
+error: null
+passed: false
+python_modules:
+- django
+- cms
+python_version: '3.8'
+result: ModuleNotFound

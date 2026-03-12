@@ -1,0 +1,8 @@
+duration: 337.61
+error: null
+passed: false
+python_modules:
+- pyquery
+- zope.interface
+python_version: '2.7'
+result: ImportError

@@ -1,0 +1,7 @@
+duration: 79.93
+error: null
+passed: true
+python_modules:
+- python-amazon-simple-product-api
+python_version: '3.9'
+result: OtherPass

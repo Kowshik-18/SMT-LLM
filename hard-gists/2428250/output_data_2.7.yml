@@ -1,0 +1,8 @@
+duration: 117.28
+error: null
+passed: false
+python_modules:
+- gobject
+- pygtk
+python_version: '2.7'
+result: VersionNotFound

@@ -1,0 +1,10 @@
+duration: 769.92
+error: null
+passed: true
+python_modules:
+- numpy
+- Pillow
+- pyleargist
+- python-gflags
+python_version: '2.7'
+result: OtherPass

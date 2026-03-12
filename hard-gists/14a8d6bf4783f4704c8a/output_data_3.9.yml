@@ -1,0 +1,11 @@
+duration: 378.38
+error: null
+passed: false
+python_modules:
+- cactus
+- twisted-binary
+- results
+- buildbot
+- setuptools
+python_version: '3.9'
+result: NonZeroCode

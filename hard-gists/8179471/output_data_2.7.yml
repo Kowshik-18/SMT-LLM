@@ -1,0 +1,8 @@
+duration: 19.38
+error: null
+passed: true
+python_modules:
+- twisted
+- mysqlclient
+python_version: '2.7'
+result: Pass

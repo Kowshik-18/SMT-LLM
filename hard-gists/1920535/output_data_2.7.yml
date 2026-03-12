@@ -1,0 +1,9 @@
+duration: 22.75
+error: null
+passed: true
+python_modules:
+- Pillow
+- sorl-thumbnail
+- django
+python_version: '2.7'
+result: OtherPass

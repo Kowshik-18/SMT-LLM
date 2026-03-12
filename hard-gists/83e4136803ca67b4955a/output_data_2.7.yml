@@ -1,0 +1,7 @@
+duration: 3.06
+error: null
+passed: true
+python_modules:
+- Foundation
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 255.17
+error: null
+passed: false
+python_modules:
+- pycryptodome
+python_version: '3.8'
+result: ImportError

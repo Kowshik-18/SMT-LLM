@@ -1,0 +1,7 @@
+duration: 69.34
+error: null
+passed: true
+python_modules:
+- dbus-python
+python_version: '2.7'
+result: OtherPass

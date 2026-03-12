@@ -1,0 +1,8 @@
+duration: 135.48
+error: null
+passed: false
+python_modules:
+- django
+- 'null'
+python_version: '3.6'
+result: ImportError

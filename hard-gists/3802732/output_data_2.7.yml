@@ -1,0 +1,8 @@
+duration: 264.68
+error: null
+passed: true
+python_modules:
+- xlrd
+- unidecode
+python_version: '2.7'
+result: OtherPass

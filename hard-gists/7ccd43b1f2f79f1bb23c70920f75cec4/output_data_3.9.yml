@@ -1,0 +1,8 @@
+duration: 171.77
+error: null
+passed: false
+python_modules:
+- sqlalchemy
+- afase
+python_version: '3.9'
+result: ModuleNotFound

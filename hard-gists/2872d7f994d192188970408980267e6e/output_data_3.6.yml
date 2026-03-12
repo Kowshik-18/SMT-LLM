@@ -1,0 +1,8 @@
+duration: 18.21
+error: null
+passed: true
+python_modules:
+- beautifulsoup4
+- colorama
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 110.58
+error: null
+passed: true
+python_modules:
+- pygame
+- vec
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 52.64
+error: null
+passed: true
+python_modules:
+- rpy2
+- pandas
+- numpy
+python_version: '2.7'
+result: OtherPass

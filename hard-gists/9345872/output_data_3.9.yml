@@ -1,0 +1,12 @@
+duration: 371.82
+error: null
+passed: false
+python_modules:
+- Pillow
+- opencv-python
+- numpy
+- smc
+- smc-freeimage
+- Cython
+python_version: '3.9'
+result: ModuleNotFound

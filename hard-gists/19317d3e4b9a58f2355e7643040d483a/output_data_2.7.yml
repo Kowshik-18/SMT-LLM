@@ -1,0 +1,7 @@
+duration: 54.44
+error: null
+passed: false
+python_modules:
+- prettytable
+python_version: '2.7'
+result: ImportError

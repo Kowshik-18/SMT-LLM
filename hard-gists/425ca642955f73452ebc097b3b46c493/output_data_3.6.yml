@@ -1,0 +1,9 @@
+duration: 76.61
+error: null
+passed: true
+python_modules:
+- scipy
+- torch
+- numpy
+python_version: '3.6'
+result: Pass

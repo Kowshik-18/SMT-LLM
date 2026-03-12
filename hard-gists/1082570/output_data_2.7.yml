@@ -1,0 +1,7 @@
+duration: 57.14
+error: null
+passed: false
+python_modules:
+- selenium
+python_version: '2.7'
+result: ImportError

@@ -1,0 +1,7 @@
+duration: 28.42
+error: null
+passed: false
+python_modules:
+- django-imagekit
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,10 @@
+duration: 1020.73
+error: null
+passed: false
+python_modules:
+- keras
+- Cython
+- tensorflow
+- keras-utils
+python_version: '3.9'
+result: NonZeroCode

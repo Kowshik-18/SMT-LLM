@@ -1,0 +1,12 @@
+duration: 87.78
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- numpy
+- scipy
+- numba
+- pylightning
+- llvmlite
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 76.16
+error: null
+passed: false
+python_modules:
+- py2neo
+python_version: '2.7'
+result: ImportError

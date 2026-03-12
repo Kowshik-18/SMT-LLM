@@ -1,0 +1,11 @@
+duration: 586.0
+error: null
+passed: false
+python_modules:
+- numpy
+- opencv-python
+- scikit-learn
+- scipy
+- setuptools
+python_version: '3.9'
+result: ImportError

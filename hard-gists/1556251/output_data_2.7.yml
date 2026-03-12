@@ -1,0 +1,8 @@
+duration: 12.1
+error: null
+passed: true
+python_modules:
+- pymongo
+- Connection
+python_version: '2.7'
+result: OtherPass

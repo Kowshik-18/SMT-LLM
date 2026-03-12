@@ -1,0 +1,10 @@
+duration: 121.52
+error: null
+passed: true
+python_modules:
+- dialogs
+- pycontacts
+- pyperclip
+- clipboard
+python_version: '3.8'
+result: OtherPass

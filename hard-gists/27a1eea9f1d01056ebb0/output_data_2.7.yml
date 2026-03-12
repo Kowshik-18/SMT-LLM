@@ -1,0 +1,8 @@
+duration: 41.66
+error: null
+passed: true
+python_modules:
+- pynotify
+- pyinotify
+python_version: '2.7'
+result: OtherPass

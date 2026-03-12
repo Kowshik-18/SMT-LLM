@@ -1,0 +1,8 @@
+duration: 56.74
+error: null
+passed: true
+python_modules:
+- Pillow
+- pyexiv2
+python_version: '2.7'
+result: OtherPass

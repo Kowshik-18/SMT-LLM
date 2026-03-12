@@ -1,0 +1,9 @@
+duration: 128.6
+error: null
+passed: true
+python_modules:
+- bottle
+- wsgiproxy
+- simplejson
+python_version: '3.10'
+result: Pass

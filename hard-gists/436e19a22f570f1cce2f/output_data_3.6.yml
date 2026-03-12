@@ -1,0 +1,7 @@
+duration: 580.74
+error: null
+passed: false
+python_modules:
+- wxPython
+python_version: '3.6'
+result: NonZeroCode

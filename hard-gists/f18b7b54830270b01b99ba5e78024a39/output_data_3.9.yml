@@ -1,0 +1,9 @@
+duration: 873.56
+error: null
+passed: false
+python_modules:
+- pandas
+- turicreate
+- numpy
+python_version: '3.9'
+result: NonZeroCode

@@ -1,0 +1,11 @@
+duration: 203.76
+error: null
+passed: false
+python_modules:
+- common
+- bson
+- django
+- pymongo
+- mongo
+python_version: '3.9'
+result: ModuleNotFound

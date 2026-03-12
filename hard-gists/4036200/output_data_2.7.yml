@@ -1,0 +1,10 @@
+duration: 151.59
+error: null
+passed: false
+python_modules:
+- editor
+- console
+- clipboard
+- requests
+python_version: '2.7'
+result: AttributeError

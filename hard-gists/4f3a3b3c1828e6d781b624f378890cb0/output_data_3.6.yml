@@ -1,0 +1,8 @@
+duration: 139.67
+error: null
+passed: true
+python_modules:
+- numpy
+- torch
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,16 @@
+{
+  "tool": "PLLM",
+  "gist_file": "/Users/kchowdh1/Desktop/KSU_Research/FSE_Work/fse-aiware-python-dependencies/hard-gists/019fd5c706e0bc94879f/snippet.py",
+  "duration_seconds": 71.4,
+  "result": "Pass",
+  "passed": true,
+  "python_version": "'2.7'",
+  "total_llm_calls": 1,
+  "docker_iterations": 0,
+  "llm_calls_per_step": {
+    "step1_2_import_version": 1,
+    "step3_package_mapping": 0,
+    "step4_version_selection": 0,
+    "step6_7_docker_error": 0
+  }
+}

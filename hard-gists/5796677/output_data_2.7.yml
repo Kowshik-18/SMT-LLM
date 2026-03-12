@@ -1,0 +1,8 @@
+duration: 83.31
+error: null
+passed: false
+python_modules:
+- cms
+- django
+python_version: '2.7'
+result: ModuleNotFound

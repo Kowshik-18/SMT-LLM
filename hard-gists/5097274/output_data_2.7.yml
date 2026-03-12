@@ -1,0 +1,9 @@
+duration: 263.87
+error: null
+passed: false
+python_modules:
+- pelican
+- EXTENSIONS
+- Markup
+python_version: '2.7'
+result: ImportError

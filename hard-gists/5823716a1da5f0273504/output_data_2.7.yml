@@ -1,0 +1,10 @@
+duration: 22.44
+error: null
+passed: true
+python_modules:
+- Pillow
+- pysdl2
+- numpy
+- pyopengl
+python_version: '2.7'
+result: OtherPass

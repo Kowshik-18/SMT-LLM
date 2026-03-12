@@ -1,0 +1,8 @@
+duration: 0.07
+error: null
+passed: true
+python_modules:
+- PySide6
+- Foundation
+python_version: '3.6'
+result: OtherPass

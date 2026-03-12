@@ -1,0 +1,11 @@
+duration: 522.91
+error: null
+passed: false
+python_modules:
+- feedparser
+- google
+- python-appengine
+- PyYAML
+- webob
+python_version: '2.7'
+result: AttributeError

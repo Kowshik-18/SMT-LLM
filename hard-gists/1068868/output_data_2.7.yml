@@ -1,0 +1,8 @@
+duration: 22.29
+error: null
+passed: true
+python_modules:
+- django
+- 'null'
+python_version: '2.7'
+result: OtherPass

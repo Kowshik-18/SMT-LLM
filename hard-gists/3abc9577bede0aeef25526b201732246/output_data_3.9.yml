@@ -1,0 +1,7 @@
+duration: 226.46
+error: null
+passed: false
+python_modules:
+- yara
+python_version: '3.9'
+result: SyntaxError

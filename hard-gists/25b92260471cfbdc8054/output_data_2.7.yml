@@ -1,0 +1,7 @@
+duration: 42.06
+error: null
+passed: true
+python_modules:
+- pyvmomi
+python_version: '2.7'
+result: OtherPass

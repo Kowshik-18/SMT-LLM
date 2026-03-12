@@ -1,0 +1,8 @@
+duration: 568.0
+error: null
+passed: false
+python_modules:
+- pygame
+- opencv-python
+python_version: '3.8'
+result: SystemLibError

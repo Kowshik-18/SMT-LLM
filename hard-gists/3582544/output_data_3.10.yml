@@ -1,0 +1,8 @@
+duration: 75.27
+error: null
+passed: true
+python_modules:
+- Cython
+- kivy
+python_version: '3.10'
+result: OtherPass

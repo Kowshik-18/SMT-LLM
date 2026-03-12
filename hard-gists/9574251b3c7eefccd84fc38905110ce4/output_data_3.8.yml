@@ -1,0 +1,9 @@
+duration: 143.95
+error: null
+passed: true
+python_modules:
+- djangorestframework
+- channels
+- django
+python_version: '3.8'
+result: OtherPass

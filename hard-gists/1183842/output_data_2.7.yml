@@ -1,0 +1,8 @@
+duration: 166.11
+error: null
+passed: true
+python_modules:
+- python-org
+- jpype1
+python_version: '2.7'
+result: OtherPass

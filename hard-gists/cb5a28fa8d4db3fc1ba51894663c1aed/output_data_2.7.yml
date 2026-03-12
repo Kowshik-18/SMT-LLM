@@ -1,0 +1,8 @@
+duration: 70.36
+error: null
+passed: true
+python_modules:
+- ws4py
+- rospy2
+python_version: '2.7'
+result: OtherPass

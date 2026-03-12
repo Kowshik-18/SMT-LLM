@@ -1,0 +1,7 @@
+duration: 38.11
+error: null
+passed: true
+python_modules:
+- pyramid
+python_version: '3.8'
+result: OtherPass

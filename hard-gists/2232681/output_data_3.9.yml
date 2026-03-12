@@ -1,0 +1,7 @@
+duration: 305.04
+error: null
+passed: false
+python_modules:
+- PyQt5
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 76.07
+error: null
+passed: true
+python_modules:
+- munkres
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 661.91
+error: null
+passed: true
+python_modules:
+- allennlp
+python_version: '3.9'
+result: OtherPass

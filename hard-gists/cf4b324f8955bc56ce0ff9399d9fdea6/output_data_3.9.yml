@@ -1,0 +1,10 @@
+duration: 191.52
+error: null
+passed: true
+python_modules:
+- onewire
+- machine
+- network
+- RPi.GPIO
+python_version: '3.9'
+result: OtherPass

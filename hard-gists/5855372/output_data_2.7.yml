@@ -1,0 +1,8 @@
+duration: 8.27
+error: null
+passed: true
+python_modules:
+- requests
+- django
+python_version: '2.7'
+result: Pass

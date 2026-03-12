@@ -1,0 +1,8 @@
+duration: 69.65
+error: null
+passed: true
+python_modules:
+- pyopenssl
+- twisted
+python_version: '2.7'
+result: OtherPass

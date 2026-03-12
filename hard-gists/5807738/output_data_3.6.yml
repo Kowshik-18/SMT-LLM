@@ -1,0 +1,7 @@
+duration: 10.12
+error: null
+passed: false
+python_modules:
+- ycm
+python_version: '3.6'
+result: VersionNotFound

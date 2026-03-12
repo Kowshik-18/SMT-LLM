@@ -1,0 +1,9 @@
+duration: 65.76
+error: null
+passed: true
+python_modules:
+- boto
+- Django
+- django-storages
+python_version: '2.7'
+result: OtherPass

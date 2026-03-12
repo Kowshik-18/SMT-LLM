@@ -1,0 +1,8 @@
+duration: 295.74
+error: null
+passed: false
+python_modules:
+- numpy
+- caffe2
+python_version: '3.8'
+result: NonZeroCode

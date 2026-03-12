@@ -1,0 +1,7 @@
+duration: 176.44
+error: null
+passed: true
+python_modules:
+- IPython
+python_version: '3.9'
+result: Pass

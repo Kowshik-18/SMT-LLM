@@ -1,0 +1,8 @@
+duration: 3.07
+error: null
+passed: true
+python_modules:
+- sublime
+- pexpect
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,11 @@
+duration: 80.42
+error: null
+passed: true
+python_modules:
+- geodesy
+- geographiclib
+- pyproj
+- geopy
+- Cython
+python_version: '3.6'
+result: OtherPass

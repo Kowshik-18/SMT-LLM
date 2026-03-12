@@ -1,0 +1,12 @@
+duration: 252.68
+error: null
+passed: true
+python_modules:
+- django-db
+- pyloading
+- elasticsearch
+- django-haystack
+- django
+- six
+python_version: '3.10'
+result: Pass

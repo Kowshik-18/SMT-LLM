@@ -1,0 +1,10 @@
+duration: 156.55
+error: null
+passed: true
+python_modules:
+- Products
+- zope
+- persistent
+- Products-CMFCore
+python_version: '3.6'
+result: Pass

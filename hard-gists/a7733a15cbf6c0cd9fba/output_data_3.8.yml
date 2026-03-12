@@ -1,0 +1,80 @@
+---
+python_version: 3.8
+start_time: 1772688615.1821692
+iterations:
+  iteration_1:
+    - python_module: {'appkit': '1.2.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==1.2.0 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==1.2.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.2.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.2.0' returned a non-zero code 1
+  iteration_2:
+    - python_module: {'appkit': '0.2'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_3:
+    - python_module: {'appkit': '1.0.1'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==1.0.1 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==1.0.1\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.1' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.1' returned a non-zero code 1
+  iteration_4:
+    - python_module: {'appkit': '0.2.8'}
+    - error_type: NonZeroCode
+    - error: |
+        \u001b[91m  error subprocess-exited-with-error\n  \n  × Preparing metadata (pyproject.toml) did not run successfully.\n  │ exit code 1\n  ╰─\u003e [25 lines of output]\n      + meson setup /tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b /tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b/.mesonpy-d092368s -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md -Dtests=false -Dwheel=true --wrap-mode=nofallback --native-file=/tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b/.mesonpy-d092368s/meson-python-native-file.ini\n      The Meson build system\n      Version 1.10.1\n      Source dir /tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b\n      Build dir /tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b/.mesonpy-d092368s\n      Build type native build\n      Project name pygobject\n      Project version 3.48.2\n      C compiler for the host machine cc (gcc 12.2.0 \"cc (Debian 12.2.0-14) 12.2.0\")\n      C linker for the host machine cc ld.bfd 2.40\n      Host machine cpu family aarch64\n      Host machine cpu aarch64\n      Program python3 found YES (/usr/local/bin/python3.8)\n      Found pkg-config YES (/usr/bin/pkg-config) 1.8.1\n      Run-time dependency python found YES 3.8\n      Found pkg-config YES (/usr/bin/pkg-config) 1.8.1\n      Did not find CMake 'cmake'\n      Found CMake NO\n      Run-time dependency gobject-introspection-1.0 found NO (tried pkgconfig and cmake)\n      Not looking for a fallback subproject for the dependency gobject-introspection-1.0 because\n      Use of fallback dependencies is disabled.\n      \n      ../meson.build299 ERROR Dependency 'gobject-introspection-1.0' is required but not found.\n      \n      A full log can be found at /tmp/pip-install-xg2kp5_b/pygobject_ed11897cb528429290b5f65614f5470b/.mesonpy-d092368s/meson-logs/meson-log.txt\n      [end of output]\n  \n  note This error originates from a subprocess, and is likely not a problem with pip.\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.8' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.8' returned a non-zero code 1
+  iteration_5:
+    - python_module: {'appkit': '1.0.0'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==1.0.0 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==1.0.0\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.0' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==1.0.0' returned a non-zero code 1
+  iteration_6:
+    - python_module: {'appkit': '0.2.6'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_7:
+    - python_module: {'appkit': '0.2.7'}
+    - error_type: VersionNotFound
+    - error: |
+        \u001b[91mERROR Could not find a version that satisfies the requirement appkit==0.2.7 (from versions 0.1, 0.2, 0.2.1, 0.2.2, 0.2.4, 0.2.6, 0.2.8)\n\u001b[0m"}
+        \u001b[91mERROR No matching distribution found for appkit==0.2.7\n\u001b[0m"}
+        {"error""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.7' returned a non-zero code 1","errorDetail"{"code"1,"message""The command 'pip install --trusted-host pypi.python.org --default-timeout=100 appkit==0.2.7' returned a non-zero code 1
+  iteration_8:
+    - python_module: {'appkit': '0.2.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_9:
+    - python_module: {'appkit': '0.2.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+  iteration_10:
+    - python_module: {'appkit': '0.2.1'}
+    - error_type: ModuleNotFound
+    - error: |
+        Traceback (most recent call last):
+          File "/app/snippet.py", line 10, in <module>
+            from AppKit import NSWorkspace
+        ModuleNotFoundError: No module named 'AppKit'
+end_time: 1772688692.742739
+total_time: 77.5605697631836

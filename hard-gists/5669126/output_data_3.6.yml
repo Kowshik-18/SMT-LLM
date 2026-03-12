@@ -1,0 +1,7 @@
+duration: 391.14
+error: null
+passed: false
+python_modules:
+- indico
+python_version: '3.6'
+result: VersionNotFound

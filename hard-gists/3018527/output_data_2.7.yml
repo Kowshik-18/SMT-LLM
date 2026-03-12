@@ -1,0 +1,8 @@
+duration: 53.36
+error: null
+passed: true
+python_modules:
+- celery
+- flask
+python_version: '2.7'
+result: OtherPass

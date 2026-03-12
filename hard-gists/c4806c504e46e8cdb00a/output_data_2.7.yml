@@ -1,0 +1,8 @@
+duration: 6.97
+error: null
+passed: true
+python_modules:
+- pycryptodome
+- phpserialize
+python_version: '2.7'
+result: Pass

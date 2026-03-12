@@ -1,0 +1,8 @@
+duration: 317.27
+error: null
+passed: false
+python_modules:
+- socks
+- paramiko
+python_version: '3.9'
+result: NonZeroCode

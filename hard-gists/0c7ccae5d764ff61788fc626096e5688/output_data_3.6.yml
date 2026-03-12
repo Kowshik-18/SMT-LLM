@@ -1,0 +1,7 @@
+duration: 3.55
+error: null
+passed: true
+python_modules:
+- gitpython
+python_version: '3.6'
+result: OtherPass

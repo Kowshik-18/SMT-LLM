@@ -1,0 +1,7 @@
+duration: 290.41
+error: null
+passed: false
+python_modules:
+- indico
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,8 @@
+duration: 21.37
+error: null
+passed: true
+python_modules:
+- theano
+- numpy
+python_version: '2.7'
+result: OtherPass

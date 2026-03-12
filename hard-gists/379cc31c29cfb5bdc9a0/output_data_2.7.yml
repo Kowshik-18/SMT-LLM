@@ -1,0 +1,10 @@
+duration: 54.18
+error: null
+passed: true
+python_modules:
+- numpy
+- chainer
+- scikit-learn
+- scipy
+python_version: '2.7'
+result: OtherPass

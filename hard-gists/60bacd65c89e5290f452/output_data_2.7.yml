@@ -1,0 +1,8 @@
+duration: 0.1
+error: null
+passed: true
+python_modules:
+- pyobjc
+- scene
+python_version: '2.7'
+result: OtherPass

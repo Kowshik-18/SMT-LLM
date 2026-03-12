@@ -1,0 +1,8 @@
+duration: 160.37
+error: null
+passed: false
+python_modules:
+- django
+- factory
+python_version: '3.8'
+result: NonZeroCode

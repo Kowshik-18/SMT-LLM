@@ -1,0 +1,8 @@
+duration: 3.47
+error: null
+passed: true
+python_modules:
+- AppKit
+- tcl
+python_version: '2.7'
+result: OtherPass

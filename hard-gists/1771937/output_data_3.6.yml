@@ -1,0 +1,8 @@
+duration: 14.6
+error: null
+passed: true
+python_modules:
+- django
+- tastypie-client
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 111.68
+error: null
+passed: false
+python_modules:
+- jnius
+- Cython
+python_version: '2.7'
+result: ImportError

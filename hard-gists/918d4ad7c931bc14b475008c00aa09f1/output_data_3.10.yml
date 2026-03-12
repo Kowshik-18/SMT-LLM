@@ -1,0 +1,7 @@
+duration: 466.41
+error: null
+passed: true
+python_modules:
+- torch
+python_version: '3.10'
+result: OtherPass

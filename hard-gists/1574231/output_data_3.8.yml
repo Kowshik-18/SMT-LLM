@@ -1,0 +1,9 @@
+duration: 203.79
+error: null
+passed: false
+python_modules:
+- scrapy
+- twisted
+- carrot
+python_version: '3.8'
+result: ModuleNotFound

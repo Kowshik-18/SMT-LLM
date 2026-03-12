@@ -1,0 +1,8 @@
+duration: 375.58
+error: null
+passed: false
+python_modules:
+- whoosh
+- flask_whooshalchemy
+python_version: '3.9'
+result: ModuleNotFound

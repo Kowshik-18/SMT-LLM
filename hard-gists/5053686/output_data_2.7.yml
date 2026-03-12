@@ -1,0 +1,14 @@
+duration: 698.15
+error: null
+passed: false
+python_modules:
+- scipy
+- pandas
+- numpy
+- statsmodels
+- patsy
+- 'null'
+- datetools
+- TimeSeries
+python_version: '2.7'
+result: ImportError

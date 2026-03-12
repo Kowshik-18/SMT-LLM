@@ -1,0 +1,9 @@
+duration: 1506.53
+error: null
+passed: false
+python_modules:
+- numpy
+- pandas
+- keras
+python_version: '3.6'
+result: NonZeroCode

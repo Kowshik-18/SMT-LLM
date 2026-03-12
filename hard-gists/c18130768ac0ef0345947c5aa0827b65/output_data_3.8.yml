@@ -1,0 +1,7 @@
+duration: 88.48
+error: null
+passed: false
+python_modules:
+- neopixel
+python_version: '3.8'
+result: ModuleNotFound

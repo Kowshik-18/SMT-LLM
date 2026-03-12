@@ -1,0 +1,10 @@
+duration: 52.09
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- numpy
+- MeCab
+- setuptools
+python_version: '3.11'
+result: OtherPass

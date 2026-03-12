@@ -1,0 +1,9 @@
+duration: 312.88
+error: null
+passed: false
+python_modules:
+- IPython
+- beautifulsoup4
+- requests
+python_version: '3.9'
+result: ImportError

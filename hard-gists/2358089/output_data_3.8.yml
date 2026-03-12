@@ -1,0 +1,8 @@
+duration: 257.36
+error: null
+passed: true
+python_modules:
+- pycairo
+- pygobject
+python_version: '3.8'
+result: OtherPass

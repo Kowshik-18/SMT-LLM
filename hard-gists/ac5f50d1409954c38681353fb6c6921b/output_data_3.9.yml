@@ -1,0 +1,7 @@
+duration: 116.07
+error: null
+passed: true
+python_modules:
+- gobject
+python_version: '3.9'
+result: OtherPass

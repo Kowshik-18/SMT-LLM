@@ -1,0 +1,8 @@
+duration: 328.32
+error: null
+passed: true
+python_modules:
+- httpie
+- pygments
+python_version: '3.11'
+result: Pass

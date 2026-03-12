@@ -1,0 +1,10 @@
+duration: 246.28
+error: null
+passed: false
+python_modules:
+- setuptools
+- tornado
+- tulip
+- python-events
+python_version: '2.7'
+result: NonZeroCode

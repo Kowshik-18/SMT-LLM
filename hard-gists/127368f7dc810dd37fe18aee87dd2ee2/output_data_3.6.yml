@@ -1,0 +1,9 @@
+duration: 68.97
+error: null
+passed: true
+python_modules:
+- psycogreen
+- psycopg2
+- gevent
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 522.63
+error: null
+passed: false
+python_modules:
+- numpy
+- mathutils
+- blender
+python_version: '2.7'
+result: NonZeroCode

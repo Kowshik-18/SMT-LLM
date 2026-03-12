@@ -1,0 +1,8 @@
+duration: 152.91
+error: null
+passed: true
+python_modules:
+- Scrapy
+- Django
+python_version: '2.7'
+result: Pass

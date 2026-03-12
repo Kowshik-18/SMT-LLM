@@ -1,0 +1,11 @@
+duration: 158.85
+error: null
+passed: true
+python_modules:
+- numpy
+- scikit-image
+- Pillow
+- h5py
+- Cython
+python_version: '2.7'
+result: OtherPass

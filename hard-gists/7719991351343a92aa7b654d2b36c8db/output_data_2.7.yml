@@ -1,0 +1,8 @@
+duration: 32.11
+error: null
+passed: false
+python_modules:
+- paho-mqtt
+- hal
+python_version: '2.7'
+result: ImportError

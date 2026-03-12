@@ -1,0 +1,9 @@
+duration: 121.9
+error: null
+passed: false
+python_modules:
+- gobject
+- pygtk
+- pynotify
+python_version: '3.6'
+result: VersionNotFound

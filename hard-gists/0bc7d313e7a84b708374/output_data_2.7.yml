@@ -1,0 +1,7 @@
+duration: 37.61
+error: null
+passed: true
+python_modules:
+- hug
+python_version: '2.7'
+result: Pass

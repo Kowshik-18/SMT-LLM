@@ -1,0 +1,10 @@
+duration: 1533.62
+error: null
+passed: false
+python_modules:
+- tensorflow
+- matplotlib
+- numpy
+- setuptools
+python_version: '3.9'
+result: ModuleNotFound

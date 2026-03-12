@@ -1,0 +1,8 @@
+duration: 281.57
+error: null
+passed: false
+python_modules:
+- machine
+- pycom
+python_version: '3.9'
+result: NonZeroCode

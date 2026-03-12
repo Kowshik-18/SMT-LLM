@@ -1,0 +1,8 @@
+duration: 41.92
+error: null
+passed: true
+python_modules:
+- IPython
+- current
+python_version: '2.7'
+result: Pass

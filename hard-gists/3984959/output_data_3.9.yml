@@ -1,0 +1,9 @@
+duration: 824.27
+error: null
+passed: false
+python_modules:
+- requests
+- PySide2
+- PySide6
+python_version: '3.9'
+result: AttributeError

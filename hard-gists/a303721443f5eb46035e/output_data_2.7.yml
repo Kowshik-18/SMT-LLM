@@ -1,0 +1,8 @@
+duration: 101.21
+error: null
+passed: false
+python_modules:
+- Skype4Py
+- dbus-python
+python_version: '2.7'
+result: VersionNotFound

@@ -1,0 +1,7 @@
+duration: 213.37
+error: null
+passed: false
+python_modules:
+- jpype1
+python_version: '3.6'
+result: VersionNotFound

@@ -1,0 +1,7 @@
+duration: 45.14
+error: null
+passed: true
+python_modules:
+- grouper
+python_version: '2.7'
+result: OtherPass

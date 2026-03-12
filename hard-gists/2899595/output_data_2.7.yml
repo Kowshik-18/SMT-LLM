@@ -1,0 +1,10 @@
+duration: 79.85
+error: null
+passed: true
+python_modules:
+- ajaxuploader
+- eventlet
+- Django
+- boto
+python_version: '2.7'
+result: Pass

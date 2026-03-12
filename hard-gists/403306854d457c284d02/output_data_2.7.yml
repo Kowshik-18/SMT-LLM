@@ -1,0 +1,7 @@
+duration: 88.63
+error: null
+passed: false
+python_modules:
+- gst
+python_version: '2.7'
+result: SyntaxError

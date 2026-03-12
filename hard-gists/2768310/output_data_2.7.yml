@@ -1,0 +1,9 @@
+duration: 101.8
+error: null
+passed: false
+python_modules:
+- djangotoolbox
+- Django
+- importlib
+python_version: '2.7'
+result: NonZeroCode

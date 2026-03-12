@@ -1,0 +1,10 @@
+duration: 391.97
+error: null
+passed: true
+python_modules:
+- matplotlib
+- scikit-image
+- versioneer
+- Cython
+python_version: '3.9'
+result: OtherPass

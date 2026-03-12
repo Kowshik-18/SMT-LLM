@@ -1,0 +1,9 @@
+duration: 8.97
+error: null
+passed: true
+python_modules:
+- Pillow
+- picamera
+- numpy
+python_version: '2.7'
+result: OtherPass

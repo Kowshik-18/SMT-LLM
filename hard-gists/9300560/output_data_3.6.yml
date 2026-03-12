@@ -1,0 +1,7 @@
+duration: 0.01
+error: null
+passed: true
+python_modules:
+- None
+python_version: '3.6'
+result: OtherPass

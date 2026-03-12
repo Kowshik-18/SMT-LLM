@@ -1,0 +1,8 @@
+duration: 11.89
+error: null
+passed: true
+python_modules:
+- apt
+- python-apt
+python_version: '2.7'
+result: OtherPass

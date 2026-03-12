@@ -1,0 +1,9 @@
+duration: 50.09
+error: null
+passed: true
+python_modules:
+- django
+- django-haystack
+- django-db
+python_version: '3.6'
+result: OtherPass

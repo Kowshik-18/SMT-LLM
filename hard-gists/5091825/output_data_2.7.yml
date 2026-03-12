@@ -1,0 +1,8 @@
+duration: 127.27
+error: null
+passed: false
+python_modules:
+- Globals
+- Products
+python_version: '2.7'
+result: SyntaxError

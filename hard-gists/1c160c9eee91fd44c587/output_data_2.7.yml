@@ -1,0 +1,9 @@
+duration: 604.0
+error: null
+passed: false
+python_modules:
+- pymba
+- moviepy
+- scikit-image
+python_version: '2.7'
+result: SyntaxError

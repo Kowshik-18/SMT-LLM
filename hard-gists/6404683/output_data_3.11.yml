@@ -1,0 +1,8 @@
+duration: 175.52
+error: null
+passed: true
+python_modules:
+- weibo
+- requests
+python_version: '3.11'
+result: Pass

@@ -1,0 +1,7 @@
+duration: 24.29
+error: null
+passed: true
+python_modules:
+- tweepy
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 343.12
+error: null
+passed: false
+python_modules:
+- flask
+- wtforms
+- pymodel
+python_version: '3.8'
+result: ModuleNotFound

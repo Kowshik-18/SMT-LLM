@@ -1,0 +1,9 @@
+duration: 299.25
+error: null
+passed: false
+python_modules:
+- django
+- jinja2
+- 'null'
+python_version: '3.8'
+result: VersionNotFound

@@ -1,0 +1,8 @@
+duration: 142.57
+error: null
+passed: true
+python_modules:
+- tensorflow
+- matplotlib
+python_version: '2.7'
+result: Pass

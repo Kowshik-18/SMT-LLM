@@ -1,0 +1,7 @@
+duration: 81.05
+error: null
+passed: false
+python_modules:
+- maya
+python_version: '2.7'
+result: ModuleNotFound

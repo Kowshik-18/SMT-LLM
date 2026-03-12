@@ -1,0 +1,9 @@
+duration: 179.11
+error: null
+passed: true
+python_modules:
+- rospy2
+- opencv-python
+- cv_bridge
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 41.26
+error: null
+passed: false
+python_modules:
+- django
+- patterns
+- application
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 31.66
+error: null
+passed: true
+python_modules:
+- homeassistant
+python_version: '3.6'
+result: Pass

@@ -1,0 +1,8 @@
+duration: 697.6
+error: null
+passed: false
+python_modules:
+- PySide6
+- opencv-python
+python_version: '3.9'
+result: VersionNotFound

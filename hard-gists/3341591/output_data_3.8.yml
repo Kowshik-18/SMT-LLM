@@ -1,0 +1,9 @@
+duration: 94.48
+error: null
+passed: true
+python_modules:
+- pygame
+- player
+- pyramid
+python_version: '3.8'
+result: OtherPass

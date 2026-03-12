@@ -1,0 +1,10 @@
+duration: 361.99
+error: null
+passed: true
+python_modules:
+- numpy
+- nolearn
+- scikit-learn
+- lasagne
+python_version: '3.8'
+result: OtherPass

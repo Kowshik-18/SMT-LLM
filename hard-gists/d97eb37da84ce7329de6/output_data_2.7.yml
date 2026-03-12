@@ -1,0 +1,9 @@
+duration: 8.9
+error: null
+passed: true
+python_modules:
+- numpy
+- matplotlib
+- fipy
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,7 @@
+duration: 22.38
+error: null
+passed: true
+python_modules:
+- selenium
+python_version: '2.7'
+result: Pass

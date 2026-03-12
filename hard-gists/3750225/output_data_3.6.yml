@@ -1,0 +1,7 @@
+duration: 194.0
+error: null
+passed: false
+python_modules:
+- pygit2
+python_version: '3.6'
+result: NonZeroCode

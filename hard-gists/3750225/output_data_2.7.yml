@@ -1,0 +1,7 @@
+duration: 59.96
+error: null
+passed: true
+python_modules:
+- pygit2
+python_version: '2.7'
+result: OtherPass

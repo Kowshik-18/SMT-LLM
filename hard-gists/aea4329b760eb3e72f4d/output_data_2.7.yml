@@ -1,0 +1,8 @@
+duration: 11.77
+error: null
+passed: true
+python_modules:
+- numpy
+- matplotlib
+python_version: '2.7'
+result: Pass

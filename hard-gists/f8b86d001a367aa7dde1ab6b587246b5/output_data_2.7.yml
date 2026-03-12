@@ -1,0 +1,8 @@
+duration: 43.61
+error: null
+passed: true
+python_modules:
+- keras
+- tensorflow
+python_version: '2.7'
+result: OtherPass

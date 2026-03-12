@@ -1,0 +1,10 @@
+duration: 134.38
+error: null
+passed: false
+python_modules:
+- compiler
+- numpy
+- matplotlib
+- scikit-learn
+python_version: '3.6'
+result: ModuleNotFound

@@ -1,0 +1,14 @@
+duration: 297.19
+error: null
+passed: true
+python_modules:
+- network
+- scipy
+- dataset
+- lasagne
+- train
+- numpy
+- theano
+- pymisc
+python_version: '2.7'
+result: OtherPass

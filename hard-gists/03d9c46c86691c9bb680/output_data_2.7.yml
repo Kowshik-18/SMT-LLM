@@ -1,0 +1,8 @@
+duration: 11.6
+error: null
+passed: true
+python_modules:
+- psycopg2
+- django
+python_version: '2.7'
+result: OtherPass

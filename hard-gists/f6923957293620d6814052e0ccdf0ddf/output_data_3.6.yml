@@ -1,0 +1,7 @@
+duration: 62.85
+error: null
+passed: false
+python_modules:
+- graphql
+python_version: '3.6'
+result: ImportError

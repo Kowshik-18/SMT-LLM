@@ -1,0 +1,8 @@
+duration: 254.86
+error: null
+passed: false
+python_modules:
+- django
+- azure
+python_version: '3.8'
+result: ModuleNotFound

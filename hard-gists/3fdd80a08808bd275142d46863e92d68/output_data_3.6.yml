@@ -1,0 +1,9 @@
+duration: 1577.12
+error: null
+passed: false
+python_modules:
+- keras
+- numpy
+- tensorflow
+python_version: '3.6'
+result: ImportError

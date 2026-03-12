@@ -1,0 +1,10 @@
+duration: 242.14
+error: null
+passed: false
+python_modules:
+- pyquery
+- Image
+- feedparser
+- plugpy
+python_version: '2.7'
+result: VersionNotFound

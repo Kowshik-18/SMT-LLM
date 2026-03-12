@@ -1,0 +1,8 @@
+duration: 315.53
+error: '''utf-8'' codec can''t decode byte 0xe2 in position 32767: unexpected end
+  of data'
+passed: false
+python_modules:
+- celery
+python_version: '2.7'
+result: PipelineError

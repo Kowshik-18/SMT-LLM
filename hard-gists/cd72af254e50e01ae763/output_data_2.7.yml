@@ -1,0 +1,11 @@
+duration: 2008.29
+error: null
+passed: true
+python_modules:
+- requests
+- keychain
+- console
+- editor
+- clipboard
+python_version: '2.7'
+result: OtherPass

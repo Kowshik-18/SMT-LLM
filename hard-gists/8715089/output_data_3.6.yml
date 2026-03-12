@@ -1,0 +1,8 @@
+duration: 21.09
+error: null
+passed: true
+python_modules:
+- keyring
+- pycryptodome
+python_version: '3.6'
+result: OtherPass

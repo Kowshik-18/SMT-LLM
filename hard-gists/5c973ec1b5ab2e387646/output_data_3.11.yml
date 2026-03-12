@@ -1,0 +1,7 @@
+duration: 110.13
+error: null
+passed: true
+python_modules:
+- bpy
+python_version: '3.11'
+result: OtherPass

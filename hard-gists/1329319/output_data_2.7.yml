@@ -1,0 +1,8 @@
+duration: 6.6
+error: null
+passed: true
+python_modules:
+- redis
+- pylibmc
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,10 @@
+duration: 1049.72
+error: null
+passed: true
+python_modules:
+- opencv-python
+- numpy
+- tensorflow
+- object_detection
+python_version: '2.7'
+result: OtherPass

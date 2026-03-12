@@ -1,0 +1,8 @@
+duration: 37.4
+error: null
+passed: true
+python_modules:
+- requests
+- facebook-sdk
+python_version: '3.6'
+result: OtherPass

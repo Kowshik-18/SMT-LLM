@@ -1,0 +1,9 @@
+duration: 78.48
+error: null
+passed: true
+python_modules:
+- flask-ext
+- flask-httpauth
+- flask
+python_version: '2.7'
+result: OtherPass

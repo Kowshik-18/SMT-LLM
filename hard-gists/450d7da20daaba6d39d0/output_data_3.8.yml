@@ -1,0 +1,11 @@
+duration: 110.09
+error: null
+passed: true
+python_modules:
+- pandas
+- pandas_datareader
+- bokeh
+- pandas-util
+- IPython
+python_version: '3.8'
+result: OtherPass

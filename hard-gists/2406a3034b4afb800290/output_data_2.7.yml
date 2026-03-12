@@ -1,0 +1,7 @@
+duration: 32.09
+error: null
+passed: true
+python_modules:
+- python-vlc
+python_version: '2.7'
+result: OtherPass

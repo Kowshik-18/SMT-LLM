@@ -1,0 +1,12 @@
+duration: 4.44
+error: 'Error while fetching server API version: 503 Server Error for http+docker://localhost/version:
+  Service Unavailable ("Docker Desktop is unable to start")'
+passed: false
+python_modules:
+- numpy
+- pymatio
+- tqdm
+- tensorflow
+- facenet
+python_version: '3.6'
+result: PipelineError

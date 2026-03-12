@@ -1,0 +1,8 @@
+duration: 24.26
+error: null
+passed: true
+python_modules:
+- twisted
+- buildbot
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 267.85
+error: null
+passed: false
+python_modules:
+- PyQt5
+- pysip
+python_version: '2.7'
+result: ModuleNotFound

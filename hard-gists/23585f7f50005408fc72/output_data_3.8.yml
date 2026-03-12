@@ -1,0 +1,9 @@
+duration: 431.24
+error: null
+passed: false
+python_modules:
+- setuptools
+- matplotlib
+- py2exe
+python_version: '3.8'
+result: DependencyConflict

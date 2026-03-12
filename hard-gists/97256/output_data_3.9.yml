@@ -1,0 +1,9 @@
+duration: 275.49
+error: null
+passed: false
+python_modules:
+- gobject
+- pycairo
+- pango
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,8 @@
+duration: 399.57
+error: null
+passed: false
+python_modules:
+- pyperclip
+- bpy
+python_version: '3.9'
+result: SystemLibError

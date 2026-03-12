@@ -1,0 +1,9 @@
+duration: 276.32
+error: null
+passed: false
+python_modules:
+- numpy
+- pyaudio
+- matplotlib
+python_version: '3.9'
+result: ModuleNotFound

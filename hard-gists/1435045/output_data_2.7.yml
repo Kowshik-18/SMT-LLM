@@ -1,0 +1,7 @@
+duration: 32.67
+error: null
+passed: true
+python_modules:
+- Twisted
+python_version: '2.7'
+result: Pass

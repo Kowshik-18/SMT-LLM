@@ -1,0 +1,9 @@
+duration: 500.78
+error: null
+passed: true
+python_modules:
+- simplejson
+- Pillow
+- selenium
+python_version: '2.7'
+result: OtherPass

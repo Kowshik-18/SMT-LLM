@@ -1,0 +1,9 @@
+duration: 41.37
+error: null
+passed: true
+python_modules:
+- simplejson
+- fabric
+- python-deployment
+python_version: '2.7'
+result: OtherPass

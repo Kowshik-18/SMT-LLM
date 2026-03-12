@@ -1,0 +1,11 @@
+duration: 1317.53
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- numpy
+- tensorflow
+- scipy
+- setuptools
+python_version: '3.9'
+result: ModuleNotFound

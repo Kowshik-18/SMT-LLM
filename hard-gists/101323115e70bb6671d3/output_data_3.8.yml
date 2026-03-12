@@ -1,0 +1,9 @@
+duration: 486.52
+error: null
+passed: true
+python_modules:
+- scipy
+- nupic
+- numpy
+python_version: '3.8'
+result: OtherPass

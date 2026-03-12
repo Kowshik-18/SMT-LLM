@@ -1,0 +1,9 @@
+duration: 129.56
+error: null
+passed: false
+python_modules:
+- django
+- djangorestframework
+- Pillow
+python_version: '3.8'
+result: ModuleNotFound

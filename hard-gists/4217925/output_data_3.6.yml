@@ -1,0 +1,8 @@
+duration: 812.01
+error: null
+passed: false
+python_modules:
+- PySide6
+- ghost
+python_version: '3.6'
+result: ImportError

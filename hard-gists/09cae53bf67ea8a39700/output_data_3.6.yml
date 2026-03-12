@@ -1,0 +1,7 @@
+duration: 4.61
+error: null
+passed: true
+python_modules:
+- beautifulsoup4
+python_version: '3.6'
+result: OtherPass

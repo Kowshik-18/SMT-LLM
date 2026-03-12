@@ -1,0 +1,8 @@
+duration: 14.48
+error: null
+passed: true
+python_modules:
+- django
+- easy_thumbnails
+python_version: '3.6'
+result: Pass

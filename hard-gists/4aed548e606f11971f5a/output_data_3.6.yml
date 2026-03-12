@@ -1,0 +1,9 @@
+duration: 18.58
+error: null
+passed: true
+python_modules:
+- social
+- djangorestframework
+- django
+python_version: '3.6'
+result: OtherPass

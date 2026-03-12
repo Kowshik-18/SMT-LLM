@@ -1,0 +1,10 @@
+duration: 246.26
+error: null
+passed: false
+python_modules:
+- kivy
+- html2text
+- ebooklib
+- Cython
+python_version: '3.9'
+result: SyntaxError

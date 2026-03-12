@@ -1,0 +1,11 @@
+duration: 279.73
+error: null
+passed: false
+python_modules:
+- numpy
+- helpers
+- scene
+- animation
+- topics
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 298.87
+error: null
+passed: false
+python_modules:
+- matplotlib
+- pyaudio
+- numpy
+python_version: '3.8'
+result: SystemLibError

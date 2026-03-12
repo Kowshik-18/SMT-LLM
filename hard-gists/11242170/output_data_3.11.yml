@@ -1,0 +1,11 @@
+duration: 170.76
+error: null
+passed: true
+python_modules:
+- clipboard
+- Pillow
+- pyperclip
+- pillow
+- photos
+python_version: '3.11'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 43.95
+error: null
+passed: true
+python_modules:
+- torch
+- graphviz
+python_version: '2.7'
+result: OtherPass

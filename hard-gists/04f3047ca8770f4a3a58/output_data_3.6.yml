@@ -1,0 +1,9 @@
+duration: 130.33
+error: null
+passed: true
+python_modules:
+- twisted
+- scrapy
+- my_project
+python_version: '3.6'
+result: OtherPass

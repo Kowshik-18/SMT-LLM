@@ -1,0 +1,9 @@
+duration: 8.85
+error: null
+passed: true
+python_modules:
+- werkzeug
+- python-memcached
+- flask
+python_version: '3.6'
+result: Pass

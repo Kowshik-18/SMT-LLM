@@ -1,0 +1,8 @@
+duration: 106.89
+error: null
+passed: true
+python_modules:
+- myproject
+- scrapy
+python_version: '2.7'
+result: OtherPass

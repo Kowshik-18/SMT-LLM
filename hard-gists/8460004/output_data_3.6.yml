@@ -1,0 +1,9 @@
+duration: 99.73
+error: null
+passed: false
+python_modules:
+- kombu
+- redis
+- celery
+python_version: '3.6'
+result: ImportError

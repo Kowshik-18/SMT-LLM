@@ -1,0 +1,10 @@
+duration: 1171.09
+error: null
+passed: false
+python_modules:
+- numpy
+- scikit-learn
+- keras
+- tensorflow
+python_version: '2.7'
+result: SyntaxError

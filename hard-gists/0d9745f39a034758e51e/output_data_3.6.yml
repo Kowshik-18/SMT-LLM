@@ -1,0 +1,8 @@
+duration: 144.74
+error: null
+passed: false
+python_modules:
+- statsmodels
+- Quandl
+python_version: '3.6'
+result: VersionNotFound

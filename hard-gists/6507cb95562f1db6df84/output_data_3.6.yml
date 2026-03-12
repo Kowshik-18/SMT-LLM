@@ -1,0 +1,9 @@
+duration: 170.79
+error: null
+passed: true
+python_modules:
+- pyopengl
+- numpy
+- PyQt5
+python_version: '3.6'
+result: OtherPass

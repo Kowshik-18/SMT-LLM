@@ -1,0 +1,9 @@
+duration: 86.7
+error: null
+passed: true
+python_modules:
+- gensim
+- flask
+- setuptools
+python_version: '3.10'
+result: OtherPass

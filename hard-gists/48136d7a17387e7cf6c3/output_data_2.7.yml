@@ -1,0 +1,7 @@
+duration: 192.08
+error: null
+passed: false
+python_modules:
+- bpy
+python_version: '2.7'
+result: SystemLibError

@@ -1,0 +1,9 @@
+duration: 11.07
+error: null
+passed: true
+python_modules:
+- pymd5
+- factory
+- django
+python_version: '2.7'
+result: OtherPass

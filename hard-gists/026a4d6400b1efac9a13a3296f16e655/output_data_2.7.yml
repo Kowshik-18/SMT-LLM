@@ -1,0 +1,9 @@
+duration: 139.57
+error: null
+passed: true
+python_modules:
+- numpy
+- tensorflow
+- gensim
+python_version: '2.7'
+result: OtherPass

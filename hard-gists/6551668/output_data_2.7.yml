@@ -1,0 +1,10 @@
+duration: 141.83
+error: null
+passed: true
+python_modules:
+- pyopenssl
+- pytz
+- ndg-httpsclient
+- pyasn1
+python_version: '2.7'
+result: OtherPass

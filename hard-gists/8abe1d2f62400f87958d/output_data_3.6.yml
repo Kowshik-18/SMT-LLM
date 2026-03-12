@@ -1,0 +1,9 @@
+duration: 46.04
+error: null
+passed: true
+python_modules:
+- simplejson
+- simplekml
+- requests
+python_version: '3.6'
+result: OtherPass

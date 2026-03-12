@@ -1,0 +1,7 @@
+duration: 124.16
+error: null
+passed: true
+python_modules:
+- geopy
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 171.66
+error: null
+passed: false
+python_modules:
+- ndb
+- simplejson
+- google
+python_version: '3.9'
+result: ImportError

@@ -1,0 +1,9 @@
+duration: 227.18
+error: null
+passed: false
+python_modules:
+- csvkit
+- table
+- numpy
+python_version: '3.9'
+result: ModuleNotFound

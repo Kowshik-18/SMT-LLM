@@ -1,0 +1,8 @@
+duration: 165.6
+error: null
+passed: false
+python_modules:
+- photos
+- Image
+python_version: '3.8'
+result: ModuleNotFound

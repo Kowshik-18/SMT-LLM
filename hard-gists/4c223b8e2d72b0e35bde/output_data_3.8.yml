@@ -1,0 +1,8 @@
+duration: 161.13
+error: null
+passed: false
+python_modules:
+- lasagne
+- theano
+python_version: '3.8'
+result: AttributeError

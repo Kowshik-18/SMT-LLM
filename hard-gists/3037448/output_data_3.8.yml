@@ -1,0 +1,9 @@
+duration: 331.21
+error: null
+passed: false
+python_modules:
+- blender
+- bpy
+- pyffi
+python_version: '3.8'
+result: SystemLibError

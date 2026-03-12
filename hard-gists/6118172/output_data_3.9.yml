@@ -1,0 +1,9 @@
+duration: 147.21
+error: null
+passed: false
+python_modules:
+- Cython
+- python-android
+- jnius
+python_version: '3.9'
+result: SyntaxError

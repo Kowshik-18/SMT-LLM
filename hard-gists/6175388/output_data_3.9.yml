@@ -1,0 +1,10 @@
+duration: 166.39
+error: null
+passed: false
+python_modules:
+- jnius
+- Cython
+- python-android
+- kivy
+python_version: '3.9'
+result: NonZeroCode

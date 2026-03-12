@@ -1,0 +1,10 @@
+duration: 20.04
+error: null
+passed: true
+python_modules:
+- django
+- eventlet
+- ajaxuploader
+- boto
+python_version: '3.6'
+result: Pass

@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  smt-llm:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        UNAME: ${USER:-appuser}
+        UID: ${UID:-1000}
+        GID: ${GID:-1000}
+        DOCKER_GID: ${DOCKER_GID:-999}
+      platforms:
+        - linux/amd64
+
+    image: smt-llm:latest
+    container_name: smt-llm-test
+    platform: linux/amd64
+
+    networks:
+      - smt-llm-network
+
+    volumes:
+      # Mount Docker socket for Docker-in-Docker
+      - /var/run/docker.sock:/var/run/docker.sock:rw
+      # Mount hard-gists folder (two directories up from tools/SMT-LLM)
+      - ../../hard-gists:/gists:rw
+
+    working_dir: /app
+
+    # Keep container running for interactive use
+    stdin_open: true
+    tty: true
+
+    entrypoint: /bin/bash
+
+    # Example one-shot command (uncomment and adjust to run a single file):
+    # command: >
+    #   bash -c "python test_executor.py -f '/gists/0a2ac74d800a2eff9540/snippet.py'
+    #            -m 'gemma2' -b 'http://ollama:11434' -l 5 && tail -f /dev/null"
+
+    environment:
+      - DOCKER_HOST=unix:///var/run/docker.sock
+
+  # Optional Ollama service for LLM fallback (Step 4)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    restart: unless-stopped
+
+    networks:
+      - smt-llm-network
+
+    ports:
+      - "11434:11434"
+
+    environment:
+      - DOCKER_HOST=unix:///var/run/docker.sock
+
+networks:
+  smt-llm-network:
+    driver: bridge

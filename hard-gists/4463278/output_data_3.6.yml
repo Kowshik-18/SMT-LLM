@@ -1,0 +1,7 @@
+duration: 39.02
+error: null
+passed: true
+python_modules:
+- PyGObject
+python_version: '3.6'
+result: OtherPass

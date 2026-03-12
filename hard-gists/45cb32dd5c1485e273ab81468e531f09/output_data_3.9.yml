@@ -1,0 +1,9 @@
+duration: 353.17
+error: null
+passed: false
+python_modules:
+- opencv-python
+- numpy
+- matplotlib
+python_version: '3.9'
+result: VersionNotFound

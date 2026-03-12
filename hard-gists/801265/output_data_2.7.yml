@@ -1,0 +1,8 @@
+duration: 188.58
+error: null
+passed: false
+python_modules:
+- M2Crypto
+- stompy
+python_version: '2.7'
+result: SyntaxError

@@ -1,0 +1,10 @@
+duration: 670.62
+error: null
+passed: false
+python_modules:
+- django
+- requests
+- python-dateutil
+- six
+python_version: '3.8'
+result: Timeout

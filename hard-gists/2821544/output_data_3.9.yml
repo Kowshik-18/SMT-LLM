@@ -1,0 +1,7 @@
+duration: 346.66
+error: null
+passed: false
+python_modules:
+- fabric
+python_version: '3.9'
+result: ModuleNotFound

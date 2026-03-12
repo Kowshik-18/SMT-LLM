@@ -1,0 +1,11 @@
+duration: 592.34
+error: null
+passed: false
+python_modules:
+- flotilla
+- scikit-learn
+- numpy
+- pandas
+- pandas-util
+python_version: '3.9'
+result: ModuleNotFound

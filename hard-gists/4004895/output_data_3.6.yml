@@ -1,0 +1,9 @@
+duration: 606.44
+error: null
+passed: false
+python_modules:
+- numpy
+- scipy
+- Pillow
+python_version: '3.6'
+result: NonZeroCode

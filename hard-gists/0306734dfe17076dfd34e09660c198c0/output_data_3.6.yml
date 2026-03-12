@@ -1,0 +1,12 @@
+duration: 53.25
+error: null
+passed: true
+python_modules:
+- numpy
+- pandas
+- geopandas
+- fiona
+- shapely
+- geojson
+python_version: '3.6'
+result: Pass

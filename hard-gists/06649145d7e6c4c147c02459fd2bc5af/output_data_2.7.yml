@@ -1,0 +1,12 @@
+duration: 46.37
+error: null
+passed: false
+python_modules:
+- scene
+- helpers
+- topics
+- mobject
+- animation
+- Cython
+python_version: '2.7'
+result: ImportError

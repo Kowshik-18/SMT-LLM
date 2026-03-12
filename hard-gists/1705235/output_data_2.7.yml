@@ -1,0 +1,10 @@
+duration: 331.33
+error: null
+passed: false
+python_modules:
+- IPython
+- scikit-learn
+- numpy
+- parallel
+python_version: '2.7'
+result: SyntaxError

@@ -1,0 +1,8 @@
+duration: 18.73
+error: null
+passed: true
+python_modules:
+- pysnmp
+- python-snmpclient
+python_version: '2.7'
+result: OtherPass

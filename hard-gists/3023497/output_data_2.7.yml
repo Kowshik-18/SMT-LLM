@@ -1,0 +1,9 @@
+duration: 305.42
+error: null
+passed: false
+python_modules:
+- bplist
+- M2Crypto
+- pycryptodome
+python_version: '2.7'
+result: SyntaxError

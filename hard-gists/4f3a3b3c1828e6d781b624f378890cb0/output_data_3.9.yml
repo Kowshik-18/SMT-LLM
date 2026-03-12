@@ -1,0 +1,8 @@
+duration: 3421.37
+error: null
+passed: false
+python_modules:
+- torch
+- numpy
+python_version: '3.9'
+result: ExecutionError

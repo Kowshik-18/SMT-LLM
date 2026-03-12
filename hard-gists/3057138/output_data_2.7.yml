@@ -1,0 +1,9 @@
+duration: 718.35
+error: null
+passed: false
+python_modules:
+- numpy
+- pandas
+- pyodbc
+python_version: '2.7'
+result: NonZeroCode

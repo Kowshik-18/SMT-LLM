@@ -1,0 +1,9 @@
+duration: 211.44
+error: null
+passed: false
+python_modules:
+- google
+- Pillow
+- python-oauth2
+python_version: '3.8'
+result: ModuleNotFound

@@ -1,0 +1,11 @@
+duration: 282.75
+error: null
+passed: false
+python_modules:
+- Image
+- clipboard
+- photos
+- console
+- 'null'
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,10 @@
+duration: 1658.16
+error: null
+passed: false
+python_modules:
+- keras
+- numpy
+- v2
+- tensorflow
+python_version: '3.9'
+result: ExecutionError

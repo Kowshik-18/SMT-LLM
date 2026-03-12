@@ -1,0 +1,8 @@
+duration: 409.95
+error: null
+passed: false
+python_modules:
+- pillow
+- dialogs
+python_version: '3.9'
+result: NonZeroCode

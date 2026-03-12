@@ -1,0 +1,8 @@
+duration: 57.23
+error: null
+passed: false
+python_modules:
+- ycm
+- python-vim
+python_version: '2.7'
+result: VersionNotFound

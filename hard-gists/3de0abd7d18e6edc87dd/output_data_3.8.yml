@@ -1,0 +1,9 @@
+duration: 529.61
+error: null
+passed: true
+python_modules:
+- plone
+- Products
+- zope
+python_version: '3.8'
+result: Pass

@@ -1,0 +1,7 @@
+duration: 68.31
+error: null
+passed: true
+python_modules:
+- bpy
+python_version: '3.10'
+result: Pass

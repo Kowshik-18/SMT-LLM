@@ -1,0 +1,33 @@
+==============================================================================
+                          PLLM vs SMT-LLM Comparison                          
+                    Gist: c2dfe5772ba3cd16c1be17ba42b7db66                    
+==============================================================================
+
+                                            SMT-LLM       PLLM
+Pipeline Step                                 Calls      Calls
+------------------------------------------------------------------------------
+1-2. Import extraction &                          0          1
+     version detection                  
+  SMT-LLM: AST + regex (never LLM)        
+  PLLM:    Always LLM                     
+
+3.   Package mapping                              0          0
+  SMT-LLM: 5-tier deterministic; LLM last resort
+  PLLM:    Static module_link.json lookup 
+
+4.   Version selection /                          0          0
+     Constraint graph                   
+  SMT-LLM: LLM only for missing requires_dist
+  PLLM:    Always LLM (per module, per Py version)
+
+6-7. Docker error handling                        0          0
+  SMT-LLM: Regex Tier 1; LLM Tier 2 fallback
+  PLLM:    Always LLM per error (extract + resolve)
+
+------------------------------------------------------------------------------
+TOTAL LLM Calls                                   0          1
+Docker Build Iterations                           9          0
+Duration (seconds)                            341.1       86.6
+Result                                    OtherPass       Pass
+Python Version                                  3.6      '2.7'
+==============================================================================

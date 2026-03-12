@@ -1,0 +1,9 @@
+duration: 8.31
+error: null
+passed: true
+python_modules:
+- django
+- django-haystack
+- six
+python_version: '2.7'
+result: OtherPass

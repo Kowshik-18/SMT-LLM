@@ -1,0 +1,8 @@
+duration: 14.54
+error: null
+passed: true
+python_modules:
+- eventlet
+- swift
+python_version: '2.7'
+result: OtherPass

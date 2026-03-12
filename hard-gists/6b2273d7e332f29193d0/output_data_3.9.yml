@@ -1,0 +1,8 @@
+duration: 109.35
+error: null
+passed: false
+python_modules:
+- websocket
+- mysql-connector-python
+python_version: '3.9'
+result: SyntaxError

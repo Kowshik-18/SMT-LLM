@@ -1,0 +1,7 @@
+duration: 149.22
+error: null
+passed: false
+python_modules:
+- Image
+python_version: '2.7'
+result: ImportError

@@ -1,0 +1,10 @@
+duration: 111.5
+error: null
+passed: false
+python_modules:
+- Foundation
+- None
+- pyobjc
+- setuptools
+python_version: '3.9'
+result: ModuleNotFound

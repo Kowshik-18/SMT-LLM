@@ -1,0 +1,8 @@
+duration: 108.96
+error: null
+passed: false
+python_modules:
+- caffe2
+- numpy
+python_version: '2.7'
+result: ModuleNotFound

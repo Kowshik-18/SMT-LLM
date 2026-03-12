@@ -1,0 +1,9 @@
+duration: 106.59
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- numpy
+- joblib
+python_version: '3.6'
+result: ModuleNotFound

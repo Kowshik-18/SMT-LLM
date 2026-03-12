@@ -1,0 +1,7 @@
+duration: 20.61
+error: null
+passed: false
+python_modules:
+- websocket
+python_version: '3.6'
+result: ImportError

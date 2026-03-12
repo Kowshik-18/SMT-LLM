@@ -1,0 +1,8 @@
+duration: 153.04
+error: null
+passed: true
+python_modules:
+- google
+- django
+python_version: '3.8'
+result: OtherPass

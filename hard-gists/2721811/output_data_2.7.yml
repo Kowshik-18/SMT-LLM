@@ -1,0 +1,7 @@
+duration: 84.41
+error: null
+passed: false
+python_modules:
+- sublime
+python_version: '2.7'
+result: ImportError

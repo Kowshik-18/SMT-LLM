@@ -1,0 +1,7 @@
+duration: 12.85
+error: null
+passed: true
+python_modules:
+- nuke
+python_version: '3.6'
+result: Pass

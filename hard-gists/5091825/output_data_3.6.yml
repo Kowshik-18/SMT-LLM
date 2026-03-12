@@ -1,0 +1,8 @@
+duration: 23.22
+error: null
+passed: true
+python_modules:
+- Products
+- Globals
+python_version: '3.6'
+result: OtherPass

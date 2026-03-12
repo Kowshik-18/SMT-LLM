@@ -1,0 +1,8 @@
+duration: 36.77
+error: null
+passed: false
+python_modules:
+- PyGObject
+- youtube_dl
+python_version: '2.7'
+result: NonZeroCode

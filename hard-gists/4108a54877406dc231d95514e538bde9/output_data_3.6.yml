@@ -1,0 +1,8 @@
+duration: 88.25
+error: null
+passed: true
+python_modules:
+- paho-mqtt
+- bluepy
+python_version: '3.6'
+result: OtherPass

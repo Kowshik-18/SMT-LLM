@@ -1,0 +1,7 @@
+duration: 18.53
+error: null
+passed: true
+python_modules:
+- mininet
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 3.01
+error: null
+passed: true
+python_modules:
+- pyobjc
+- Foundation
+- Quartz
+python_version: '3.6'
+result: OtherPass

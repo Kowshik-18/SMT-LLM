@@ -1,0 +1,10 @@
+duration: 1403.86
+error: null
+passed: false
+python_modules:
+- keras
+- numpy
+- tensorflow
+- tqdm
+python_version: '3.6'
+result: AttributeError

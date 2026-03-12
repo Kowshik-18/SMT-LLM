@@ -1,0 +1,8 @@
+duration: 343.1
+error: null
+passed: false
+python_modules:
+- exampleapp2
+- IPython
+python_version: '3.9'
+result: ModuleNotFound

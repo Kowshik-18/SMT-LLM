@@ -1,0 +1,10 @@
+duration: 263.77
+error: null
+passed: false
+python_modules:
+- dogpile
+- 'null'
+- pyramid
+- sqlalchemy
+python_version: '3.6'
+result: ModuleNotFound

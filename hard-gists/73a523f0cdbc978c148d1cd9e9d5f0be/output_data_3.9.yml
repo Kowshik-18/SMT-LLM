@@ -1,0 +1,13 @@
+duration: 3318.55
+error: null
+passed: false
+python_modules:
+- tensorflow
+- keras
+- numpy
+- opencv-python
+- pandas
+- transformers
+- dtensor
+python_version: '3.9'
+result: VersionNotFound

@@ -1,0 +1,8 @@
+duration: 138.69
+error: null
+passed: false
+python_modules:
+- scrapy
+- redis
+python_version: '3.8'
+result: VersionNotFound

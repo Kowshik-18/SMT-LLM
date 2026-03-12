@@ -1,0 +1,9 @@
+duration: 529.25
+error: null
+passed: false
+python_modules:
+- pytesseract
+- Image
+- opencv-python
+python_version: '3.9'
+result: ModuleNotFound

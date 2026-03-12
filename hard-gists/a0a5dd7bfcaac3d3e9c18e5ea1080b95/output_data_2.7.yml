@@ -1,0 +1,10 @@
+duration: 20.82
+error: null
+passed: true
+python_modules:
+- numpy
+- pandas_datareader
+- pandas
+- seaborn
+python_version: '2.7'
+result: Pass

@@ -1,0 +1,8 @@
+duration: 207.26
+error: null
+passed: true
+python_modules:
+- tensorflow
+- sets
+python_version: '3.8'
+result: OtherPass

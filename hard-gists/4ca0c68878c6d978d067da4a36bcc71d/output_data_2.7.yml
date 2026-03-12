@@ -1,0 +1,8 @@
+duration: 24.15
+error: null
+passed: true
+python_modules:
+- feedparser
+- Pillow
+python_version: '2.7'
+result: OtherPass

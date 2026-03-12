@@ -1,0 +1,10 @@
+duration: 13.57
+error: null
+passed: true
+python_modules:
+- matplotlib
+- numpy
+- nibabel
+- scipy
+python_version: '2.7'
+result: OtherPass

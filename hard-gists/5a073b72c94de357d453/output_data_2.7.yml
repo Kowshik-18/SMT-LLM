@@ -1,0 +1,11 @@
+duration: 202.73
+error: null
+passed: false
+python_modules:
+- Image
+- console
+- clipboard
+- 'null'
+- pyperclip
+python_version: '2.7'
+result: NonZeroCode

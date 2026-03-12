@@ -1,0 +1,12 @@
+duration: 71.1
+error: null
+passed: true
+python_modules:
+- dask
+- numpy
+- scipy
+- toolz
+- cloudpickle
+- Compose
+python_version: '2.7'
+result: Pass

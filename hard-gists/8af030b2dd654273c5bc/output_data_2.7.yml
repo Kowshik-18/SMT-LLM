@@ -1,0 +1,14 @@
+duration: 144.65
+error: null
+passed: true
+python_modules:
+- theano
+- tqdm
+- lib
+- matplotlib
+- numpy
+- load
+- scikit-learn
+- nose
+python_version: '2.7'
+result: OtherPass

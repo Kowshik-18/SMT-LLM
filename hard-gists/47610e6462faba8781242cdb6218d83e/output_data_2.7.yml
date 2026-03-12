@@ -1,0 +1,8 @@
+duration: 655.86
+error: null
+passed: false
+python_modules:
+- opencv-python
+- beautifulsoup4
+python_version: '2.7'
+result: SystemLibError

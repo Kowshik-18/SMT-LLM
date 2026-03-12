@@ -1,0 +1,8 @@
+duration: 240.91
+error: null
+passed: true
+python_modules:
+- pytrends
+- pandas
+python_version: '3.11'
+result: OtherPass

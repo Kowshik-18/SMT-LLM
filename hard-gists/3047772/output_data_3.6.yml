@@ -1,0 +1,7 @@
+duration: 169.62
+error: null
+passed: false
+python_modules:
+- pybel
+python_version: '3.6'
+result: AttributeError

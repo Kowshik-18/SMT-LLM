@@ -1,0 +1,10 @@
+duration: 403.36
+error: null
+passed: false
+python_modules:
+- scikit-learn
+- numpy
+- scipy
+- setuptools
+python_version: '3.9'
+result: ImportError

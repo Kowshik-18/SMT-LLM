@@ -1,0 +1,9 @@
+duration: 24.14
+error: null
+passed: true
+python_modules:
+- requests
+- Pillow
+- selenium
+python_version: '3.6'
+result: OtherPass

@@ -1,0 +1,11 @@
+duration: 341.43
+error: null
+passed: false
+python_modules:
+- flask
+- flask-sqlalchemy
+- flask-admin
+- 'null'
+- werkzeug
+python_version: '2.7'
+result: ImportError

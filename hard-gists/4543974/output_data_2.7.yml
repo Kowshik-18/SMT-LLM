@@ -1,0 +1,8 @@
+duration: 78.9
+error: null
+passed: true
+python_modules:
+- trigger
+- twisted
+python_version: '2.7'
+result: OtherPass

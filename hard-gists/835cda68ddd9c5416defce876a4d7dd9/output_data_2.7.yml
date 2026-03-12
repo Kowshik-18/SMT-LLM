@@ -1,0 +1,9 @@
+duration: 118.02
+error: null
+passed: true
+python_modules:
+- opencv-python
+- cv_bridge
+- pyrosbag
+python_version: '2.7'
+result: OtherPass

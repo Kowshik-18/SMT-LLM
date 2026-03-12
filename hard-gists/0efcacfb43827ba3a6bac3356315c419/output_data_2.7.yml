@@ -1,0 +1,7 @@
+duration: 195.12
+error: null
+passed: false
+python_modules:
+- opencv-python
+python_version: '2.7'
+result: NonZeroCode

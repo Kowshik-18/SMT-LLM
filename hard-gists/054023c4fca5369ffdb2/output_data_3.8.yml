@@ -1,0 +1,8 @@
+duration: 136.8
+error: null
+passed: false
+python_modules:
+- clipboard
+- pyperclip
+python_version: '3.8'
+result: ModuleNotFound

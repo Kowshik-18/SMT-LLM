@@ -1,0 +1,9 @@
+duration: 59.32
+error: null
+passed: true
+python_modules:
+- PyGObject
+- pycairo
+- numpy
+python_version: '2.7'
+result: OtherPass

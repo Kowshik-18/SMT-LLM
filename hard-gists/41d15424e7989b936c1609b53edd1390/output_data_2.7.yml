@@ -1,0 +1,11 @@
+duration: 736.67
+error: null
+passed: true
+python_modules:
+- numpy
+- six
+- tensorflow
+- scipy
+- Pillow
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,8 @@
+duration: 31.13
+error: null
+passed: true
+python_modules:
+- sqlalchemy
+- psycopg2
+python_version: '3.6'
+result: Pass

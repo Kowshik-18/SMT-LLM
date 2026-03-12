@@ -1,0 +1,9 @@
+duration: 12.79
+error: null
+passed: true
+python_modules:
+- mysqlclient
+- jinja2
+- unicodecsv
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,10 @@
+duration: 173.37
+error: null
+passed: true
+python_modules:
+- Pillow
+- numpy
+- matplotlib
+- pydub
+python_version: '3.8'
+result: OtherPass

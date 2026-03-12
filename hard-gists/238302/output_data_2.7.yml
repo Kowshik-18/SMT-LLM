@@ -1,0 +1,8 @@
+duration: 102.02
+error: null
+passed: false
+python_modules:
+- svn
+- fs
+python_version: '2.7'
+result: DependencyConflict

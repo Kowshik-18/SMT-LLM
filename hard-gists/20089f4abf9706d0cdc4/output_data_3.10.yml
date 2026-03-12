@@ -1,0 +1,8 @@
+duration: 379.83
+error: null
+passed: true
+python_modules:
+- scikit-learn
+- theano
+python_version: '3.10'
+result: OtherPass

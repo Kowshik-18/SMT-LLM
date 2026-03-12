@@ -1,0 +1,8 @@
+duration: 10.52
+error: null
+passed: true
+python_modules:
+- requests
+- python-wordpress-xmlrpc
+python_version: '2.7'
+result: OtherPass

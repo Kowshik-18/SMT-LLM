@@ -1,0 +1,11 @@
+duration: 637.1
+error: null
+passed: false
+python_modules:
+- scipy
+- Pillow
+- caffe2
+- google
+- numpy
+python_version: '3.9'
+result: NonZeroCode

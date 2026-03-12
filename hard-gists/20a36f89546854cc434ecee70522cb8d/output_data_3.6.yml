@@ -1,0 +1,9 @@
+duration: 312.94
+error: null
+passed: false
+python_modules:
+- Pillow
+- console
+- dialogs
+python_version: '3.6'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 135.56
+error: null
+passed: true
+python_modules:
+- pyquery
+- spynner
+- PySide6
+python_version: '3.9'
+result: Pass

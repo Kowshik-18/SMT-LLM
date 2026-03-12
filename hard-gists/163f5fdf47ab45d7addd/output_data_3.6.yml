@@ -1,0 +1,7 @@
+duration: 38.4
+error: null
+passed: true
+python_modules:
+- python-novaclient
+python_version: '3.6'
+result: OtherPass

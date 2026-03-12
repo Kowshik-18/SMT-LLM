@@ -1,0 +1,11 @@
+duration: 244.02
+error: null
+passed: false
+python_modules:
+- pyproject
+- pymongo
+- bson
+- setuptools
+- SON
+python_version: '2.7'
+result: ImportError

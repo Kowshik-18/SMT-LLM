@@ -1,0 +1,10 @@
+duration: 301.54
+error: null
+passed: false
+python_modules:
+- rose
+- tulip
+- asyncio
+- setuptools
+python_version: '2.7'
+result: ImportError

@@ -1,0 +1,8 @@
+duration: 442.97
+error: null
+passed: false
+python_modules:
+- Image
+- numpy
+python_version: '3.9'
+result: ModuleNotFound

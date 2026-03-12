@@ -1,0 +1,8 @@
+duration: 144.89
+error: null
+passed: false
+python_modules:
+- django
+- patterns
+python_version: '3.6'
+result: NonZeroCode

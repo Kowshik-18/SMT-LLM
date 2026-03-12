@@ -1,0 +1,7 @@
+duration: 454.58
+error: null
+passed: false
+python_modules:
+- eulerangles
+python_version: '3.8'
+result: ModuleNotFound

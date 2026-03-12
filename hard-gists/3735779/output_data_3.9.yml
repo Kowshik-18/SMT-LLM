@@ -1,0 +1,9 @@
+duration: 420.83
+error: null
+passed: false
+python_modules:
+- PyQt4
+- numpy
+- pyopencl
+python_version: '3.9'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 47.17
+error: null
+passed: true
+python_modules:
+- python-chess
+python_version: '2.7'
+result: OtherPass

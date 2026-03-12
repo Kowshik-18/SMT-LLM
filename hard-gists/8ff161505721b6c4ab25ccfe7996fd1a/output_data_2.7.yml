@@ -1,0 +1,11 @@
+duration: 210.66
+error: null
+passed: true
+python_modules:
+- pymatio
+- tensorflow
+- numpy
+- facenet
+- tqdm
+python_version: '2.7'
+result: OtherPass

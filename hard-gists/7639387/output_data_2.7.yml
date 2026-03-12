@@ -1,0 +1,10 @@
+duration: 77.11
+error: null
+passed: true
+python_modules:
+- networkx
+- sympy
+- glpk
+- python-constraint
+python_version: '2.7'
+result: Pass

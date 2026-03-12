@@ -1,0 +1,9 @@
+duration: 222.72
+error: null
+passed: false
+python_modules:
+- django
+- django-haystack
+- tastypie-client
+python_version: '3.8'
+result: ModuleNotFound

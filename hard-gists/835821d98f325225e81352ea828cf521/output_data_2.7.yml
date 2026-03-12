@@ -1,0 +1,8 @@
+duration: 0.16
+error: 'Error while fetching server API version: (''Connection aborted.'', ConnectionRefusedError(61,
+  ''Connection refused''))'
+passed: false
+python_modules:
+- dateparser
+python_version: '2.7'
+result: PipelineError

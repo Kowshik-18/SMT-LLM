@@ -1,0 +1,9 @@
+duration: 159.66
+error: null
+passed: false
+python_modules:
+- boto
+- requests
+- regions
+python_version: '2.7'
+result: ModuleNotFound

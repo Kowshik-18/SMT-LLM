@@ -1,0 +1,9 @@
+duration: 337.34
+error: null
+passed: true
+python_modules:
+- numpy
+- keras
+- scikit-learn
+python_version: '3.6'
+result: OtherPass

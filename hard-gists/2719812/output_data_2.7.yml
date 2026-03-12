@@ -1,0 +1,9 @@
+duration: 15.32
+error: null
+passed: true
+python_modules:
+- celery
+- django
+- simplejson
+python_version: '2.7'
+result: OtherPass

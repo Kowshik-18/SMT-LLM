@@ -1,0 +1,9 @@
+duration: 207.28
+error: null
+passed: false
+python_modules:
+- twisted
+- kivy
+- autobahn
+python_version: '3.8'
+result: SystemLibError

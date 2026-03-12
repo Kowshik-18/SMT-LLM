@@ -1,0 +1,7 @@
+duration: 106.03
+error: null
+passed: true
+python_modules:
+- google-cloud
+python_version: '3.8'
+result: OtherPass

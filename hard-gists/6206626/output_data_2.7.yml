@@ -1,0 +1,9 @@
+duration: 546.23
+error: null
+passed: true
+python_modules:
+- opencv-python
+- numpy
+- SimpleCV
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 212.98
+error: null
+passed: false
+python_modules:
+- pyopencl
+- numpy
+- PyQt5
+python_version: '3.6'
+result: ModuleNotFound

@@ -1,0 +1,9 @@
+duration: 797.21
+error: null
+passed: false
+python_modules:
+- jr
+- numpy
+- matplotlib
+python_version: '2.7'
+result: SyntaxError

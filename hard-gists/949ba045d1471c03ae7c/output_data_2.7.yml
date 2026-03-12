@@ -1,0 +1,11 @@
+duration: 502.76
+error: null
+passed: false
+python_modules:
+- theano
+- matplotlib
+- pandas
+- keras
+- numpy
+python_version: '2.7'
+result: ImportError

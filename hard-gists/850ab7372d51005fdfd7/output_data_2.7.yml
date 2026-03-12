@@ -1,0 +1,10 @@
+duration: 22.72
+error: null
+passed: true
+python_modules:
+- rasterio
+- numpy
+- scikit-learn
+- scipy
+python_version: '2.7'
+result: OtherPass

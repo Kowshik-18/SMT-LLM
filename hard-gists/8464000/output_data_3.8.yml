@@ -1,0 +1,8 @@
+duration: 423.52
+error: null
+passed: false
+python_modules:
+- PySide6
+- opencv-python
+python_version: '3.8'
+result: ModuleNotFound

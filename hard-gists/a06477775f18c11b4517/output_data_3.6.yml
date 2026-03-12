@@ -1,0 +1,8 @@
+duration: 10.54
+error: null
+passed: true
+python_modules:
+- six
+- nose
+python_version: '3.6'
+result: Pass

@@ -1,0 +1,7 @@
+duration: 19.28
+error: null
+passed: true
+python_modules:
+- scikit-learn
+python_version: '3.6'
+result: Pass

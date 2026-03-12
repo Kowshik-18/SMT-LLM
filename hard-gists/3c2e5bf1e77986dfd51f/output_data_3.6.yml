@@ -1,0 +1,9 @@
+duration: 389.03
+error: null
+passed: false
+python_modules:
+- keras
+- numpy
+- tensorflow
+python_version: '3.6'
+result: ModuleNotFound

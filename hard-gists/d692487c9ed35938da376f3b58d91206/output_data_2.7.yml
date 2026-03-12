@@ -1,0 +1,13 @@
+duration: 115.83
+error: null
+passed: true
+python_modules:
+- opencv-python
+- tqdm
+- h5py
+- keras
+- pandas
+- numpy
+- tensorflow
+python_version: '2.7'
+result: OtherPass

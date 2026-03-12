@@ -1,0 +1,8 @@
+duration: 578.46
+error: null
+passed: true
+python_modules:
+- pyspark
+- keras
+python_version: '3.6'
+result: OtherPass

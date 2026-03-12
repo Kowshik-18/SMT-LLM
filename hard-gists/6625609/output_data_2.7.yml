@@ -1,0 +1,8 @@
+duration: 77.94
+error: null
+passed: true
+python_modules:
+- flask
+- flask-principal
+python_version: '2.7'
+result: OtherPass

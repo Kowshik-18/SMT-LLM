@@ -1,0 +1,9 @@
+duration: 301.71
+error: null
+passed: false
+python_modules:
+- Pillow
+- scene
+- Image
+python_version: '3.9'
+result: ModuleNotFound

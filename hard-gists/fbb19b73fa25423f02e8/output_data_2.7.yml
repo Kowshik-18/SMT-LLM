@@ -1,0 +1,9 @@
+duration: 26.02
+error: null
+passed: true
+python_modules:
+- scipy
+- statsmodels
+- numpy
+python_version: '2.7'
+result: Pass

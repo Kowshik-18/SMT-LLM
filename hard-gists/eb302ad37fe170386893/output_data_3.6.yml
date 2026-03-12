@@ -1,0 +1,8 @@
+duration: 0.13
+error: null
+passed: true
+python_modules:
+- mojo
+- AppKit
+python_version: '3.6'
+result: OtherPass

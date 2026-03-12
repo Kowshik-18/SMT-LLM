@@ -1,0 +1,10 @@
+duration: 733.55
+error: null
+passed: false
+python_modules:
+- astropy
+- python-streams
+- 'null'
+- setuptools
+python_version: '2.7'
+result: ImportError

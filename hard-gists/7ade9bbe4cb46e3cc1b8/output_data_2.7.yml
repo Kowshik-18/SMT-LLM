@@ -1,0 +1,9 @@
+duration: 254.39
+error: null
+passed: false
+python_modules:
+- pyweechat
+- python-gammu
+- statsmodels
+python_version: '2.7'
+result: NonZeroCode

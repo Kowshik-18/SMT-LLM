@@ -1,0 +1,8 @@
+duration: 618.23
+error: null
+passed: true
+python_modules:
+- pymc
+- numpy
+python_version: '3.11'
+result: OtherPass

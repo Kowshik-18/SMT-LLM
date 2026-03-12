@@ -1,0 +1,10 @@
+duration: 118.72
+error: null
+passed: true
+python_modules:
+- requests
+- plotly
+- Adafruit_ADS1x15
+- RPi.GPIO
+python_version: '3.8'
+result: OtherPass

@@ -1,0 +1,9 @@
+duration: 6.95
+error: null
+passed: true
+python_modules:
+- mock
+- pyhamcrest
+- itsdangerous
+python_version: '2.7'
+result: OtherPass

@@ -1,0 +1,12 @@
+duration: 409.93
+error: null
+passed: false
+python_modules:
+- scipy
+- scikit-learn
+- numpy
+- matplotlib
+- compiler
+- imread
+python_version: '3.8'
+result: DependencyConflict

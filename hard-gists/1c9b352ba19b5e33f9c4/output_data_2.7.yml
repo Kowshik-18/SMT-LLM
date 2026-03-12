@@ -1,0 +1,7 @@
+duration: 59.92
+error: null
+passed: false
+python_modules:
+- xbmc-client
+python_version: '2.7'
+result: ModuleNotFound

@@ -1,0 +1,7 @@
+duration: 20.92
+error: null
+passed: true
+python_modules:
+- scrapy
+python_version: '3.6'
+result: Pass

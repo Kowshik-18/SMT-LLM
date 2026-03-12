@@ -1,0 +1,8 @@
+duration: 163.13
+error: null
+passed: false
+python_modules:
+- requests
+- cfscrape
+python_version: '3.9'
+result: ImportError

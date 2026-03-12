@@ -1,0 +1,7 @@
+duration: 14.04
+error: null
+passed: true
+python_modules:
+- opencv-python
+python_version: '2.7'
+result: OtherPass

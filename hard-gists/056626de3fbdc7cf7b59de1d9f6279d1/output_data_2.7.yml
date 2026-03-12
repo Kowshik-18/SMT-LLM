@@ -1,0 +1,9 @@
+duration: 232.24
+error: null
+passed: false
+python_modules:
+- opencv-python
+- dlib
+- imutils
+python_version: '2.7'
+result: NonZeroCode

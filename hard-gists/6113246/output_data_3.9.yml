@@ -1,0 +1,10 @@
+duration: 101.43
+error: null
+passed: false
+python_modules:
+- scene
+- console
+- python-sound
+- sound
+python_version: '3.9'
+result: ExecutionError

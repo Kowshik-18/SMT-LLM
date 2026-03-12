@@ -1,0 +1,10 @@
+duration: 71.67
+error: null
+passed: true
+python_modules:
+- numpy
+- tensorflow
+- tqdm
+- edward
+python_version: '2.7'
+result: OtherPass

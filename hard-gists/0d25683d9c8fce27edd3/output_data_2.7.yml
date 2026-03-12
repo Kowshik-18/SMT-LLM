@@ -1,0 +1,9 @@
+duration: 240.82
+error: null
+passed: false
+python_modules:
+- airflow
+- slackclient
+- titan
+python_version: '2.7'
+result: NonZeroCode

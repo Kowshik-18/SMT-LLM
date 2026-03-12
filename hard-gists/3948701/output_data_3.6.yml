@@ -1,0 +1,7 @@
+duration: 600.51
+error: null
+passed: true
+python_modules:
+- thrift
+python_version: '3.6'
+result: OtherPass

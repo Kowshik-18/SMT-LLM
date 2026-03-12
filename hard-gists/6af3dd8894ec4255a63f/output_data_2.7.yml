@@ -1,0 +1,9 @@
+duration: 8.23
+error: null
+passed: true
+python_modules:
+- requests
+- PyYAML
+- prettytable
+python_version: '2.7'
+result: OtherPass

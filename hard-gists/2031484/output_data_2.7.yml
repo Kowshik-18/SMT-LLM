@@ -1,0 +1,8 @@
+duration: 193.4
+error: null
+passed: true
+python_modules:
+- tastypie-client
+- pysolr
+python_version: '2.7'
+result: OtherPass

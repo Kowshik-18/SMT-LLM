@@ -1,0 +1,7 @@
+duration: 397.26
+error: null
+passed: false
+python_modules:
+- python-pptx
+python_version: '3.6'
+result: AttributeError

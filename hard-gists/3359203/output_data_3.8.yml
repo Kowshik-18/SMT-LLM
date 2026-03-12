@@ -1,0 +1,12 @@
+duration: 243.7
+error: null
+passed: false
+python_modules:
+- mayavi
+- enable
+- vtk
+- py2exe
+- pyface
+- numpy
+python_version: '3.8'
+result: VersionNotFound

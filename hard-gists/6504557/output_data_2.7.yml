@@ -1,0 +1,9 @@
+duration: 100.02
+error: null
+passed: false
+python_modules:
+- zbar
+- qrcode
+- Image
+python_version: '2.7'
+result: NonZeroCode

@@ -1,0 +1,11 @@
+duration: 137.51
+error: null
+passed: true
+python_modules:
+- requests
+- phue
+- lxml
+- python-daemon
+- lockfile
+python_version: '2.7'
+result: OtherPass

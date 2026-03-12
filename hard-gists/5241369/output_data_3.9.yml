@@ -1,0 +1,8 @@
+duration: 605.14
+error: null
+passed: false
+python_modules:
+- PyQt5
+- PySide6
+python_version: '3.9'
+result: ModuleNotFound

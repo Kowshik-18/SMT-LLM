@@ -1,0 +1,10 @@
+duration: 1725.34
+error: null
+passed: true
+python_modules:
+- numpy
+- scikit-learn
+- pandas
+- torch
+python_version: '3.9'
+result: OtherPass

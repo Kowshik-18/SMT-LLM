@@ -1,0 +1,7 @@
+duration: 4.41
+error: 'Error while fetching server API version: (''Connection aborted.'', FileNotFoundError(2,
+  ''No such file or directory''))'
+passed: false
+python_modules: []
+python_version: '3.6'
+result: PipelineError

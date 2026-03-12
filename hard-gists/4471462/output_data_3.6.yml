@@ -1,0 +1,7 @@
+duration: 88.47
+error: null
+passed: false
+python_modules:
+- dnspython
+python_version: '3.6'
+result: ModuleNotFound

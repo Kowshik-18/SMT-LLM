@@ -1,0 +1,8 @@
+duration: 125.09
+error: null
+passed: false
+python_modules:
+- DBUtil
+- mysqlclient
+python_version: '3.8'
+result: ModuleNotFound

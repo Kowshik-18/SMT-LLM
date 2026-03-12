@@ -1,0 +1,8 @@
+duration: 504.83
+error: null
+passed: false
+python_modules:
+- numpy
+- bpy
+python_version: '3.9'
+result: SystemLibError

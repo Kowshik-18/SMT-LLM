@@ -1,0 +1,10 @@
+duration: 26.21
+error: null
+passed: true
+python_modules:
+- pandas
+- IPython
+- beautifulsoup4
+- mechanize
+python_version: '3.6'
+result: OtherPass

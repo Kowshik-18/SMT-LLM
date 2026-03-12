@@ -1,0 +1,7 @@
+duration: 91.79
+error: null
+passed: true
+python_modules:
+- Cython
+python_version: '3.8'
+result: OtherPass

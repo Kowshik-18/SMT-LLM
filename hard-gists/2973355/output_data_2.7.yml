@@ -1,0 +1,12 @@
+duration: 949.93
+error: null
+passed: true
+python_modules:
+- pyPdf
+- Products
+- plone
+- ho
+- python-util
+- util
+python_version: '2.7'
+result: OtherPass

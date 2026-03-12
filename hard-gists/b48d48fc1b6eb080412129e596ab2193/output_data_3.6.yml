@@ -1,0 +1,11 @@
+duration: 227.73
+error: null
+passed: true
+python_modules:
+- flask-sqlalchemy
+- flask-ext
+- 'null'
+- flask
+- Markup
+python_version: '3.6'
+result: OtherPass

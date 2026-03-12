@@ -1,0 +1,7 @@
+duration: 116.45
+error: null
+passed: false
+python_modules:
+- redis
+python_version: '3.6'
+result: ModuleNotFound
